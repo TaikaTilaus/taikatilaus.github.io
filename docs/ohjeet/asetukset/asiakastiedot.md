@@ -12,6 +12,8 @@ Tilausten **katkaisun syyt** määritetään [Tilausten hallinta](/docs/ohjeet/a
 ![Asiakastiedot](/img/ohjeet/muut-asetukset.png)
 *Asiakastiedot-välilehti*
 
+Välilehti näkyy vain yrityksen **pääkäyttäjälle**.
+
 ## Etusivun asiakashaku
 
 Osio näkyy ja on muutettavissa vain **pääkäyttäjille**.

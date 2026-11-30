@@ -35,6 +35,16 @@ Kestotilauksia jatkettaessa tarkistetaan lehtikohtaisesti (ei yksittäisen tilau
 - jos löytyy uudempi tilaus, niin jatkamista ei tehdä
 - jos ei löydy uudempaa tilausta, niin jatkaminen tehdään
 
+### Hinnan tarkistaminen
+
+Kestojatko käyttää tilaustuotteen uutta hintaa, kun **uusi tilausjakso alkaa hinnaston aktivoitumispäivänä tai sen jälkeen**. Esikatselussa uuden hinnaston hinnalla jatkettavat rivit korostetaan keltaisella. Kestojatkossa huomioidaan myös mahdollinen aluehinta.
+
+Tarkista esikatselun hinnat ennen jatkon suorittamista. Uusi hinnasto määritetään [tilaustuotteen asetuksissa](/docs/ohjeet/asetukset/tuotteet-ja-julkaisut/tilaustuotteet).
+
+![Kestojatkon esikatselussa uuden hinnaston tilaus on korostettu keltaisella](/img/versiotiedotteet/uusi-hinta3.png)
+
+### Jatkon suorittaminen
+
 Kestotilausten käsittelyyn pääset klikkaamalla **Siirry tilausten jatkamiseen** –painiketta
 
 ![Kestotilauksien jatkaminen](/img/ohjeet/kestojatko2.png)

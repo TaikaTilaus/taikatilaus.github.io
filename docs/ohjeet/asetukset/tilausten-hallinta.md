@@ -17,6 +17,7 @@ description: Tilausten hallinta — tilausnäytön kentät, jaksot ja kestojatko
 - **Maksetun tilauksen katkaisu käytössä** – tilauslomakkeelle tulee *Maksetun tilauksen katkaisu* -painike. Sen avulla tilauksen voi katkaista ja jo maksetun rahan siirtää asiakkaan saldoksi tai palautettavaksi. Tilit ja tuote määritetään alla [Ennakkomaksu ja Maksun palautus](#ennakkomaksu-ja-maksun-palautus) -osiossa.
 - **Saldo käytössä** – asiakkaalle tulee käyttöön *Saldo*-toiminto, jonne voidaan siirtää rahaa esim. tilauksen tuotteen vaihdosta tai suorituksen liikamaksusta. Saldo huomioidaan uutta laskua tehtäessä.
 - **Maksun palautus käytössä** – asiakkaalle tulee käyttöön *Maksun palautus* -toiminto, jolla asiakkaalle palautettava summa kirjataan odottamaan palautusta.
+- **Alennukset** – ottaa alennussäännöt käyttöön tilauksissa. Kampanja-alennukset määritetään kohdassa **Tuotteet & Julkaisut → Alennukset**, ja alennuskoodin käyttö [tilauslomakkeen asetuksissa](/docs/ohjeet/asetukset/asiointipalvelut/tilauslomake#alennuskoodi-tilauslomakkeella).
 - **Lehti on maksuton (piilota maksullisuus)** – valitaan, kun lehti on tilaajille maksuton eikä tilauksista laskuteta. Ohjelmasta piilotetaan maksamiseen liittyvät kohdat: Laskut-valikko, tilausten hinnat, kontaktikortin laskutustiedot, asiakasportaalin laskut sekä laskutuksen käyttöoikeudet.
 
 ## Tilausnäyttö
@@ -81,6 +82,8 @@ Maksumuurin asetukset näkyvät ja ovat muutettavissa vain TaikaTilaukselle. Jos
 
 - **Maksumuurin kirjautumissivu** – linkki TaikaTilauksen kirjautumissivulle (`/oprp/k.aspx`), jolle lehden verkkosivuilta ohjataan kirjautumaan.
 - **Paluuosoitteet** – osoitteet, joihin käyttäjä ohjataan onnistuneen kirjautumisen jälkeen. Kirjautumisen tiedot lisätään osoitteen perään. Jos julkaisijalla on useampi lehti, jokaisella lehdellä voi olla oma paluuosoitteensa. Lehti valitaan kirjautumissivun `l`-parametrilla.
+
+Maksumuurin paluutiedoissa on pysyvä **KayttajatunnusID**, jota voi käyttää analytiikassa. Kirjautuminen ja tilauslomake välittävät myös **p5**-parametrin.
 
 Kirjautumisen paluutiedon voi testata [Hallinta → Tunnukset](/docs/ohjeet/yleiset_ominaisuudet/hallinta#kirjautumisen-testaus-taikatilaus) -välilehdellä.
 

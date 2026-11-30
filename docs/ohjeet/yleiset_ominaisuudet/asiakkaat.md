@@ -60,7 +60,7 @@ Asiakkaan **Yhteystiedot** -osiossa lisätään asiakkaalle perustietoja, kuten:
 - Yhteystiedot
 - Millä kielellä asiakkaan laskut ovat. Tällä hetkellä vaihtoehtoina suomi, englanti, espanja.
 - Varhaisjakelun esto
-- Pakotus tiettyyn Varhaisjakelun nippuun
+- Pakotus tiettyyn Varhaisjakelun nippuun. Kontaktin tallennus varoittaa tuntemattomasta pakotetusta nippunumerosta. Tarkista numero ennen jatkamista.
 - Syntymävuosi
 - Asiakastyyppi (esim. onko kyseessä Henkilö- tai Yritysasiakas)
 

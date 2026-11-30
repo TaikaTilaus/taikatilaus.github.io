@@ -339,7 +339,9 @@ Myyntipaketin lisääminen alkaa painamalla **Lisää ilmoituspaketti** -painike
 5. **Paketin veroton hinta**  
    - Voit määrittää paketin verottoman **yhteishinnan**.  
    - Kun hinta on asetettu, **yksittäisten ilmoitusvarausten hintoja ei käytetä**.  
-   - Lopullinen hinta lasketaan automaattisesti **Hinta**- ja **Alennusprosentti**-kenttien perusteella.
+   - Kun ilmoitusten alennukset ovat käytössä, varauksella voi valita, vaihtaa tai poistaa **asiakasalennuksen**. Euromääräinen alennus näkyy laskulla omana rivinään.
+
+Lopullinen hinta lasketaan automaattisesti **Hinta**- ja **Alennusprosentti**-kenttien perusteella.
 
 6. **Laskujen muodostuminen**  
    (Näkyy, kun paketin *Hinta*-kenttä on täytetty.)
@@ -368,7 +370,7 @@ Valitse:
 - **Tuote** → tämän jälkeen avautuvat siihen kuuluvat julkaisut
 
 Voit valita yhden tai useamman julkaisun. **Valitse useita** -painikkeella voi valita useita julkaisuja kerralla.  
-> Tätä valintaa **ei voi muuttaa jälkikäteen**.
+Tallennetun varauksen julkaisua voi vaihtaa. Hinta säilyy, aineisto siirtyy uuden julkaisun kansioon ja muutos välittyy Planneriin.
 
 Muut kentät avautuvat valintojesi perusteella.  
 
@@ -420,6 +422,8 @@ Jos täytät **Tarkistuskappale**-kentän, asiakkaalle lähtee automaattisesti t
 
 ![Ilmoitusvarauksen lisäminen - Varausvahvistus](/img/ohjeet/varausvahvistus.png)
 *Varausvahvistus ja hyväksyjän määrittely.*
+
+Kun OmaIlmoituksessa tehty ilmoitus hyväksytään hallinnassa, siitä muodostuu valmis tuotettu ilmoitus tiedostonimellä `<varausnumero>.pdf`. Ilmoitusvarauksen muokkausnäkymässä näkyy myös aineiston Planner-siirron tila.
 
 #### Hinta- ja laskutustiedot
 
@@ -486,6 +490,8 @@ Laskutustapoja ovat mm.:
 
 Ilmoitusvaraukselle voi valita eri maksajan klikkaamalla **Hae laskun maksajaa**.  
 
+**Laskun maksaja** -kortilla näkyy sähköpostiosoite, johon sähköpostilasku lähetetään.
+
 Maksajan tulee olla lisättynä asiakasrekisteriin.
 
 ![Ilmoitusvarauksen lisääminen - Laskun maksaja](/img/ohjeet/ilmoitusmaksaja.png)
@@ -530,3 +536,7 @@ Kun ilmoitusvaraus on tallennettu, lomakkeelle ilmestyy uusia toimintoja:
 ![Myynnit - Ilmoitusvarauksen muokkaus](/img/ohjeet/valmisilmoitus.png)
 
 *Tallennetun ilmoitusvarauksen alapalkissa näkyvät lisätoiminnot, jotka eivät näy luontivaiheessa.*
+
+### Julkinen mainosvarauslomake
+
+Julkisen mainosvarauslomakkeen jokaiselle riville voi antaa oman **Laskutunnisteen/Määräimen**. Printti- ja uutiskirjevaraukset vähentävät tuotteen saatavuutta.

@@ -1,4 +1,4 @@
----
+﻿---
 sidebar_position: 1
 slug: /ohjeet/asetukset
 title: Asetukset
@@ -18,8 +18,12 @@ Vasemmasta valikosta klikataan **Asetukset**–linkkiä, jolloin avautuu näkym�
 
 Uuden näkymän yläreunassa on **valikko**, josta perustietoja päivitetään osa-alueittain.
 
-![Asetukset - päävalikko](/img/ohjeet/asetukset1.png)
+![Asetusten aihepiireittäin järjestetyt välilehdet](/img/versiotiedotteet/asetukset.png)
 *Asetuksien päävalikko*
+
+Asetukset on järjestetty aihepiireittäin. **Tilausten hallinta** ja **Ilmoitusten hallinta** kokoavat omien aihepiiriensä asetukset.**Asiakastiedot** näkyy vain pääkäyttäjälle. Asetusten merkinnät kertovat käyttöoikeusrajoista.
+
+**Laskutussäännöt** löytyy Laskut-ryhmästä ja [Postitus- ja painoaineisto](/docs/ohjeet/asetukset/postitus/painoaineisto) Postitus-ryhmästä.
 
 ## Asetusten osa-alueet
 
@@ -72,7 +76,3 @@ Uuden näkymän yläreunassa on **valikko**, josta perustietoja päivitetään o
 ### Käyttäjätilit
 
 * [Käyttäjätilit](/docs/ohjeet/asetukset/kayttajatilit)
-
-### Ylläpito
-
-* [Ylläpito](/docs/ohjeet/asetukset/yllapito)

@@ -11,6 +11,8 @@ description: IlmoitusStudio — IlmoitusStudio, Hakuehdot, Pudotusvalikot.
 
 IlmoitusStudio yhdistää Ilmoitusvaraukset- ja Ilmoitustyöjono-välilehtien ominaisuudet.
 
+Etusivu näyttää ensin **500 uusinta varausta**. Rajaa hakua hakuehdoilla, kun etsit muita varauksia. Haun oletusaikaväli alkaa vuoden ja kuukauden takaa. Poistetut tuotteet on oletuksena piilotettu tuotevalinnasta.
+
 ### Hakuehdot
 
 Voit hakea IlmoitusStudiosta järjestelmässä olevia ilmoitusvarauksia. Asettamalla erilaisia hakuehtoja saat karsittua hakutuloksia.
@@ -119,6 +121,8 @@ Toimintoa käytetään esimerkiksi toistoilmoituksissa.
 ![IlmoitusStudio](/img/ohjeet/is-kopio.png) 
 
 ---
+
+Yhteislehti-ilmoitus löytyy kaikkien siihen kuuluvien lehtien hauista. Yhteislehdet määritetään [kanavien asetuksissa](/docs/ohjeet/asetukset/tuotteet-ja-julkaisut/kanavat#yhteislehdet). Ilmoitusvarausten raportit huomioivat kaikki hakuehdot, myös **Myyjä**-valinnan.
 
 ### Raportit
 

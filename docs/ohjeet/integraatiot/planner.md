@@ -37,7 +37,7 @@ Jokaisesta ilmoitusvarauksesta siirretään seuraavat tiedot:
 
 Planner-siirto toimii automaattisena tausta-ajona, joka suoritetaan muutaman minuutin välein. Tausta-ajo:
 
-1. **Hakee ilmoitusvaraukset** — kerää kaikki voimassa olevat, ei-poistetut ilmoitusvaraukset tuleviin julkaisuihin
+1. **Hakee ilmoitusvaraukset** — kerää valmiit, voimassa olevat ja ei-poistetut ilmoitusvaraukset tuleviin julkaisuihin
 2. **Muodostaa CSV-tiedostot** — luo jokaiselle julkaisunumerolle oman CSV-tiedoston (esim. `0503_Lehti.csv` = 3.5. julkaistava lehti)
 3. **Tarkistaa muutokset** — vertaa onko ilmoitusvarauksiin tai aineistoihin tullut muutoksia edellisen siirron jälkeen
 4. **Siirtää tiedostot FTP-palvelimelle** — CSV-tiedostot ja hyväksyttyjen ilmoitusten PDF-aineistot siirretään FTP:n kautta Plannerin käyttöön
@@ -57,6 +57,14 @@ Kun Planner-integraatio on käytössä, ilmoitusvarauksilla vaaditaan seuraavat 
 - **Korkeus (mm)** — ilmoituksen korkeus
 
 Jos nämä tiedot puuttuvat tai ovat virheellisiä, järjestelmä varoittaa tallennuksen yhteydessä.
+
+## Siirron tarkistus ja puuttuvat tiedot
+
+Avaa **Hallinta → Liittymät → Anygraaf Planner**. Näkymä näyttää kunkin lehden seuraavan julkaisun sekä varaukset, jotka eivät ole siirtymässä, ja poisjäännin syyn. Syynä voi olla puuttuva PDF, hyväksymätön varaus tai puuttuva ilmoitusosasto. Planneriin siirretään vain valmiit ilmoitukset.
+
+Puuttuva ilmoitusosasto jättää kyseisen varauksen pois siirrosta ja aiheuttaa varoituksen. Muiden varausten siirto jatkuu. Korjaa puuttuvat tiedot ennen seuraavaa siirtoa. Ilmoitusvarauksen muokkausnäkymästä näet, onko aineisto jo siirretty Planneriin.
+
+Yhteislehti-ilmoituksen sama PDF siirretään jokaisen yhteislehteen kuuluvan lehden aineistoon. [Yhteislehdet määritetään kanavien asetuksissa](/docs/ohjeet/asetukset/tuotteet-ja-julkaisut/kanavat#yhteislehdet).
 
 ## FTP-siirron seuranta
 

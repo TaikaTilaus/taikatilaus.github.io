@@ -15,6 +15,12 @@ Tämä ohje koskee nykyistä TaikaTilausta. Uuden TaikaTilauksen vastaava ohje: 
 
 ## Yleiset ilmoitusraportit
 
+### Ilmoitusmyynti julkaisuittain
+
+**Ilmoitusmyynti julkaisuittain** näyttää valitun aikavälin verottoman ja verollisen myynnin kanavittain ja julkaisuittain. Valitse kanava ja hakuaikaväli ja paina **Tee raportti**. Raportin voi tulostaa näytölle, PDF-tiedostoksi tai Exceliin.
+
+![Ilmoitusmyynti julkaisuittain -raportin hakuehdot ja myyntisummat](/img/versiotiedotteet/ilmoitusmyynti-julkaisuttain.png)
+
 ### Ilmoitusmyynti vuosittain
 
 **Ilmoitusmyynti vuosittain** -raportti näyttää ilmoitusmyynnin yhteensä kuukausittain valitun vuoden ajalta. Raportilla näkyy verottomat ja verolliset yhteissummat.

@@ -130,7 +130,7 @@ Käyttöönotto:
 
 > **Huom:** Alennussäännön tarkistus toimii vain, kun myös Kampanjatunniste-kenttä on käytössä. Jos kenttä ei ole näkyvillä, asetuksissa näytetään varoitus *Alennuskoodi ei ole käytössä*.
 
-> **Huom:** Jos Alennukset-osiota ei näy Tuotteet & Julkaisut -asetuksissa, alennukset on otettava käyttöön asetuksista (**Alennukset**-valinta). Ota tarvittaessa yhteyttä TaikaTilauksen tukeen.
+> **Huom:** Jos Alennukset-osiota ei näy Tuotteet & Julkaisut -asetuksissa, alennukset on otettava käyttöön kohdasta **Asetukset → Tilausten hallinta → Käyttöönotto → Alennukset**. Ota tarvittaessa yhteyttä TaikaTilauksen tukeen.
 
 Näin koodi toimii tilauslomakkeella:
 
@@ -196,13 +196,21 @@ Voit lisäksi määrittää markkinointilupakentille omat otsikot.
 
 **Tietosuojalinkin teksti** määrittää tilauslomakkeen tietosuojaselostelinkin tekstin, esim. *Lue tietosuojaseloste*. Tyhjänä linkissä lukee *Lue tietosuojalauseke*, ja englannin- ja ruotsinkielisellä lomakkeella käytetään aina käännöstä. Linkki näkyy, kun tietosuojaselosteen osoite on annettu.
 
+Kirjautuminen ja tilauslomake välittävät myös **p5**-parametrin.
+
 ![Tilauslomake](/img/ohjeet/tilauslomake7.png)
 
 ![Tilauslomake](/img/ohjeet/tilauslomake14.png)
 
 *Tilauksen hyväksyminen -asetukset koskevat tätä kohtaa lomakkeesta.*
 
+### Tarjouksen karenssi
+
+Uusille asiakkaille tarkoitetun tarjouksen karenssi tarkistetaan myös silloin, kun tilaaja ei ole kirjautunut. Tällöin tunnistus tehdään sähköpostiosoitteella. Karenssi koskee myös kuponkituotteella tehtävää tilausta.
+
 ### Tilausvahvistus ja uudelleenohjaus
+
+Kun tilauksella on alennus, tilausvahvistuksessa näkyvät alkuperäinen hinta, alennus ja hinta alennuksen jälkeen. 
 
 **Viestipohjat**-painikkeesta siirryt suoraan **[Viestipohjat](./viestipohjat)**-välilehdelle, jossa voit muokata tilausvahvistusviestin otsikoita ja sisältöä.  
 

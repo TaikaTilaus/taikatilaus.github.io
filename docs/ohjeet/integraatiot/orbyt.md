@@ -27,6 +27,10 @@ Rivin tiedot:
 
 Viemällä hiiren tilan tai lisätiedon päälle näet selitteen ja Orbytin alkuperäisen tekstin.
 
+Lähetyshistoriasta näet myös, milloin Orbyt vastaanotti aineiston. Orbytin poikkeamalistalle siirretty lasku näkyy pysäytettynä.
+
+Orbyt-asiakkailta on piilotettu kirjeasetukset ja liitteet, joita Orbyt ei käytä. Kirjelaskun vastaanottajan osoite on sijoitettu ylemmäs, jotta se näkyy kokonaan ikkunakuoressa.
+
 **Lähetyshistoria**-painikkeesta avautuu laskun kaikkien lähetysten tapahtumat uusimmasta vanhimpaan sarakkeilla Aika, Asiakirja, Kanava, Tila, Palvelu, Tekninen koodi ja Lisätieto. Tekninen koodi on Orbytin palauttama raakakoodi (esim. MAILED, DELIVERED, HARDBOUNCE), josta on apua selvitettäessä asiaa Orbytin kanssa.
 
 Samalla laskunumerolla voi olla useita lähetyksiä: maksumuistutuksessa sama lasku lähetetään uudelleen. Historiassa näkyvät sekä alkuperäisen laskun että maksumuistutusten lähetykset, ja **Asiakirja**-sarakkeesta näet, mistä lähetyksestä on kyse. Lähetyskanava voi vaihtua lähetysten välillä, esimerkiksi sähköpostilasku ja sen jälkeen maksumuistutus kirjeenä.

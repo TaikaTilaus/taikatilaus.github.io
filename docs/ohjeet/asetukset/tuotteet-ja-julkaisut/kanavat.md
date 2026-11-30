@@ -41,3 +41,6 @@ Määritellyt kanavat lajitellaan ohjelmaan koodattuihin **kanavatyyppeihin**, k
 ![Ilmoitusosastot](/img/ohjeet/kanavat2.png)
 *LEHTI-tyyppisille kanaville määritellään ilmoitusosastot.*
 
+## Yhteislehdet
+
+Samana päivänä ilmestyville lehdille voidaan määrittää yhteislehti kanavien asetuksissa. Yhteislehti-ilmoitus tehdään yhdellä ilmoitusvarauksella, joka näkyy IlmoitusStudion haussa kaikkien yhteislehteen kuuluvien lehtien kohdalla. [Planner-siirrossa](/docs/ohjeet/integraatiot/planner) sama PDF-tiedosto siirtyy jokaisen lehden aineistoon.

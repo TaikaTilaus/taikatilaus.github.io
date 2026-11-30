@@ -33,6 +33,10 @@ Muista lopuksi **tallentaa**.
 
 ![Asetukset-välilehti - Irtonumerot](/img/ohjeet/irtonumerot3.png)
 
+Tiedot tallentuvat myös silloin, kun mukana on virheellisiä rivejä. Tallennuksen jälkeen virheelliset rivit ja korjausohjeet näytetään kentän alapuolella. Korjaa esimerkiksi lehden nimen ylimääräiset välilyönnit ja tuntemattomat lehden nimet. Virheelliset rivit eivät päädy postituslistalle.
+
+Postitusten luonnin yhteenveto näyttää valitun lehden ja päivän irtonumeroiden määrän sekä varoitukset virheellisistä riveistä. Varoitus ei estä postituksen luontia.
+
 ## Yleisiä virheitä
 
 Jos irtonumerot eivät nouse postituslistaan, tiedot on syötetty virheellisesti. 
@@ -43,7 +47,7 @@ Yleisiä virheitä ovat:
 
 ![Asetukset-välilehti - Irtonumerot](/img/ohjeet/irtonumerot-postituslista-virhe.png)
 
-- Lehden nimi on kirjoitettu väärin ja se ei vastaa lehden kirjoitusasua muualla järjestelmässä. Lehden nimi pitää olla kirjoitettuna samalla tavalla kuin Ylläpito- tai Kanavat-asetuksissa. 
+- Lehden nimi on kirjoitettu väärin ja se ei vastaa lehden kirjoitusasua muualla järjestelmässä. Lehden nimi pitää olla kirjoitettuna samalla tavalla kuin Tilausten hallinnan Lehtien tuoteryhmät -asetuksessa.
 
 ![Irtonumerot](/img/ohjeet/irtonumero-virhe2.png)
 

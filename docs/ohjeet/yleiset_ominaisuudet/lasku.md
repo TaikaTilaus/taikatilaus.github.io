@@ -269,15 +269,14 @@ Katkaisun jälkeen saldo näkyy asiakkaan tiedoissa ja sitä käytetään automa
 *Saldo näkyy asiakaskortilla laskutustietojen alla.*
 
 ## Laskujen luonti
-
 ### Yleistä laskujen luonnista
-
 ![Laskutus](/img/ohjeet/laskutus.png)
 
 **Laskujen luonti** -välilehdellä käsitellään laskutuspyynnöistä luotavat laskut ja voidaan tarkastella niitä ennen niiden muodostamista varsinaisiksi laskuiksi.
 
 Rajaavia hakukriteereitä voi aktivoida tarpeen mukaan, esimerkiksi:
 
+- **Toimitustapa** – rajaa laskutuspyynnöt yhteen lähetyskanavaan, esimerkiksi verkkolaskuihin. Näin voit muodostaa saman toimitustavan laskut kerralla.
 - **Hae vain ajopäivän laskutuspyynnöt** -kenttä – haku tuo näkyviin vain ne laskutuspyynnöt, jotka saa luoda ajopäivänä.
 
 Voit myös määrittää laskujen luontimääritykset, kuten:
@@ -297,6 +296,8 @@ Aktivoimalla **Näytä peruutetun peruutussumma** -kentän listauksessa näytet�
 Varsinainen laskutusajo tehdään valitsemalla laskutuspyynnät, joista halutaan muodostaa lasku, ja klikkaamalla **Suorita laskutusajo** -painiketta, joka näytetään haun suorittamisen jälkeen. Laskutusajo voidaan myös automatisoida tapahtuvaksi tiettynä päivänä tai ajankohtana.
 
 ![Laskutus](/img/ohjeet/laskutus8.png)
+
+Laskua ei voi luoda eikä lähettää, jos maksajan nimi puuttuu. Täydennä maksajan tiedot ennen laskutusajoa tai lähettämistä.
 
 ### Tilausmyynnin laskutusajon haut
 
@@ -322,6 +323,8 @@ Voit hakea **ilmoitusmyynnin laskutuspyyntöjä** seuraavien kriteerien avulla:
 - **Maksajan asiakasnumero**  
 - **Varausnumero**  
 - **Summa**
+
+Euromääräinen ilmoitusalennus näkyy laskulla omana rivinään.
 
 ![Laskutus](/img/ohjeet/laskutus5.png)
 

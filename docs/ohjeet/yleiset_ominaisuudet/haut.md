@@ -56,6 +56,7 @@ Voit aktivoida lisäkriteerejä, kuten:
 - **Puhelinmarkkinointi** sallittu tai kielletty  
 - **Kirjemarkkinointi** sallittu tai kielletty  
 - **Tekstiviestimarkkinointi** sallittu tai kielletty  
+- **Markkinointikielto** – valinnalla **Kyllä** haetaan markkinointikiellon perusteella.
 - **Asetus annettu** – huomioidaan vain asiakkaat, joiden asiakaskortilla on sallittu/kielletty markkinointiasetus (ei siis *tyhjiä* tai *ei tiedossa* -valintoja)  
 - **Ei estolistalaisia** – haetaan vain asiakkaat, jotka eivät ole estolistalla  
 - **Tuotteen hinta yli 0 euroa** – haetaan tilaukset, joissa tuotteen hinta on yli 0 €  
@@ -67,6 +68,7 @@ Voit aktivoida lisäkriteerejä, kuten:
 - **Tilaus lehtikohtaisesti** – paperi- ja digitilaukset samasta lehdestä tulkitaan samaksi tuotteeksi  
 - **Karsi tuotetyyppiä vaihtaneet** – jätetään pois tilaukset, joiden tyyppi on vaihtunut edellisestä tilauksesta  
 - **Tilaaja on eri kuin maksaja** - haetaan vain tilaukset, jossa tilaaja on eri kuin maksaja (lahjatilaukset, lehtivälittäjän kautta tilatut)
+- **Poista tuplakontaktit** – poistaa tuplakontaktit hakutuloksista.
 - **Jatkettu tilaus** - haetaan vain kestojatkon jatkamat kestotilaukset 
 - **Ei jatkettu tilaus** - haetaan kaikki tilaukset, paitsi kestojatkon jatkamat kestotilaukset (uudet tilaukset, määräaikaiset tilaukset)
 - **Stripen uusima tilaus** - haetaan vain Stripen uusimat kestotilaukset

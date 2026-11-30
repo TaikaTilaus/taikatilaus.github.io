@@ -1,4 +1,4 @@
----
+﻿---
 sidebar_position: 1
 description: Nykyinen TaikaTilaus – Tilaustuotteiden luonti ja muokkaus, tilaustyypin valinta kestoksi tai määräaikaiseksi, digituotteet ja hinnoittelu.
 keywords: [tilaustuote, tilaustuotteet, tilaustuotteen, tuote, tuotteet, kestotilaus, kesto, jatkuva tilaus, maaraaikainen, määräaikainen, määräaikaistilaus, maaraaikaistilaus, tilaustyyppi, tilausmuoto, digituote, digilehti, nakoislehti, näköislehti, näköislehtitilaus, tuotteen lisaaminen, tuotteen muokkaus, hinnoittelu]
@@ -26,6 +26,9 @@ Tämä ohje koskee nykyistä TaikaTilausta. Uuden TaikaTilauksen vastaava ohje: 
 - tuotteen **veroton hinta**
 - tuotteen **ALV-prosentti**
 - tuotteen **verollinen hinta**
+- **Hinnaston aktivoitumispäivä** - päivä, jolloin tuotteen uusi hinta aktivoituu tilauslomakkeelle ja tuotteelle
+- **Uusi hinta veroton** - tuotteen uusi hinta verottomana
+- **Uusi hinta verollinen** - tuotteen uusi hinta verollisena
 - **Myyntitili**
 - **ALV-velkatili**
 - **Myyntisaamiset**-tili
@@ -147,13 +150,14 @@ Lomakkeelle lisätään tai muokataan **tuotteen perustietoja**, kuten:
 - **SKU-koodi**: Tuotteen yksilöivä koodi, esimerkiksi kirjamyynnissä.
 
 ![Tilaustuotteet - Tuotteen lisääminen](/img/ohjeet/tilaustuotteet-lisaaminen7.png)
-
 Voit muuttaa tuotteen hintaa etukäteen asettamalla seuraavat kentät:
 
 - **Hinnaston aktivoitumispäivä** – ohjelma siirtää uuden hinnan automaattisesti vanhan hinnan paikalle kyseisenä päivänä.  
   Palvelimella ajetaan joka yö prosessi, joka tarkistaa aktivoitumispäivät.
-- **Uusi hinta** – tuotteen uusi hinta, joka astuu voimaan aktivoitumispäivänä.
+- **Uusi hinta** – tuotteen uusi hinta, joka astuu voimaan aktivoitumispäivänä. Uuden hinnan voi antaa myös verollisena.
 - Jos tuotteella on eri hinta erämaksuissa, voit muuttaa erähinnan vastaaviin kenttiin.
+
+[Kestojatko](/docs/ohjeet/tilaustenhallinta/kestojatko) käyttää uutta hintaa, kun uuden tilausjakson alkupäivä on aktivoitumispäivä tai myöhempi.
 
 ![Tilaustuotteet - Tuotteen lisääminen](/img/ohjeet/tilaustuotteet-lisaaminen8.png)
 

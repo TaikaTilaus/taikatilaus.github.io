@@ -15,7 +15,7 @@ Uudistuksia TaikaTilaus-tuotteeseen 1.10.–30.11.2026 välisenä aikana.
 
 - Tilaustuotteiden listassa näkyvät uuden hinnaston **aktivoitumispäivä** ja uusi hinta. Uuden hinnan voi antaa nyt myös verollisena.
 
-![Tilaustuotteiden listan sarakkeet hinnaston aktivoitumisp?iv?lle sek? uudelle verottomalle ja verolliselle hinnalle](/img/versiotiedotteet/uusi-hinta2.png)
+![Tilaustuotteiden listan hinnaston aktivoitumispäivä sekä uusi veroton ja verollinen hinta](/img/versiotiedotteet/uusi-hinta2.png)
 
 - **Kestojatko** käyttää uutta hintaa, kun uusi tilausjakso alkaa hinnaston aktivointipäivänä tai sen jälkeen. Esikatselu korostaa uuden hinnaston rivit. Katso [kestojatko-ohje](/docs/ohjeet/tilaustenhallinta/kestojatko).
 
@@ -30,7 +30,7 @@ Uudistuksia TaikaTilaus-tuotteeseen 1.10.–30.11.2026 välisenä aikana.
 - Ilmoitusvarauksen **Laskun maksaja** -kortilla näkyy osoite, johon sähköpostilasku lähtee.
 - Uusi raportti **Ilmoitusmyynti julkaisuittain** näyttää verottoman ja verollisen myynnin kanavittain ja julkaisuittain valitulta aikaväliltä.
 
-![Ilmoitusmyynti julkaisuittain -raportin hakuehdot ja veroton sek? verollinen myynti kanavittain ja julkaisuittain](/img/versiotiedotteet/ilmoitusmyynti-julkaisuttain.png)
+![Ilmoitusmyynti julkaisuittain -raportin hakuehdot sekä veroton ja verollinen myynti](/img/versiotiedotteet/ilmoitusmyynti-julkaisuttain.png)
 
 ## Yksi ilmoitusvaraus useaan lehteen
 
@@ -54,11 +54,11 @@ Uudistuksia TaikaTilaus-tuotteeseen 1.10.–30.11.2026 välisenä aikana.
 ## Postitus
 - Postitusten luonnin yhteenveto näyttää valitun lehden ja päivän irtonumeroiden määrän sekä varoituksen virheellisistä riveistä, esimerkiksi ylimääräisestä välilyönnistä tai tuntemattomasta lehden nimestä. Varoitus ei estä postituksen luontia.
 
-![Postitusten luonnin yhteenveto, jossa n?kyv?t irtonumeroiden m??r? ja varoitukset lehden nimen ylim??r?isest? v?lily?nnist? ja tuntemattomasta lehden nimest?](/img/versiotiedotteet/irtonumerot3.png)
+![Postitusten luonnin yhteenveto, irtonumeroiden määrä ja varoitukset virheellisistä lehden nimistä](/img/versiotiedotteet/irtonumerot3.png)
 
 - Irtonumerot tallentuvat asetuksissa myös virheiden kanssa, ja virheelliset rivit näytetään tallennuksen jälkeen.
 
-![Irtonumeroiden asetukset ja tallennuksen j?lkeinen ilmoitus virheellisist? riveist? sek? niiden korjausohjeet](/img/versiotiedotteet/irtonumerot2.png)
+![Irtonumeroiden asetukset ja tallennuksen jälkeiset virheelliset rivit sekä korjausohjeet](/img/versiotiedotteet/irtonumerot2.png)
 
 - Kontaktin tallennus varoittaa tuntemattomasta pakotetusta nippunumerosta.
 
@@ -105,21 +105,21 @@ Linkki uuteen käyttöliittymään on avattu käyttöön asiakas kerrallaan. Kun
 
 Asetukset löytyvät nyt aihepiireittäin, ja **Ylläpito**-välilehti on poistettu.
 
-![Asetusten aihepiireitt?in j?rjestetyt v?lilehdet ja Tuotteet & Julkaisut -ryhm?n alav?lilehdet](/img/versiotiedotteet/asetukset.png)
+![Asetusten aihepiireittäin järjestetyt välilehdet ja Tuotteet & Julkaisut -ryhmän alavälilehdet](/img/versiotiedotteet/asetukset.png)
 
 - Uudet välilehdet **Tilausten hallinta** ja **Ilmoitusten hallinta** kokoavat tilausten ja ilmoitusmyynnin asetukset. Esimerkiksi **Poliittinen mainonta (TTPA)** löytyy nyt Ilmoitusten hallinnasta.
 
-![Tilausten hallinta -v?lilehden K?ytt??notto- ja Tilausn?ytt?-asetukset sek? merkint? p??k?ytt?j?n muokkausoikeudesta](/img/versiotiedotteet/tilausten-hallinta.png)
+![Tilausten hallinnan käyttöönoton ja tilausnäytön asetukset sekä pääkäyttäjän oikeuksien merkintä](/img/versiotiedotteet/tilausten-hallinta.png)
 
-![Ilmoitusten hallinta -v?lilehden k?ytt??noton, integraatioiden ja ilmoitusvarauslomakkeen asetukset](/img/versiotiedotteet/ilmoitusten-hallinta.png)
+![Ilmoitusten hallinnan käyttöönoton, integraatioiden ja ilmoitusvarauslomakkeen asetukset](/img/versiotiedotteet/ilmoitusten-hallinta.png)
 
 - Kontaktikortin ja asiakashaun asetukset ovat **Asiakastiedot**-välilehdellä, jonka näkee nyt vain pääkäyttäjä.
 
-![Asiakastiedot-v?lilehden etusivun asiakashaun ja kontaktikortin asetukset sek? merkint? p??k?ytt?j?n muokkausoikeudesta](/img/versiotiedotteet/asetukset2.png)
+![Asiakastiedot-välilehden asiakashaun ja kontaktikortin asetukset sekä pääkäyttäjän oikeuksien merkintä](/img/versiotiedotteet/asetukset2.png)
 
 - **Laskutussäännöt** on Laskut-ryhmän oma alavälilehti, ja **Postitus- ja painoaineisto** on Postitus-ryhmässä.
 
-![Postitus-ryhm?n Postitus- ja painoaineisto -alav?lilehti, jossa ovat k?ytt??noton, niputuksen ja painoaineistojen asetukset](/img/versiotiedotteet/postitus-ja-painoainestot.png)
+![Postitus- ja painoaineisto -alavälilehden käyttöönoton, niputuksen ja painoaineistojen asetukset](/img/versiotiedotteet/postitus-ja-painoainestot.png)
 
 - Asetusten ohjetekstit ovat selkeämmät, ja merkinnät kertovat, mitkä asetukset näkyvät vain pääkäyttäjälle.
 

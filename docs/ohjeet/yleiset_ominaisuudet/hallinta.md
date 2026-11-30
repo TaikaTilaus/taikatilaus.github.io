@@ -31,6 +31,10 @@ Saat hakutulokseen lisätietoja aktivoimalla lisäkenttiä **Listan lisäkentät
 
 ![Viestit](/img/ohjeet/viestit3.png)
 
+### Sähköpostin lähettäminen uudelleen
+
+Virheeseen jääneen sähköpostin voi lähettää uudelleen suoraan viestilistasta. Rajaa haku **Lähetyksen tila** -ehdolla virheeseen jääneisiin viesteihin. Viestin esikatselusta voi lähettää kopion, jonka vastaanottajaa ja otsikkoa voi muuttaa ennen lähettämistä.
+
 ## Tunnukset
 
 **Hallintakäyttäjän hakutoiminto** mahdollistaa tilaajien käyttäjätunnusten (Maksumuuri ja OmaPalvelu) etsimisen.  
@@ -349,6 +353,10 @@ Voit siirtyä edelliseen tai seuraavaan asiakkaaseen **Edellinen** / **Seuraava*
 
 7. Käsittele tiedot Excelissä haluamallasi tavalla ja **sovi TaikaTilauksen kanssa** tietojen tuomisesta takaisin järjestelmään.  
    Ole tarkkana, että **rivien KontaktiID-arvot pysyvät oikeilla riveillä.**
+
+## Excel-tuonti
+
+Excel-tuonti tunnistaa asiakkaan jäsennumerolla ja estää poikkeavan tuonnin. Tarkista tuonnin ilmoitukset ja korjaa tiedot ennen jatkamista. Aiemmat tuonnit ja linkki ajoraporttiin näkyvät tuonnin yhteydessä. Tarkista ajoraportista tuonnin tulos.
 
 ## Tiedostojen siirto
 

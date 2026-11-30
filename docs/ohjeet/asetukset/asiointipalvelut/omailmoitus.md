@@ -92,6 +92,10 @@ Esimerkin tunnisteet ovat havainnollistavia. Korvaa ne oman järjestelmäsi myyn
 
 ![OmaIlmoitus](/img/ohjeet/rivi-ilmoitusten-osastot.png)
 
+## Ilmoitustyyppien lisäasetukset
+
+Ilmoitusosaston voi määrittää ilmoitustyypeittäin. Rivi-ilmoituksille voi määrittää rivimäärän ylärajan, aihekentän ja tasauksen. Kehysilmoituksissa voi käyttää osastovalintaa. Kuolinilmoituksissa voidaan käyttää asiakkaan omaa kuvastoa, fontteja ja esimerkkikuvia.
+
 ## Suunnittelu
 
 Alla oleviin kentiin voit laittaa sovelluksen eri sivuilla olevia ohjetekstejä HTML-muodossa.
@@ -113,3 +117,10 @@ Alla oleviin kentiin voit laittaa sovelluksen eri sivuilla olevia ohjetekstejä 
 
 ![OmaIlmoitus](/img/ohjeet/omailmo-maksu.png)
 
+## Ilmoittajan näkymä ja hyväksyntä
+
+Mallisivulla kuva havainnollistaa ilmoituksen koon suhteessa lehden sivuun. Kuvan vaatimukset näkyvät kuvanvalintapainikkeen yläpuolella, ja liian suuri kuva pienennetään automaattisesti ennen lähetystä. Esikatselu vastaa valmista PDF-tiedostoa myös puhelimessa. Liian pitkän ilmoituksen varoitus perustuu samaan tarkistukseen kuin PDF.
+
+Kalenteri näyttää vain valitun lehden julkaisut ja avautuu ensimmäisen valittavan julkaisupäivän kuukauteen. Usean julkaisupäivän yhteishinta näkyy ennen tilausta, ja hintoihin on merkitty arvonlisävero.
+
+Kun ilmoitus hyväksytään hallinnassa, siitä muodostuu valmis tuotettu ilmoitus tiedostonimellä `<varausnumero>.pdf`. Varausnumero näkyy laskulla ja kuitilla. Verkkomaksun kuitti on maksutosite: siinä näkyvät maksutapa ja merkintä maksusta. Maksuehtoja tai viivakoodia ei näytetä.
