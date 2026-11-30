@@ -27,7 +27,7 @@ Uudistuksia TaikaTilaus-tuotteeseen 1.10.–30.11.2026 välisenä aikana.
 
 ## Yksi ilmoitusvaraus useaan lehteen
 
-Samana päivänä ilmestyvien lehtien **yhteislehti-ilmoitus** voidaan hoitaa yhdellä ilmoitusvarauksella. Varaus näkyy IlmoitusStudiossa kaikkien siihen kuuluvien lehtien haussa ja siirtyy Planneriin jokaisen lehden aineistoon samalla PDF-tiedostolla. Yhteislehdet määritellään asetuksissa kanavien yhteydessä.
+- Samana päivänä ilmestyvien lehtien **yhteislehti-ilmoitus** voidaan hoitaa yhdellä ilmoitusvarauksella. Varaus näkyy IlmoitusStudiossa kaikkien siihen kuuluvien lehtien haussa ja siirtyy Planneriin jokaisen lehden aineistoon samalla PDF-tiedostolla. Yhteislehdet määritellään asetuksissa kanavien yhteydessä.
 
 ## Tilauslomake
 - Alennussäännöt ovat käytettävissä myös tilauksissa ja tilauslomakkeelle voi antaa alennuskoodin.
@@ -40,6 +40,11 @@ Samana päivänä ilmestyvien lehtien **yhteislehti-ilmoitus** voidaan hoitaa yh
 - Virheeseen jääneen sähköpostin voi lähettää uudelleen viestilistasta. Esikatselusta voi lähettää kopion, jonka vastaanottajaa ja otsikkoa voi muuttaa.
 - Kontaktin tallennus varoittaa tuntemattomasta pakotetusta nippunumerosta.
 - Asiakaskortin sähköpostiosoitteen päällekkäisyystarkistus ei enää huomioi kokonaan poistettuja kontakteja.
+
+## Postitus
+- Postitusten luonnin yhteenveto näyttää valitun lehden ja päivän irtonumeroiden määrän sekä varoituksen virheellisistä riveistä, esimerkiksi ylimääräisestä välilyönnistä tai tuntemattomasta lehden nimestä. Varoitus ei estä postituksen luontia.
+- Irtonumerot tallentuvat asetuksissa myös virheiden kanssa, ja virheelliset rivit näytetään tallennuksen jälkeen.
+- Kontaktin tallennus varoittaa tuntemattomasta pakotetusta nippunumerosta.
 
 ## Laskutus ja maksut
 
@@ -71,6 +76,15 @@ Katso [Stripe-ohje](/docs/ohjeet/integraatiot/stripe#stripegateway).
 ## Uusi TaikaTilaus
 
 Linkki uuteen käyttöliittymään on avattu käyttöön asiakas kerrallaan. Kun se on käytössä, linkki löytyy **Omat tiedot** -valikosta. Katso [uuden version ohjeet](/docs/uusi_versio/yleista).
+
+## Asetukset on järjestetty uudelleen
+
+Asetukset löytyvät nyt aihepiireittäin, ja **Ylläpito**-välilehti on poistettu.
+
+- Uudet välilehdet **Tilausten hallinta** ja **Ilmoitusten hallinta** kokoavat tilausten ja ilmoitusmyynnin asetukset. Esimerkiksi **Poliittinen mainonta (TTPA)** löytyy nyt Ilmoitusten hallinnasta.
+- Kontaktikortin ja asiakashaun asetukset ovat **Asiakastiedot**-välilehdellä, jonka näkee nyt vain pääkäyttäjä.
+- **Laskutussäännöt** on Laskut-ryhmän oma alavälilehti, ja **Postitus- ja painoaineisto** on Postitus-ryhmässä.
+- Asetusten ohjetekstit ovat selkeämmät, ja merkinnät kertovat, mitkä asetukset näkyvät vain pääkäyttäjälle.
 
 ## Korjauksia
 
