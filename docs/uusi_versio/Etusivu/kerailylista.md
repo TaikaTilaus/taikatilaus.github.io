@@ -75,8 +75,6 @@ Hakuehtojen oikealla puolella näkyvä luku, esimerkiksi **31 / 31 asiakasta**, 
 
 ## Asiakkaiden valitseminen
 
-## Asiakkaiden valitseminen
-
 Valitse yksittäinen asiakas napsauttamalla rivin vasemmassa reunassa olevaa valintaruutua. Otsikkorivin valintaruutu valitsee kaikki hakutuloksen asiakkaat, myös muilla sivuilla olevat. Valittujen määrä näkyy listan yläpuolella (Valittu N).
 
 Toiminnot-kohdassa näkyy, montaako asiakasta toiminto koskee, ja teksti **valitut** tai **suodatetut**.

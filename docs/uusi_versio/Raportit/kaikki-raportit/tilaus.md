@@ -107,12 +107,25 @@ Tätä raporttia ei ole vielä tuotu uuteen järjestelmään.
 
 ## Tilauslahjat
 
-Raportti listaa tilaukset, joilla on tilauslahja, ja näyttää lahjan.
+### Mitä raportissa on
 
-Hakuehdot:
+- Vain **maksetut** tilaukset, joilla on tilauslahja. Poistettuja tilauksia ei näytetä.
+- **Aikaväli haetaan** valitsee, mihin päivään aikaväli kohdistuu: **Maksupäivä** (oletus), **Tilauspäivä** tai **Tilauksen alkamispäivä**. Rivit ovat valitun päivän mukaan uusin ensin.
+- **Karsi lähetetyt** jättää raportista pois lähetetyiksi merkityt lahjat. Oletuksena valinta ei ole päällä. Juuri rastitettu rivi poistuu tuloksista, kun painike aktivoidaan ja raportti haetaan uudelleen.
+- Oletussarakkeet: Tilausnro, Tilauspvm, Tuote, Tilauslahja, Asiakasnro, Tilaaja, Tilaajan osoite, Laskun numero, Maksettu päivä, Lähetetty.
+- Oletuksena piilossa: Alkupäivä, Loppupäivä, Peruutuspäivä, Peruutuksen syy, Maksaja, Laskun päivä ja Maksettu summa. Ne saa näkyviin **Sarakkeet**-painikkeesta. Viennit sisältävät näkyvät sarakkeet.
 
-- **Alkupäivä**
-- **Loppupäivä (tilauspäivä)**
+### Kuvaaja
+
+- Näyttää oletuksena tilausten kappalemäärän lahjoittain, suurin ensin.
+- Eri tavoin kirjoitetut lahjan nimet lasketaan erikseen.
+
+### Lahjan merkitseminen lähetetyksi
+
+1. Rastita rivin **Lähetetty**-ruutu. Merkintä tallentuu heti ja päivämäärä näkyy ruudun vieressä.
+2. Rastin poistaminen poistaa merkinnän.
+
+Merkintä säilyy uloskirjautumisen jälkeen ja näkyy kaikille käyttäjille. Toisen käyttäjän merkintä näkyy, kun raportti haetaan uudelleen. Jokainen muutos kirjautuu tilauksen muutoslokiin. Vienneissä näkyy päivämäärä ilman valintaruutua.
 
 ## Tilausten hyvityspidennykset
 

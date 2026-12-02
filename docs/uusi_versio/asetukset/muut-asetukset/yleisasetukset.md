@@ -14,7 +14,9 @@ Kunkin muutoksen jälkeen kohdan viereen tulee teksti **Tallennettu**. Asetukset
 
 Palaa asetusten etusivulle napsauttamalla **Palaa asetuksiin.**
 
-## Tuotteiden hinnat tilauslomakkeella
+## Tilauslomakkeen asetukset
+
+### Näytä tuotteiden hinnat verollisina 
 
 Valinta määrää, näytetäänkö tuotteiden hinnat uuden tilauksen **Tuote**-valintalistassa verollisina vai verottomina.
 
@@ -23,9 +25,19 @@ Valinta määrää, näytetäänkö tuotteiden hinnat uuden tilauksen **Tuote**-
 
 Alv-prosentti on tuotteen oma (**[Tuotteet-sivun](../tuotteet.md) ALV %**). Asetus vaikuttaa vain listan näyttöön. Tuotteen hinta tallennetaan edelleen ilman arvonlisäveroa, ja tilauksen verollinen summa lasketaan kuten ennenkin. Oletuksena valinta on päällä.
 
-## Tilauslahja-kenttä tilauksen lomakkeella
+### Tilauslahja-kenttä tilauksen lomakkeella
 
-Kortin **Tuotteiden hinnat tilauslomakkeella** alla on valinta **Näytä Tilauslahja-kenttä tilauslomakkeella** (oletuksena pois). Kun se on päällä, [Tilaukset-sivun](../../tilaukset.md) Uusi tilaus- ja Muokkaa tilausta -lomakkeella on vapaatekstikenttä **Tilauslahja** (enintään 100 merkkiä), johon henkilökunta voi kirjata tilauksen lahjan. Piilotettu kenttä säilyttää tilaukselle jo tallennetun arvon.
+Kortissa **Tilauslomakkeen asetukset** on valinta **Näytä Tilauslahja-kenttä tilauslomakkeella** (oletuksena pois). Kun se on päällä, [Tilaukset-sivun](../../tilaukset.md) Uusi tilaus- ja Muokkaa tilausta -lomakkeella on vapaatekstikenttä **Tilauslahja** (enintään 100 merkkiä), johon henkilökunta voi kirjata tilauksen lahjan. Piilotettu kenttä säilyttää tilaukselle jo tallennetun arvon. Kenttään tulee tieto myös asiakkaan tilauslomakkeella valitsemasta tilauslahjasta.
+
+### Myyjät
+
+Lisää tästä kohdasta tilausmyyjiä, jotka voit lisätä tilauslomakkeella tilauksen myyjäksi. 
+
+Kirjoita nimi kenttään **Uusi myyjä** ja paina **Lisää**. Nimen voi poistaa sen vieressä olevasta rastista.
+
+Lähtöarvot kopioidaan vanhan TaikaTilauksen asetuksesta `TILAUSMYYJÄT`. Myöhemmät muutokset tallennetaan vain uuden sovelluksen asetukseen (`APP_TILAUSMYYJAT`), eivätkä ne näy vanhassa.
+
+Nimen poistaminen listalta ei poista sitä aiemmilta tilauksilta. Katso myös [tilausten haku ja tilauslomake](../../tilaukset.md).
 
 ## Tuotteet-sivun kentät
 

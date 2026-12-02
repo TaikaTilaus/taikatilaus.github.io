@@ -52,6 +52,8 @@ Voit rajata tilauksia seuraavilla lisähakuehdoilla:
 | **Maksettu-tila** | Maksettu tai Avoin. |
 | **Katkaistu** | Katkaistu (katkaisupäivä annettu) tai Ei katkaistu. |
 | **Katkaisun syy** | Rajaa katkaistut tilaukset katkaisun syyn mukaan. Voit valita useita. |
+| **Myyjä** | Valitse yksi tai useampi myyjä. Vaihtoehdoissa ovat asetusten myyjät ja tilauksille jo tallennetut arvot. |
+| **Tilauslahja** | Valitse **Vain tilaukset, joilla on tilauslahja**. |
 | **Maa** | Rajaa tilaajan osoitteen maan mukaan: Suomi, Ulkomaat (muu kuin Suomi) tai yksittäinen maa. |
 | **Tilaaja ja maksaja** | Sama tilaaja ja maksaja tai Eri tilaaja ja maksaja. |
 | **Piilota poistetut tilaukset** | Poistetut tilaukset näytetään oletuksena himmennettyinä. Valinta piilottaa ne. |
@@ -100,6 +102,8 @@ Voit rajata hakua myös tuoteryhmien ja tuotteiden perusteella.
 3. Napsauta **Hae**.
 
 Voit valita useita tuoteryhmiä ja tuotteita. Valinnat näkyvät valikoiden alapuolella. Poista yksittäinen valinta napsauttamalla sen vieressä olevaa **rastia**. Tuotesuodatus toimii tuotteen tunnisteen (**TuoteID**) mukaan.
+
+Voit hakea tuotteita Lisää tuote -valikosta kirjoittamalla valikon hakukentään yhden tai useamman sanan. Kaikkien sanojen pitää löytyä tuotteen nimestä. Valitse tuote hiirellä tai paina **Enter**, jolloin ensimmäinen osuma valitaan. **Esc** tai napsautus valikon ulkopuolelle sulkee valikon.
 
 ![Tilausten rajaus tuoteryhmän ja tuotteen mukaan](/img/versio2/tilaukset4.png)
 

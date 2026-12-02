@@ -93,6 +93,8 @@ Käytettävissä olevat ryhmät määritetään kohdassa [**Asetukset → Asiaka
 
 **Tuoteryhmä ja tuote.** Lisää tuoteryhmä valikosta Lisää tuoteryhmä…. Valitut ryhmät näkyvät värillisinä merkkeinä, jotka voit poistaa rastilla. Tuote valitaan aina tuoteryhmän kautta. Lisää tuote -valikko aktivoituu, kun olet valinnut tuoteryhmän. Jos et valitse tuotetta, haku käyttää kaikkia valittujen tuoteryhmien tuotteita.
 
+Kirjoita **Lisää tuote…** -valikon hakukenttään yksi tai useampi sana. Kaikkien sanojen pitää löytyä tuotteen nimestä. Valitse tuote hiirellä tai paina **Enter**, jolloin ensimmäinen osuma valitaan. **Esc** tai napsautus valikon ulkopuolelle sulkee valikon.
+
 Saman tilauksen on täytettävä kaikki valinnat. Poistettuja tilauksia ei huomioida.
 
 **Aktiivinen tilaaja ja Passiivinen tilaaja.** Kytkimillä haet asiakkaat tilaajuuden mukaan:

@@ -87,3 +87,7 @@ Kirjoita uusi salasana **Uusi salasana** -kenttään tai luo salasana napsauttam
 Tallenna muutokset napsauttamalla **Tallenna**. Voit poistua tallentamatta muutoksia napsauttamalla **Peruuta**.
 
 ![Käyttäjän tietojen muokkaus ja uuden salasanan määrittäminen](/img/versio2/kayttajat2.png)
+
+### Kirjautumisoikeuden poistaminen
+
+Käyttäjän pääsy poistetaan vanhassa TaikaTilauksessa poistamalla käyttäjä tai asettamalla `TunnusVoimassaSaakka`. Katso myös [kirjautumisen saatavuus](../yleista.md#kirjautuminen).
