@@ -25,6 +25,7 @@ const sidebars = {
     'pikaohjeet/erapaivan-siirto',
     'pikaohjeet/hyvityslasku',
     'pikaohjeet/hyvityslasku-poisto',
+    'pikaohjeet/myynnin-laskutus',
     'pikaohjeet/ilmoitusvarauslomake',
     'pikaohjeet/jakelun-keskeytys',
     'pikaohjeet/kaksivaiheinen-tunnistautuminen',
