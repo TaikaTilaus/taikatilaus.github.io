@@ -23,6 +23,7 @@ Osiossa näkyvät varaukset, joissa asiakas on varaajana tai maksajana.
 | **Tuote** | Myyntituote ja ilmoitusosasto. |
 | **Koko** | Ilmoituksen koko. |
 | **Summa** | Varauksen summa ilman arvonlisäveroa. |
+|  **Lasku luodaan** | Näyttää laskun luontipäivän. Jos lasku on jo luotu, sen numero on linkki laskuun. | 
 
 Rivi on korostettu, jos tilaaja ja maksaja ovat eri asiakkaat. Kun viet hiiren rivin päälle, näet selitteen **Korostettu: tilaaja ja maksaja ovat eri asiakkaat**. Osapuolet näkyvät **Tilaaja**- ja **Maksaja**-sarakkeissa.
 

@@ -115,6 +115,8 @@ Tätä raporttia ei ole vielä tuotu uuteen järjestelmään.
 - Oletussarakkeet: Tilausnro, Tilauspvm, Tuote, Tilauslahja, Asiakasnro, Tilaaja, Tilaajan osoite, Laskun numero, Maksettu päivä, Lähetetty.
 - Oletuksena piilossa: Alkupäivä, Loppupäivä, Peruutuspäivä, Peruutuksen syy, Maksaja, Laskun päivä ja Maksettu summa. Ne saa näkyviin **Sarakkeet**-painikkeesta. Viennit sisältävät näkyvät sarakkeet.
 
+Tilausnumero avaa tilauksen ja laskun numero laskun.
+
 ### Kuvaaja
 
 - Näyttää oletuksena tilausten kappalemäärän lahjoittain, suurin ensin.
@@ -146,7 +148,44 @@ Hakuehdot:
 
 ## Tilaustulojen jaksotus
 
-Tätä raporttia ei ole vielä tuotu uuteen järjestelmään.
+**Raportit → Tilaus → Tilaustulojen jaksotus** kertoo kuukausittain, kuinka paljon tilausmyynnistä kuuluu kunkin kuukauden tuotoksi ja kuinka paljon on kuukauden lopussa vielä toimittamatta eli **siirtovelkaa**. Summat ovat aina verottomia ja tulevat laskujen tiliöinneistä.
+
+### Hakuehdot
+
+- **Peruste:** *laskuperusteinen* jaksottaa luotujen tilauslaskujen myynnin, *suoritusperusteinen* vain maksetun osuuden.
+- **Kuukausi alkaen** ja **Kuukausi päättyen:** oletuksena edellinen kuukausi. Tulevat kuukaudet lasketaan ennusteena.
+- **Myyntitili:** rajaa raportin valittuihin tileihin.
+- **Näkymä:**
+  - *Yhteenveto:* tili riveittäin, jaksotusvienti ja Tiedoksi-rivit.
+  - *Kuukausittain:* tilit kuukausi kerrallaan ja kuukauden tila.
+  - *Tilauksittain:* jokainen tilaus ja tili omana rivinään.
+
+Hakuehtojen ja sarakkeiden ⓘ-ikoni kertoo, mitä kenttä tarkoittaa. **Raportin kuvaus** -painike avaa laskentasäännöt esimerkkeineen.
+
+### Raportin asetukset
+
+**Raportin asetukset** -painikkeen asetukset koskevat koko yritystä. Kaikki näkevät ne, mutta vain pääkäyttäjä voi muuttaa niitä.
+
+| Asetus | Merkitys |
+|---|---|
+| Peruste, jolla raportti avautuu | Laskuperusteinen tai suoritusperusteinen. |
+| Jakotapa | Päivien tai ilmestymisten mukaan. |
+| Tuoteryhmien julkaisukanavat | Rivit muotoa `tuoteryhmä=kanava`, esim. `TAIKANAKKA=TaikaNakka`. |
+| Jaksotettavat myyntitilit | Yksi tilinumero riville. Tyhjä = tilaustuotteiden kaikki myyntitilit. |
+| Jaksotuksen ensimmäinen kuukausi | Muodossa KK/VVVV, esim. 01/2026. |
+| Kirjanpidon peruste | Peruste, jolla jaksotusvienti tehdään. |
+| Siirtovelkatili | Pakollinen, kun kirjanpidon peruste on valittu. Tilin pitää olla tilikartassa (Asetukset → Tilit). |
+
+### Kuukauden sulkeminen
+
+Suljetun kuukauden luvut tallennetaan, eivätkä ne enää muutu, vaikka tilauksia, laskuja tai maksuja muutettaisiin jälkikäteen.
+
+1. Napsauta **Kuukauden sulkeminen**.
+2. Napsauta **Sulje [kuukausi]** halutun perusteen riviltä, tai **Sulje molemmat perusteet**.
+
+- Kuukaudet suljetaan järjestyksessä ja vasta kuukauden päätyttyä.
+- Jälkikäteiset muutokset näkyvät ensimmäisessä avoimessa kuukaudessa.
+- Kuukauden sulkee pääkäyttäjä. Viimeisimmän suljetun kuukauden voi avata vain ylläpitäjä, ja syy on annettava.
 
 ## Tilaustuotteet
 
@@ -174,9 +213,12 @@ Hakuehdot:
 - **Alkupäivä**
 - **Loppupäivä**
 - **Aikaväli koskee**
-- **Jatketut mukaan**
+- **Jatketut mukaan:** Ei (oletus) tai Kyllä.
+- **Vain uudet tilaajat:** näyttää vain tilaajan ensimmäiset tilaukset. Tarkistus tehdään asiakaskortin mukaan, joten saman henkilön tupla-asiakkuus näyttää uudelta tilaajalta.
 - **Tuoteryhmä**
 - **Tuote**
+
+**Jatkettu**-sarakkeessa näkyy JATKO tai EI.
 
 Kuvaajan voi ryhmitellä tuoteryhmän tai tuotteen mukaan.
 

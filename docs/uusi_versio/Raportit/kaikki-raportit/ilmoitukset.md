@@ -26,6 +26,10 @@ Hakuehdot:
 - **Kanava (tyhjä = kaikki)**
 - **Asiakastyyppi (tyhjä = kaikki)**
 
+## Ilmoitusmyynti julkaisuittain
+
+**Raportit → Ilmoitukset → Ilmoitusmyynti julkaisuittain** näyttää rivin jokaisesta julkaisusta: kanava, julkaisu, numero sekä myynti verottomana ja verollisena. Alimpana on yhteissumma. Valitse aikaväli (julkaisun ilmestymispäivä) ja tarvittaessa yksi tai useita kanavia. Netti- ja radiovaraukset, joilla ei ole julkaisua, eivät ole mukana.
+
 ## Ilmoitusmyynti vuosittain
 
 Tätä raporttia ei ole vielä tuotu uuteen järjestelmään.

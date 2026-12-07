@@ -33,12 +33,13 @@ Valikoissa ovat vain ne myyjät ja kanavat, joilla on myyntiä valitulla aikavä
 
 **Julkaisu**-valinta tulee näkyviin vasta, kun olet valinnut **Kanava**-valinnasta vähintään yhden kanavan, jolla on julkaisuja valitulla aikavälillä. Kanavalla, jolla ei ole julkaisuja (esim. nettisivut), valintaa ei näytetä. Jos vaihdat kanavaa, valinnat, joita uudella kanavalla ei ole, poistuvat.
 
-Pikavalinnat **Kuluva kuukausi**, **Edellinen kuukausi** ja **Kuluva vuosi** asettavat aikavälin. Sivu päivittyy heti, kun muutat jotakin rajausta. Jos syötät loppupäivän alkupäivää aikaisemmaksi, sivu vaihtaa ne keskenään.
+Hae kirjoittamasi **Ilmestyy**-päivämäärät **Hae**-painikkeella tai Enterillä. Pikavalinnat **Kuluva kuukausi**, **Edellinen kuukausi** ja **Kuluva vuosi** sekä Myyjä-, Kanava- ja Julkaisu-valinnat hakevat heti. Jos syötät loppupäivän alkupäivää aikaisemmaksi, sivu vaihtaa ne keskenään.
 
-**Tyhjennä valinta** poistaa valinnat. 
+**Tyhjennä** palauttaa kaikki hakuehdot alkutilaan.
 
-Kaikki rajaukset vaikuttavat yhteenvetolukuihin, taulukkoon, kaavioihin sekä **Uusimmat varaukset**- ja T**ulevat ilmestymiset** -listoihin. Uusimmat- ja Tulevat-listoihin ei kuitenkaan vaikuta Ilmestyy-aikaväli, vaan niillä on omat vuorokausirajauksensa.
+Kaikki rajaukset vaikuttavat yhteenvetolukuihin, taulukkoon, kaavioihin sekä **Uusimmat varaukset**- ja **Tulevat ilmestymiset** -listoihin. Uusimmat- ja Tulevat-listoihin ei kuitenkaan vaikuta Ilmestyy-aikaväli, vaan niillä on omat vuorokausirajauksensa.
 
+**Uusimmat varaukset**- ja **Tulevat ilmestymiset** -listat päivittyvät heti, kun muutat päivien tai rivien määrää.
 ## Yhteenvetoluvut
 
 Rajausten alla on kolme lukua:
@@ -54,6 +55,8 @@ Jos valitulla aikavälillä ei ole yhtään myytyä varausta, sivulla lukee *"Ei
 Taulukossa on yksi rivi jokaiselle kanavalle ja yksi sarake jokaiselle kuukaudelle. Kuukausi on julkaisun ilmestymispäivän mukainen. Jokaisessa solussa ovat varausten määrä ja veroton summa, esimerkiksi **"12 kpl · 3 450,00 €"**. Tyhjä solu näkyy viivana. Viimeisessä sarakkeessa ja viimeisellä rivillä ovat yhteensä-luvut.
 
 Jos olet valinnut yhden myyjän, kortin otsikossa näkyy myyjän nimi. Näin voit tehdä omasta myynnistäsi listan: valitse oma nimesi **Myyjä**-valikosta. Jos valitset useita myyjiä, taulukossa on lisäksi **Myyjä**-sarake, ja jokaisella myyjällä on omat rivinsä.
+
+Ilman myyjävalintaa kuukauden solussa näkyvät kaikkien myyjien luvut.
 
 ### Taulukon vieminen
 

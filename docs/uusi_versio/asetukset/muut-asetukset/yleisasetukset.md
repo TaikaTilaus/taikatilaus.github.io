@@ -33,7 +33,7 @@ Kortissa **Tilauslomakkeen asetukset** on valinta **Näytä Tilauslahja-kenttä 
 
 Lisää tästä kohdasta tilausmyyjiä, jotka voit lisätä tilauslomakkeella tilauksen myyjäksi. 
 
-Kirjoita nimi kenttään **Uusi myyjä** ja paina **Lisää**. Nimen voi poistaa sen vieressä olevasta rastista.
+Kirjoita nimi kenttään **Uusi myyjä** ja paina **Lisää**. Nimessä ei voi olla puolipistettä. Kun myyjiä on määritelty, tilauksen lomakkeella näkyy **Myyjä**-kenttä. Nimen voi poistaa sen vieressä olevasta rastista.
 
 Lähtöarvot kopioidaan vanhan TaikaTilauksen asetuksesta `TILAUSMYYJÄT`. Myöhemmät muutokset tallennetaan vain uuden sovelluksen asetukseen (`APP_TILAUSMYYJAT`), eivätkä ne näy vanhassa.
 

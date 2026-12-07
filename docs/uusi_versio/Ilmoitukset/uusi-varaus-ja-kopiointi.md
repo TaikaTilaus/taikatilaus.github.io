@@ -102,6 +102,25 @@ Avaa kopiointi-ikkuna:
 
 Ikkunan otsikkona on *Kopioi ilmoitusvaraus N*.
 
+### Kopiointi toiselle asiakkaalle
+
+1. Avaa **Kopioi**-ikkuna varaukselta tai Ilmoitukset-listalta.
+2. Napsauta **Vaihda asiakas** ja hae uusi asiakas. **Palauta alkuperäinen** peruu vaihdon.
+3. Valitse **Säilytä eri maksaja** vain, jos sama maksaja maksaa myös kopion.
+4. Valitse julkaisut ja aineisto ja kopioi.
+
+Kun asiakas vaihtuu:
+
+- Kopio saa oman myynnin. Alkuperäinen varaus ei muutu.
+- Yhteyshenkilöt, ilmoitusmääräin ja laskun tuoterivin lisätieto tyhjennetään.
+- Hinta, alennus ja laskutustapa säilyvät, joten tarkista ne.
+- Jaettuun aineistoon ei voi liittää, mutta aineiston voi kopioida.
+- Myyntikiellossa olevalle asiakkaalle ei voi kopioida.
+
+:::note
+Myyntipaketin varauksen kopio laskutetaan omalla hinnallaan, ei paketin hinnalla.
+:::
+
 ### Kopiointi samaan kanavaan
 
 1. Jätä **Kanava**-valinnaksi varauksen kanava (merkintä *sama kuin varauksella*).
@@ -109,7 +128,7 @@ Ikkunan otsikkona on *Kopioi ilmoitusvaraus N*.
 3. Valitse **Aineisto**: **Ei aineistoa**, **Kopioi myös aineisto** tai **Liitä samaan jaettuun aineistoon**. Ks. [Aineisto](#aineisto-ja-jaettu-aineisto).
 4. Napsauta **Kopioi N julkaisulle**.
 
-Jokaiselle valitulle julkaisulle luodaan oma varaus samoilla tiedoilla. Vain julkaisu, sen päivät ja tila muuttuvat, ja tila päätellään kuten uudella varauksella.
+Jokaiselle valitulle julkaisulle luodaan oma varaus samoilla tiedoilla. Samalle asiakkaalle kopioitaessa vain julkaisu, sen päivät ja tila muuttuvat, ja tila päätellään kuten uudella varauksella.
 
 Jos et valitse julkaisua, tehdään yksi kopio samalle julkaisulle, ja siirryt suoraan kopioon. Sen tila on ALUSTAVA.
 
@@ -155,8 +174,8 @@ Jos alkuperäinen varaus ei ole jaetussa aineistossa ja valitset **Liitä samaan
 
 ### Mitä kopioidaan
 
-- Kopio kuuluu samaan myyntiin kuin alkuperäinen varaus.
-- Kaikki tiedot kopioidaan paitsi hyväksyntätiedot, lokit ja siirtotiedot.
+- Samalle asiakkaalle tehty kopio kuuluu samaan myyntiin kuin alkuperäinen varaus. Toiselle asiakkaalle tehty kopio saa oman myynnin.
+- Tiedot kopioidaan lukuun ottamatta hyväksyntätietoja, lokeja ja siirtotietoja sekä asiakkaan vaihdossa tyhjennettäviä tietoja.
 - Tiedostot kopioidaan vain, kun valitset **Kopioi myös aineisto**. **Liitä samaan jaettuun aineistoon** -valinnalla kopiot saavat vain jaetut tiedostot.
 - Asiakasalennuksen tiedot eivät kopioidu, mutta alennusprosentti ja euroalennus kopioituvat.
 - Kopio saa oman laskutuspyyntönsä kuten uusi varaus.

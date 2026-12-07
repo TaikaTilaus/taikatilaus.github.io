@@ -57,3 +57,7 @@ Kun uusi [OmaPalvelu](../../asetukset/omapalvelu/index.md) on käytössä, **Kir
 **Tunnuksen poistaminen.** Napsauta ikkunan alareunan Poista tunnus.
 
 Jos tunnuksen jokin toiminto epäonnistuu, ikkunassa näkyy virheilmoitus.
+
+## Asiakkaan itse luoma tunnus
+
+Kun asiakas luo itse tunnuksen ja asiakaskortin sähköposti on tyhjä, tunnuksen sähköposti kirjoitetaan kortille. Huomio syntyy vain tunnuksista, joissa asiakaskortilla on eri sähköposti.

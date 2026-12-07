@@ -59,6 +59,8 @@ Vapaan haun kentässä voit kirjoittaa:
 
 Vapaa haku toimii yhdessä muiden hakuehtojen kanssa. Kun haet asiakkaalla, tarkista siis myös aikaväli.
 
+Vapaa haku löytää myös **ilmoitusmääräimen** tekstistä. Hakusana korostetaan listassa.
+
 ### Kanava ja Julkaisu
 
 **Julkaisu**-valikossa ovat aikavälin julkaisut, ja kunkin kanavan seuraava julkaisu on ylimpänä. Julkaisu-valikossa ensimmäisenä oleva seuraava julkaisu vaihtuu julkaisun ilmestymispäivänä kello 00:00.
@@ -87,6 +89,7 @@ Avaa lisähakuehdot napsauttamalla hakurivin **Lisähakuehdot**-painiketta. Pain
 | **Tuote** | Myyntituote. Valikossa ovat aikavälin varausten tuotteet. Poistetut tuotteet näkyvät valikossa vain, jos se on otettu käyttöön asetuksista. |
 | **Ilmoitusosasto** | Ilmoitusosasto, esimerkiksi etusivu tai kuolinilmoitukset. |
 | **Myynti** | Myynnin numero. Haetaan kaikista varauksista muista hakuehdoista riippumatta. |
+| **Määräin** | Hakee ilmoitusmääräimen tekstistä. Kaikkien kirjoitettujen sanojen on löydyttävä, mutta järjestyksellä ei ole väliä. Haun aikana Määräin-sarake näyttää koko tekstin. |
 | **Ilman aikaa** | Näyttää vain varaukset, joilla ei ole alkupäivää. Aikaväli ei silloin rajaa hakua. |
 | **Vain poliittiset** | Näyttää vain poliittisiksi mainoksiksi merkityt varaukset. |
 | **Näytä maksajavaraukset** | Tuo listalle yhteisilmoitusten maksajavaraukset. Ne ovat oletuksena piilossa, mutta asiakkaalla ja numerolla haettaessa ne näkyvät aina. Valinta näkyy vain, jos maksajajako on käytössä. |
@@ -195,6 +198,7 @@ Oletuksena näkyvät sarakkeet ovat Varausnro, Tila, Myynti, Aikaleima, Julkaisu
 | **Myyjä** | Varauksen myyjä. |
 | **Julk. lisätiedot** | Varauksen julkiset lisätiedot. |
 | **Laskutuksen lisätiedot** | Lisätiedot laskuttajalle. |
+| **Pmm-hinta** | Sarake näyttää toteutuneen verottoman summan jaettuna palstojen ja korkeuden tulolla. Alennukset sisältyvät hintaan. Sarake on tyhjä, jos kokoa ei ole, sekä paketti- ja jaksovarauksilla.|
 
 Pitkät tekstit näytetään yhdellä rivillä katkaistuina. Koko teksti näkyy, kun viet hiiren tekstin päälle.
 

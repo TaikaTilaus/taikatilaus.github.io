@@ -93,7 +93,7 @@ Käytettävissä olevat ryhmät määritetään kohdassa [**Asetukset → Asiaka
 
 **Tuoteryhmä ja tuote.** Lisää tuoteryhmä valikosta Lisää tuoteryhmä…. Valitut ryhmät näkyvät värillisinä merkkeinä, jotka voit poistaa rastilla. Tuote valitaan aina tuoteryhmän kautta. Lisää tuote -valikko aktivoituu, kun olet valinnut tuoteryhmän. Jos et valitse tuotetta, haku käyttää kaikkia valittujen tuoteryhmien tuotteita.
 
-Kirjoita **Lisää tuote…** -valikon hakukenttään yksi tai useampi sana. Kaikkien sanojen pitää löytyä tuotteen nimestä. Valitse tuote hiirellä tai paina **Enter**, jolloin ensimmäinen osuma valitaan. **Esc** tai napsautus valikon ulkopuolelle sulkee valikon.
+Kirjoita **Lisää tuote…** -valikon hakukenttään yksi tai useampi sana. Voit hakea tuotetta nimellä tai numerolla. Nimihaussa kaikkien sanojen pitää löytyä tuotteen nimestä. Valitse tuote hiirellä tai paina **Enter**, jolloin ensimmäinen osuma valitaan. **Esc** tai napsautus valikon ulkopuolelle sulkee valikon.
 
 Saman tilauksen on täytettävä kaikki valinnat. Poistettuja tilauksia ei huomioida.
 
@@ -155,6 +155,10 @@ Lähiosoite-, Postinumero- ja Postitoimipaikka-ehdot hakevat vain asiakkaan pysy
 | **Välillä** | Kentän arvo on kahden hakemasi arvon välissä. Kirjoita molemmat arvot. |
 | **Tyhjä** | Kentässä ei ole tietoa. |
 | **Ei tyhjä** | Kentässä on tietoa. |
+| **Ei ala** | Jättää pois annetulla alulla alkavat. Postinumerolla voi antaa useita pilkulla erotettuina, esim. `6, 90`. |
+| **Ei ole (≠)** | Jättää pois täsmälleen annetun arvon. |
+| **Suurempi**, **Pienempi** | Vain postinumero. |
+| **Välillä** | Anna alku- ja loppunumero. |
 
 Esimerkiksi ehto **Sukunimi — On (=) — Aalto** hakee asiakkaat, joiden sukunimi on täsmälleen Aalto. Haku ei sisällä asiakkaita, joiden sukunimi on esimerkiksi Aaltola.
 

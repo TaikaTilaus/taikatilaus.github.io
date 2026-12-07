@@ -62,7 +62,7 @@ Kun napsautat riviä, postituksen tiedot avautuvat muokattavaksi.
 Paina **Lisää postitus**. Täytä tiedot ja paina Tallenna.
 
 1. Valitse **Lehti**. Listassa ovat yrityksesi lehdet.
-2. Valitse **Ilmestymispäivä**. Päivä saa olla enintään kuukauden menneisyydessä ja puoli vuotta tulevaisuudessa. Kun valitset päivän, sivu asettaa ajoajat automaattisesti: postitusajo on kaksi päivää ennen ilmestymispäivää klo 18.00 ja LAPA-ajo puoli tuntia myöhemmin. Ajoaikoja ei muuteta, jos ajo on jo tehty.
+2. Valitse **Ilmestymispäivä** lehden julkaisukalenterista. **Muu päivä…** antaa kirjoittaa päivän käsin. Kalenterista valittaessa postitusajo asetetaan julkaisun aineistopäivään; jos kellonaikaa ei ole, käytetään klo 18.00. LAPA-ajo on puoli tuntia myöhemmin. Jos käyttökelpoista aineistopäivää ei ole tai päivä kirjoitetaan käsin, postitusajo on kaksi päivää ennen ilmestymistä klo 18.00. Ajoaikoja ei muuteta, jos ajo on jo tehty. Uudelle riville valitaan valmiiksi seuraava numero, jonka postitusajo on vielä edessä.
 3. Anna lehden **Numero** (1–1000).
 4. Jos LAPA-ajo on käytössä, täytä **Paino (g)**, tarvittaessa **Paino ulkomaat (g)**, **Paksuus** ja **Lähetyslistan numero**. Painot ja paksuus ovat 0–10000.
 5. Valitse **Lähetä postitusyhteenveto**, jos haluat, että postituksen lopuksi lähetetään postitusyhteenveto. Kirjoita **Postitusyhteenvedon vastaanottajat** sähköpostiosoitteina puolipisteillä erotettuna.
@@ -91,7 +91,7 @@ Nollaukset kirjataan ajon lokiin.
 
 ### Tee kopio
 
-**Tee kopio** luo uuden postituksen samoilla tiedoilla. Ilmestymispäiväksi ja ajoajoiksi asetetaan päivä viiden päivän päästä. Muuta ne oikeiksi ja paina **Tallenna**. Ennen tallennusta ajoajat eivät ole oikein, joten tarkista ne.
+**Tee kopio** luo uuden postituksen samoilla tiedoilla ja valitsee kalenterin seuraavan päivän. Tarkista numero, ajoajat ja muut tiedot ennen tallennusta.
 
 ### Poista
 

@@ -23,6 +23,7 @@ title: Tilaukset
 | **Katkaisupäivä** | Tilauksen katkaisupäivä. Sarake näkyy vain, jos jollain tilauksella on katkaisupäivä. |
 | **Hinta** | Tilauksen hinta. |
 | **Maksettu** | Vihreä ruksi tarkoittaa, että tilaus on maksettu. Vie hiiri ruksin päälle, niin näet maksupäivän. Kellokuvake tarkoittaa, että tilauksen lasku on avoin. |
+| **Lasku luodaan** | Näyttää laskun luontipäivän. Jos lasku on jo luotu, sen numero on linkki laskuun.
 
 Avaa [tilauksen tiedot](../../tilaukset.md#tilauksen-ja-asiakaskortin-avaaminen) napsauttamalla tilausriviä tai kynäkuvaketta.
 

@@ -247,6 +247,8 @@ Laskutustavat:
 
 Jos myynnille on annettu pakettihinta, laskutustapaa ja laskutuspäivää ei voi muuttaa.
 
+Laskutus-osion lopussa harmaa rivi kertoo esimerkiksi **Lasku luodaan 15.12.2026** tai **Lasku luotu numerolla …**. Kun muutat laskutustietoja, rivi näyttää tallennuksen jälkeen voimaan tulevan päivän. Jos varauksella on aiempaa laskutushistoriaa, lomakkeella näkyy **Laskutusloki**, jota voi vain lukea.
+
 #### Laskun maksaja
 
 Laskun maksaa yleensä varauksen tilaaja (*Tilaaja maksaa*). Jos [asiakaskortilla](../Asiakkaat/asiakaskortti/index.md) on valittu laskutusosoite toisesta asiakkaasta, se näkyy tässä (*Laskutusosoite asiakkaalta: …*).

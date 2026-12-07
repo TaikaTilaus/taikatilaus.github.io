@@ -54,6 +54,7 @@ Voit rajata tilauksia seuraavilla lisähakuehdoilla:
 | **Katkaisun syy** | Rajaa katkaistut tilaukset katkaisun syyn mukaan. Voit valita useita. |
 | **Myyjä** | Valitse yksi tai useampi myyjä. Vaihtoehdoissa ovat asetusten myyjät ja tilauksille jo tallennetut arvot. |
 | **Tilauslahja** | Valitse **Vain tilaukset, joilla on tilauslahja**. |
+| **Postinumero** | Rajaa tilaajan osoitteen postinumeron mukaan. |
 | **Maa** | Rajaa tilaajan osoitteen maan mukaan: Suomi, Ulkomaat (muu kuin Suomi) tai yksittäinen maa. |
 | **Tilaaja ja maksaja** | Sama tilaaja ja maksaja tai Eri tilaaja ja maksaja. |
 | **Piilota poistetut tilaukset** | Poistetut tilaukset näytetään oletuksena himmennettyinä. Valinta piilottaa ne. |
@@ -77,7 +78,6 @@ Voit valita, mitkä lisähakuehdot Tilaukset-sivulla näytetään.
 1. Napsauta lisähakuehtojen otsikkorivillä olevaa asetukset-kuvaketta
 2. Avautuvasta **Listan lisäasetukset** -ikkunassa voit valita, mitkä lisähakuehdot ovat käytössä. 
 3. Valinta koskee vain sinun näkymääsi ja tallentuu heti.
-
 ### Rajaaminen tilauksen tilan mukaan
 
 Hakukentän alapuolella olevilla tilapainikkeilla voit rajata luetteloa tilauksen tilan perusteella:
@@ -103,7 +103,7 @@ Voit rajata hakua myös tuoteryhmien ja tuotteiden perusteella.
 
 Voit valita useita tuoteryhmiä ja tuotteita. Valinnat näkyvät valikoiden alapuolella. Poista yksittäinen valinta napsauttamalla sen vieressä olevaa **rastia**. Tuotesuodatus toimii tuotteen tunnisteen (**TuoteID**) mukaan.
 
-Voit hakea tuotteita Lisää tuote -valikosta kirjoittamalla valikon hakukentään yhden tai useamman sanan. Kaikkien sanojen pitää löytyä tuotteen nimestä. Valitse tuote hiirellä tai paina **Enter**, jolloin ensimmäinen osuma valitaan. **Esc** tai napsautus valikon ulkopuolelle sulkee valikon.
+Voit hakea tuotteita Lisää tuote -valikosta kirjoittamalla valikon hakukentään yhden tai useamman sanan. Voit hakea tuotetta nimellä tai numerolla. Nimihaussa kaikkien sanojen pitää löytyä tuotteen nimestä. Valitse tuote hiirellä tai paina **Enter**, jolloin ensimmäinen osuma valitaan. **Esc** tai napsautus valikon ulkopuolelle sulkee valikon.
 
 ![Tilausten rajaus tuoteryhmän ja tuotteen mukaan](/img/versio2/tilaukset4.png)
 
@@ -168,6 +168,8 @@ Tilausten perustietojen lisäksi voit näyttää esimerkiksi seuraavat sarakkeet
 | **Tilauslahja** | Kuuluuko tilaukseen tilauslahja. |
 | **Sisäiset lisätiedot** | Tilauksen sisäiset lisätiedot. |
 | **Lisätiedot tilaajalle** | Tilauksen asiakkaalle näkyvät lisätiedot. |
+| **Tilausmyyjä** | Näyttää tilauksen myyjän. |
+| **Lasku** | Sarakkeessa näkyy tulevan laskun luontipäivä tai luodun laskun numero. |
 
 Sarakkeen piilottaminen ei poista tilauksen tietoja, vaan muuttaa ainoastaan luettelon näkymää.
 
@@ -306,12 +308,15 @@ Tallentamisen jälkeen tilaukselle muodostuneet laskutuspyynnöt näytetään lo
 | **Määrä** | Tilattava määrä. |
 | **Tilaustapa** | Valitse, mitä kautta tilaus on saatu, esim. puhelin, sähköposti. |
 | **Viitteenne** | Tilaajan tai maksajan ilmoittama viite. |
+| **Myyjä** | Tilauksen myyjä. |
 | **Kampanjatunniste** | Tilaukseen liittyvä kampanjatunniste. |
 | **Tilauslahja** | Tilauksen lahja vapaana tekstinä, enintään 100 merkkiä. Näkyy, kun [yleisasetuksissa](./asetukset/muut-asetukset/yleisasetukset.md) on valittu **Näytä Tilauslahja-kenttä tilauslomakkeella**. |
 | **Sisäiset lisätiedot** | Teksti näkyy vain järjestelmän hallitsijalle, ei asiakkaalle.|
 | **Lisätiedot tilaajalle** | Tilaajalle näytettävät lisätiedot. Nämä näytetään erillään sisäisistä lisätiedoista. |
 
 **Tilauslahja**-kenttä on käytettävissä sekä uutta tilausta lisättäessä että tilausta muokattaessa. Näkyvyyttä hallitaan [yleisasetuksissa](/docs/uusi_versio/asetukset/yleisasetukset#tilauslahja-kenttä-tilauksen-lomakkeella). Kentän piilottaminen ei poista tilaukselle jo tallennettua lahjaa.
+
+**Myyjä**-kenttä näkyy tilauksen lomakkeella, kun myyjiä on määritelty [yleisasetuksissa](./asetukset/muut-asetukset/yleisasetukset.md#myyjät).
 
 #### Huomiot ja virheilmoitukset
 

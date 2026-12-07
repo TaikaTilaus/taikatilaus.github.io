@@ -23,7 +23,24 @@ Sivu on vain yrityksen pääkäyttäjille. Jos käytössäsi on vain luku -tila 
 
 Sivun yläreunassa näkyy tilauslomakkeen osoite. Napsauta sitä, kun haluat avata lomakkeen uuteen välilehteen ja tarkistaa tallennetun muutoksen heti.
 
-Osa asetuksista on yhteisiä vanhan TaikaTilauksen **Asetukset**-sivun kanssa, jolloin muutos näkyy molemmissa. Vain uutta tilauslomaketta koskevat kenttäasetukset on kuvattu kohdassa [**Kenttien näkyvyys ja pakollisuus**](#kenttien-näkyvyys-ja-pakollisuus). Landing-sivuilla muutos voi näkyä viiveellä, enintään viiden minuutin kuluttua.
+Nämä asetukset koskevat vain uuden version tilauslomaketta. Landing-sivuilla muutos voi näkyä viiveellä, enintään viiden minuutin kuluttua.
+
+## Lehtikohtaiset asetukset
+
+Valitse ensin **Lehti** tai **Yhteiset asetukset (kaikki lehdet)**.
+
+- Yhteiset asetukset koskevat lehtiä, joille ei ole tehty omaa asetusta.
+- Lehden valinnan aikana muutokset tallentuvat vain sille lehdelle, myös logo, taustakuvat ja ehtojen PDF:t.
+- **Käytä yhteisiä asetuksia** poistaa lehden omat asetukset.
+- Tallenna tai peruuta muutokset ennen lehden vaihtoa.
+
+## Lomakkeen osoitteet
+
+Jokaisella lehdellä on oma tilauslomake osoitteessa `/tilaus/<tunnus>/<lehti>`. Osoitteet näkyvät asetussivun yläkulmassa, ja pääkäyttäjä voi muokata niitä kohdassa **Lehtien osoitteet**.
+
+:::note
+Nämä asetukset koskevat vain uuden version tilauslomaketta, eivät vanhaa TaikaTilausta.
+:::
 
 ## Sivun käyttö
 
@@ -120,7 +137,7 @@ Huomioita:
 
 - Piilotettua kenttää ei kysytä eikä tarkisteta. Jos piilotat kentän, sen Pakollinen-valinta poistuu.
 - Valinnat tallennetaan sivun **Tallenna**-painikkeella. Lomake lukee asetukset heti tallennuksen jälkeen.
-- Katunumero, porras, huoneisto, maa, puhelimen pakollisuus, syntymävuosi ja lahjan saajan sähköpostin pakollisuus ovat samat kuin vanhan TaikaTilauksen asetukset, joten muutos näkyy molemmissa. Yrityksen, puhelimen näkyvyyden, syntymävuoden pakollisuuden ja lahjan saajan omien kenttien asetukset koskevat vain uutta tilauslomaketta.
+- Kenttien asetukset koskevat vain uuden version tilauslomaketta.
 
 ### Lahjatilaus lomakkeella
 
@@ -156,8 +173,8 @@ Eri tuotteilla voi olla eri lahjat: valitse jokaiselle lahjalle erikseen ne tuot
 ### Näin tilaaja näkee lahjat
 
 - **Vaihe 1:** kun tilaaja on valinnut tuotteen, jolle on lahjoja, hintakorttien alle tulee kohta **Valitse tilauslahja** valintakortteina.
+- **Vaihe 2:** jos tilaaja ei valinnut lahjaa ensimmäisessä vaiheessa, hän voi valita sen tässä, esim. tapauksessa, jossa tilaaja tulee suoraan tuotteseen linkin kautta. 
 - **Vaihe 2 ja 3:** valittu lahja näkyy **Valittu tilaus** -laatikossa (Tilauslahja: …).
-- Jos tilaaja tulee suoralla tuotelinkillä tai Näytä kaikki tuotteet listana -näkymästä eikä ole valinnut lahjaa, vaihe 2 ohjaa hänet valitsemaan lahjan vaiheessa 1.
 
 ### Tilausvahvistus
 

@@ -101,6 +101,8 @@ Luettelon yläpuolella olevalla rivillä voit hakea laskuja, jotka on tarkoitus 
 
 Luonti- ja perintätoiminnot eivät ole käytössä kaikilla asiakkailla.
 
+Lemonsoftiin vietyjä laskuja ei oteta maksumuistutuksiin eikä perintään, koska niiden reskontra on Lemonsoftissa.
+
 ## Laskuluettelo
 
 Laskuluettelossa näet laskujen perustiedot ja maksutilanteen.

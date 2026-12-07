@@ -124,6 +124,7 @@ Painike **Lähetä laskut sähköpostilla (N)** näkyy, kun toimitustavaksi on v
 7. Vahvista lähetys. Vahvistus kertoo, kuinka monta laskua lähtee ja että ne merkitään lähetetyiksi.
 
 Osiossa on oletuksena valittuna **Älä lähetä, tee laskuista vain PDF tarkastelua varten**. Silloin painikkeen nimi on **Tee PDF, mitään ei lähetetä eikä merkitä, ja PDF latautuu koneellesi**. Näin voit tarkistaa laskujen ulkoasun ennen oikeaa lähetystä.
+Jos yrityksen sähköpostilaskut lähetetään Lemonsoftista, **Laskujen lähetys** lähettää sähköpostilla vain maksumuistutukset.
 
 ### Viestin tekstit
 

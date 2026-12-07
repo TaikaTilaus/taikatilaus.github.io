@@ -15,7 +15,9 @@ Tämä ohje koskee uutta TaikaTilausta (kehitysversio). Nykyisen TaikaTilauksen 
 
 ![Kaikki raportit -sivun yleisnäkymä](/img/versio2/raportit.png)
 
-**Kaikki raportit**-sivulla voit hakea, suodattaa ja avata järjestelmän raportteja sekä tallennettuja raporttihakuja. Avaa sivu yläreunan päävalikosta valitsemalla **Raportit** &rarr; **Kaikki raporit**.
+**Kaikki raportit**-sivulla voit hakea, suodattaa ja avata järjestelmän raportteja sekä tallennettuja raporttihakuja. Avaa sivu yläreunan päävalikosta valitsemalla **Raportit** &rarr; **Kaikki raportit**.
+
+Jos yrityksellä ei ole ilmoitusmyyntiä käytössä, ilmoitusraportit eivät näy raporttilistalla. Päinvastoin, jos yrityksellä ei ole tilausten hallintaa käytössä, raporttilistalle eivät näy tilauksiin liittyvät raportit. 
 
 ## Raportin hakeminen
 
