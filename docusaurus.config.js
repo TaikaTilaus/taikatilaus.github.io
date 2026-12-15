@@ -62,7 +62,7 @@ const config = {
         ].join('\n'),
         // Unlisted pages (unlisted: true) are still read by the plugin: list them
         // here so they stay out of llms.txt, llms-full.txt and the .md copies.
-        ignoreFiles: ['versiotiedotteet/roadmap.md'],
+        ignoreFiles: ['versiotiedotteet/roadmap.md', 'versiotiedotteet/joulukuu_2026.md'],
         generateMarkdownFiles: true,
         excludeImports: true,
         removeDuplicateHeadings: true,
