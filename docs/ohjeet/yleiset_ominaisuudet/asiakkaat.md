@@ -220,6 +220,8 @@ Lomakkeeseen lisätään:
 - Väliaikainen osoite
 - Valitaan koskeeko väliaikainen osoite kaikkea postitusta tilauksen lisäksi esim. laskuja
 
+Kun **Koskee kaikkea postitusta** on valittuna, myös kirjeenä lähtevät laskut ja maksumuistutukset osoitetaan väliaikaiseen osoitteeseen, jos se on voimassa laskun tai muistutuksen päivänä. Maksajan nimi ei muutu. Valinta ei vaikuta sähköposti- ja verkkolaskuihin eikä jo luotuihin laskuihin. Jos väliaikaisesta osoitteesta puuttuu katuosoite, postinumero tai postitoimipaikka, lasku lähtee vakio-osoitteeseen. Kun laskusta tehdään kopio, kopioon haetaan maksajan nykyinen osoite asiakaskortilta samojen sääntöjen mukaan.
+
 ![Asiakaskortti - Väliaikainen osoite](/img/ohjeet/valiaikainen-osoite.png)
 *Asiakkaalle voidaan määrätä väliaikainen osoite esimerkiksi kesäloman ajaksi*
 
