@@ -24,6 +24,17 @@ $ yarn build
 
 This command generates static content into the `build` directory and can be served using any static contents hosting service.
 
+### Hakuindeksi (tukichat)
+
+Kun ohjeita muutetaan, tukichatin hakuvektorit on laskettava uudelleen ja commitoitava samassa muutoksessa, muuten
+GitHubin Hakuindeksi-tarkistus menee punaiselle. Aja PowerShell 7:ssä:
+
+```
+.\scripts\Paivita-Hakuindeksi.ps1
+```
+
+OpenRouter-avain tallennetaan kerran koneen salattuun holviin: `.\scripts\Paivita-Hakuindeksi.ps1 -TallennaAvain`.
+
 ### Deployment
 
 Using SSH:

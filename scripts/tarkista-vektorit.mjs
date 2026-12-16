@@ -34,9 +34,10 @@ const INDEKSI = join(JUURI, 'static', 'ohjeindeksi.json');
 const VEKTORIT = join(JUURI, 'static', 'ohjeindeksi-vektorit.json');
 
 const OHJE = `
-  Aja:  node scripts/rakenna-embeddingit.mjs
+  Aja:  .\\scripts\\Paivita-Hakuindeksi.ps1   (avain holvista)
+  tai:  node scripts/rakenna-embeddingit.mjs
 
-  Vaatii ymparistomuuttujan OPENROUTER_API_KEY. Commitoi syntynyt
+  Jalkimmainen vaatii ymparistomuuttujan OPENROUTER_API_KEY. Commitoi syntynyt
   static/ohjeindeksi-vektorit.json samassa muutoksessa ohjemuutosten kanssa.
 `;
 
