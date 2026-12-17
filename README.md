@@ -33,7 +33,7 @@ GitHubin Hakuindeksi-tarkistus menee punaiselle. Aja PowerShell 7:ssä:
 .\scripts\Paivita-Hakuindeksi.ps1
 ```
 
-OpenRouter-avain tallennetaan kerran koneen salattuun holviin: `.\scripts\Paivita-Hakuindeksi.ps1 -TallennaAvain`.
+OpenRouter-avain haetaan Bitwardenista, ja skripti kysyy työtilin pääsalasanan. Asenna `bw` kerran: `winget install Bitwarden.CLI`.
 
 ### Deployment
 

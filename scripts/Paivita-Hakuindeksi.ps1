@@ -1,45 +1,61 @@
 #Requires -Version 7
 # Päivittää tukichatin hakuindeksin vektorit (static/ohjeindeksi-vektorit.json) vastaamaan ohjeita.
-#   .\scripts\Paivita-Hakuindeksi.ps1                  # rakentaa indeksin ja laskee vektorit, jos ohjeet ovat muuttuneet
-#   .\scripts\Paivita-Hakuindeksi.ps1 -TallennaAvain   # kysyy OpenRouter-avaimen ja tallentaa sen holviin (kerran / uusi avain)
+#   .\scripts\Paivita-Hakuindeksi.ps1                 # rakentaa indeksin ja laskee vektorit, jos ohjeet ovat muuttuneet
+#   .\scripts\Paivita-Hakuindeksi.ps1 -TestaaAvain    # hakee avaimen ja kokeilee sitä OpenRouteriin, ei laske mitään
 #
-# Avain on samassa salatussa PowerShell-holvissa kuin Lemonsoft-tunnukset (SecretManagement + SecretStore, holvi
-# "LemonsoftHolvi", salaisuus "OpenRouter-ApiKey"). Holvi on Windows-käyttäjäkohtainen, ja SecretStore kysyy holvin
-# salasanan, kun holvi on lukossa. Avainta ei tulosteta, ja se on ympäristömuuttujana vain laskennan ajan.
+# OpenRouter-avain haetaan Bitwardenin jaetusta kansiosta (tietue "OpenRouter-ApiKey", salasanakenttä). bw kysyy
+# työtilin pääsalasanan vain, kun vektorit pitää laskea. Uusi avain vaihdetaan Bitwardeniin, ei tänne.
+# Avainta ei tulosteta, ja se on ympäristömuuttujana vain laskennan ajan. Holvi lukitaan heti haun jälkeen.
+# Työtilin bw-tiedot ovat kansiossa %USERPROFILE%\.bitwarden-cli\tyo (erillään omasta tilistä).
 # Skripti ei commitoi: tarkista muutos ja commitoi vektorit samassa muutoksessa ohjeiden kanssa.
-param([switch]$TallennaAvain)
+param([switch]$TestaaAvain)
 
 $ErrorActionPreference = 'Stop'
-$holvi = 'LemonsoftHolvi'
+$PSNativeCommandUseErrorActionPreference = $false
 $salaisuus = 'OpenRouter-ApiKey'
 
-function Test-Holvi {
-    if (-not (Get-Module -ListAvailable Microsoft.PowerShell.SecretManagement) -or
-        -not (Get-Module -ListAvailable Microsoft.PowerShell.SecretStore)) {
-        throw 'Asenna ensin: Install-Module Microsoft.PowerShell.SecretManagement, Microsoft.PowerShell.SecretStore -Scope CurrentUser'
-    }
-    if (-not (Get-SecretVault | Where-Object Name -eq $holvi)) {
-        Register-SecretVault -Name $holvi -ModuleName Microsoft.PowerShell.SecretStore
-        Write-Host "Holvi $holvi rekisteröity. SecretStore pyytää holvin salasanan (luodaan ensimmäisellä kerralla)."
-    }
-}
+function Get-OpenRouterAvain {
+    # Juuri asennettu bw ei näy vielä tässä ikkunassa avoinna olevassa PATHissa
+    if (-not (Get-Command bw -ErrorAction Ignore)) { $env:Path += ';' + [Environment]::GetEnvironmentVariable('Path', 'User') }
+    if (-not (Get-Command bw -ErrorAction Ignore)) { throw 'bw puuttuu: winget install Bitwarden.CLI' }
 
-function Save-Avain {
-    $avain = Read-Host 'OpenRouter-avain' -AsSecureString
-    if ($avain.Length -eq 0) { throw 'Avain on tyhjä, mitään ei tallennettu.' }
-    # Tarkistetaan ennen tallennusta, ettei holviin jää väärin liitettyä avainta.
+    $vanhaKansio = $env:BITWARDENCLI_APPDATA_DIR
+    $vanhaKoodaus = [Console]::OutputEncoding
     try {
-        $null = Invoke-RestMethod -Uri 'https://openrouter.ai/api/v1/key' -Authentication Bearer -Token $avain
-    } catch {
-        throw "OpenRouter ei hyväksynyt avainta tai ei vastannut, mitään ei tallennettu: $($_.Exception.Message)"
+        [Console]::OutputEncoding = [Text.UTF8Encoding]::new($false)
+        $env:BITWARDENCLI_APPDATA_DIR = Join-Path $HOME '.bitwarden-cli\tyo'
+        $null = New-Item -ItemType Directory -Force $env:BITWARDENCLI_APPDATA_DIR
+
+        $tila = (& bw status | ConvertFrom-Json).status
+        $env:BW_SESSION = if ($tila -eq 'unauthenticated') {
+            Write-Host 'Kirjaudu Bitwardenin työtilille, ei yksityiselle tilille.'
+            & bw login --raw
+        } else { & bw unlock --raw }
+        if (-not $env:BW_SESSION) { throw 'Bitwarden ei avautunut.' }
+        $null = & bw sync
+        if ($LASTEXITCODE -ne 0) { throw 'bw sync epäonnistui.' }
+
+        $vastaus = & bw list items --search $salaisuus
+        if ($LASTEXITCODE -ne 0) { throw 'bw list items epäonnistui.' }
+        # Vain jaettu tietue kelpaa: samanniminen oma tietue voisi olla vanhentunut.
+        $osumat = @(($vastaus -join "`n") | ConvertFrom-Json | Where-Object { $_.name -ceq $salaisuus -and $_.organizationId })
+        if ($osumat.Count -ne 1) { throw "Bitwardenissa pitää olla yksi jaettu tietue $salaisuus, löytyi $($osumat.Count)." }
+        $avain = "$($osumat[0].login.password)".Trim()
+        if (-not $avain) { throw "Bitwardenin tietueen $salaisuus salasanakenttä on tyhjä." }
+        return $avain
+    } finally {
+        if ($env:BW_SESSION) { $null = & bw lock }
+        Remove-Item Env:BW_SESSION -ErrorAction Ignore
+        if ($vanhaKansio) { $env:BITWARDENCLI_APPDATA_DIR = $vanhaKansio } else { Remove-Item Env:BITWARDENCLI_APPDATA_DIR -ErrorAction Ignore }
+        [Console]::OutputEncoding = $vanhaKoodaus
     }
-    Set-Secret -Vault $holvi -Name $salaisuus -SecureStringSecret $avain
-    Write-Host "Avain tallennettu holviin $holvi nimellä $salaisuus."
 }
 
-if ($TallennaAvain) {
-    Test-Holvi
-    Save-Avain
+if ($TestaaAvain) {
+    $avain = ConvertTo-SecureString (Get-OpenRouterAvain) -AsPlainText -Force
+    try { $null = Invoke-RestMethod -Uri 'https://openrouter.ai/api/v1/key' -Authentication Bearer -Token $avain }
+    catch { throw "OpenRouter ei hyväksynyt avainta tai ei vastannut: $($_.Exception.Message)" }
+    Write-Host 'OK: avain löytyi Bitwardenista, ja OpenRouter hyväksyi sen.'
     return
 }
 
@@ -56,12 +72,7 @@ try {
     Write-Host 'Ohjeet ovat muuttuneet, lasketaan vektorit uudelleen.'
     $omaAvain = -not $env:OPENROUTER_API_KEY
     try {
-        if ($omaAvain) {
-            Test-Holvi
-            # Haetaan lista eikä nimeä, jotta puuttuva avain erottuu holvin virheestä (esim. väärä salasana).
-            if (-not (Get-SecretInfo -Vault $holvi | Where-Object Name -eq $salaisuus)) { Save-Avain }
-            $env:OPENROUTER_API_KEY = Get-Secret -Vault $holvi -Name $salaisuus -AsPlainText
-        }
+        if ($omaAvain) { $env:OPENROUTER_API_KEY = Get-OpenRouterAvain }
         node "$PSScriptRoot/rakenna-embeddingit.mjs"
         if ($LASTEXITCODE -ne 0) { throw 'Vektorien laskenta epäonnistui.' }
     } finally {
