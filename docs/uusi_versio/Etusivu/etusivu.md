@@ -61,6 +61,8 @@ Uusi tiedote näkyy etusivun yläosassa. Tiedotteen väri ja kuvake kertovat sen
 
 Avaa kaikki tiedotteet napsauttamalla oikeassa yläkulmassa olevaa käyttäjävalikkoa ja valitsemalla [**Tiedotteet**](/docs/uusi_versio/Etusivu/omat-tiedot#tiedotteet). Kuitatun tiedotteen vieressä näkyy teksti **Kuitattu pp.kk.vvvv**. Tiedote on luettavissa siellä niin kauan kuin sen näyttöaika on voimassa. Luetuksi kuitatun tiedotteen voi palauttaa lukemattomaksi napsauttamalla **Palauta lukemattomaksi**.
 
+[Asiakaskortin yhteydenottoihin](../Asiakkaat/asiakaskortti/yhteydenotot.md) lisätyt muistutukset näkyvät vain kirjaajalle julkaisukalenterissa ja tiedotteissa. Kalenterimerkki on keltainen ja myöhästyneenä punainen. Muistutuksen voi kuitata tehdyksi tiedotteesta.
+
 ![Tiedote etusivulla](/img/versio2/tiedotteet2.png)
 
 ## Tunnusluvut
@@ -72,7 +74,8 @@ Etusivun yläosan yhteenvetokorteissa näet seuraavat tiedot. Jokaisessa kortiss
 | **Aktiiviset tilaajat** | Aktiiviset asiakkaat eli asiakkaat, joilla on tilaajana vähintään yksi tilaus tilassa VOIMASSA tai TULOSSA VOIMAAN. Sama asiakas lasketaan vain kerran, vaikka tilauksia olisi useita. Poistetut tilaukset eivät ole mukana. |
 | **Aktiiviset tilaukset** | Tilaukset, joiden tila on VOIMASSA. Poistetut tilaukset eivät ole mukana. Sama asiakas voi olla mukana useammalla tilauksella. |
 | **Avoimet laskut** | Laskut, jotka eivät ole hyvityksiä ja joissa on maksamatonta summaa jäljellä. Mukana ovat tilat Avoin, Lähetetty ja Erääntynyt. Maksetut, poistetut ja luonnoslaskut eivät ole mukana. Erääntyneiden laskujen määrä näkyy erikseen punaisella. Laskun katsotaan erääntyneen, kun eräpäivä on mennyt tai eräpäivä puuttuu. |
-| **Lähetetyt laskut (viim. 7 vrk)** | Laskut, joiden lähetyspäivä on viimeisen seitsemän vuorokauden aikana (tämä päivä mukaan lukien). Poistetut laskut eivät ole mukana. |
+| **Lähetetyt laskut (viim. 7 vrk)** | Laskut, joiden lähetyspäivä on viimeisen seitsemän vuorokauden aikana (tämä päivä mukaan lukien). Poistetut laskut eivät ole mukana. **Lähetetyt laskut** -kortissa on linkki virheellisiin laskutuspyyntöihin, joiden tiedot pitää korjata ennen kuin laskuja voidaan muodostaa. |
+| **Käsiteltävät suoritukset** | Kortti näyttää käsittelyä vaativien suoritusten määrän. Napsautus avaa [Suoritukset-sivun](../Laskut/suoritukset.md) valmiiksi rajattuna. Kortin saa näkyviin kohdasta **Asetukset → Etusivu**. |
 
 Kortit ovat myös pikalinkkejä. Napsauta korttia, niin avautuu [**Asiakkaat**](/docs/uusi_versio/Asiakkaat)-, [**Tilaukset**](/docs/uusi_versio/tilaukset)- tai [**Laskujen haku**](/docs/uusi_versio/Laskut/laskujen-haku)-lista valmiiksi rajattuna samoilla ehdoilla. Erääntyneiden laskujen luku on oma linkkinsä, jota klikkaamalla pääset listaa, jossa on vain erääntyneet laskut.
 
@@ -175,6 +178,22 @@ Koko osion voi piilottaa ja näytettävien rivien enimmäismäärää (1–500) 
 
 ![Postitusyhteenvedon historiapäivien asetus](/img/versio2/postitusyhteenveto.png)
 
+## Uusimmat huomiot
+
+Osiossa näet käsittelyä odottavat huomiot. Jokaisella rivillä näkyvät huomion ajankohta ja aihe. Otsikon vieressä oleva punainen luku kertoo käsittelemättömien huomioiden kokonaismäärän. Napsauta riviä, niin avautuu [**Huomiot**](/docs/uusi_versio/Etusivu/huomiot)-sivu. 
+
+Jos käsittelemättömiä huomioita ei ole, osiossa lukee **"Ei käsittelemättömiä huomioita."**
+
+![Etusivun käsittelemättömät huomiot](/img/versio2/huomiot2.png)
+
+### Uusimpien huomioiden asetukset
+
+Avaa asetukset napsauttamalla **Uusimmat huomiot** -osion oikeassa yläkulmassa olevaa **rataskuvaketta**.
+
+**Näytä enintään (käsittelemätöntä huomiota)** -kentässä voit määrittää, kuinka monta käsittelemätöntä huomiota etusivulla näytetään enintään. Esimerkiksi arvolla **5** näytetään enintään viisi huomiota. Arvo on 1–100, oletus 5.
+
+![Etusivulla näytettävien huomioiden enimmäismäärän asetus](/img/versio2/huomiot.png)
+
 ## Uusimmat lokitiedot
 
 Osiossa näet viimeisimpiä asiakastietoihin ja tilauksiin tehtyjä muutoksia.. Jokaisella rivillä näkyvät:
@@ -195,19 +214,3 @@ Avaa asetukset napsauttamalla **Uusimmat lokitiedot** -osion oikeassa yläkulmas
 **Näytä enintään (lokitietoa)** -kentässä voit määrittää, kuinka monta lokitietoa etusivulla näytetään enintään. Esimerkiksi arvolla **10** näytetään enintään kymmenen viimeisintä lokitietoa. Arvo on 1–100, oletus 10.
 
 ![Uusimpien lokitietojen enimmäismäärän asetus](/img/versio2/lokitiedot2.png)
-
-## Uusimmat huomiot
-
-Osiossa näet käsittelyä odottavat huomiot. Jokaisella rivillä näkyvät huomion ajankohta ja aihe. Otsikon vieressä oleva punainen luku kertoo käsittelemättömien huomioiden kokonaismäärän. Napsauta riviä, niin avautuu [**Huomiot**](/docs/uusi_versio/Etusivu/huomiot)-sivu. 
-
-Jos käsittelemättömiä huomioita ei ole, osiossa lukee **"Ei käsittelemättömiä huomioita."**
-
-![Etusivun käsittelemättömät huomiot](/img/versio2/huomiot2.png)
-
-### Uusimpien huomioiden asetukset
-
-Avaa asetukset napsauttamalla **Uusimmat huomiot** -osion oikeassa yläkulmassa olevaa **rataskuvaketta**.
-
-**Näytä enintään (käsittelemätöntä huomiota)** -kentässä voit määrittää, kuinka monta käsittelemätöntä huomiota etusivulla näytetään enintään. Esimerkiksi arvolla **5** näytetään enintään viisi huomiota. Arvo on 1–100, oletus 5.
-
-![Etusivulla näytettävien huomioiden enimmäismäärän asetus](/img/versio2/huomiot.png)

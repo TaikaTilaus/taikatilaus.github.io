@@ -39,6 +39,8 @@ Hakuehdot:
 
 Raportti näyttää laskut, jotka ovat avoinna valittuna päivänä. Voit ryhmitellä ne maksajittain ja ottaa mukaan maksumuistutusten päivät, myöhemmin maksetut laskut ja poistetut laskut.
 
+**Avoimet laskut** -raportilla voit rajata tuloksia ehdoilla **Kanava**, **Laskun toimitustapa** ja **Laskun muoto** (lasku tai maksumuistutus). Sarakkeiksi saa **Kanava**, **Toimitustapa**, **Muoto** ja **Tuoterivit**. Aiemman Summa-sarakkeen nimi on **Kuitattu summa**. Laskuihin ja asiakkaisiin pääsee linkeistä.
+
 Hakuehdot:
 
 - **Kohdepäivä**

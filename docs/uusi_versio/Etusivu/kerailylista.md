@@ -104,7 +104,7 @@ Asiakkaan poistaminen keräilylistalta tai keräilylistan tyhjentäminen ei pois
 | **Export** | Avaa keräilylistan tulostus-, kopiointi- ja vientitoiminnot. |
 | **Vie päivityspohjaan** | Vie asiakkaiden tiedot päivityspohjaan. |
 | **Lisää ryhmään** | Lisää asiakkaat valittuun asiakasryhmään. |
-| [**Muokkaa ryhmiä**](../asetukset/ryhmien-muokkaus.md) | Avaa järjestelmässä käytettävien ryhmätyyppien ja ryhmien hallinnan. |
+| [**Muokkaa ryhmiä**](../asetukset/ryhmien-muokkaus.md) | Avaa ryhmien hallinnan. |
 | **Lähetä sähköposti** | Avaa sähköpostin lähettämisen valituille asiakkaille. |
 
 ![Keräilylistan asiakastoiminnot](/img/versio2/kerailylista9.png)
@@ -160,13 +160,12 @@ Voit lisätä keräilylistan suodatetut asiakkaat valittuun ryhmään.
 1. Rajaa keräilylistalle ne asiakkaat, jotka haluat lisätä ryhmään.
 2. Tarkista **Toiminnot**-kohdasta käsiteltävien asiakkaiden määrä.
 3. Napsauta **Lisää ryhmään**.
-4. Valitse **Tyyppi**, esimerkiksi **Ryhmä**.
-5. Valitse **Arvo**-valikosta ryhmä, johon asiakkaat lisätään.
-6. Napsauta **Lisää [määrä] asiakasta ryhmään**.
+4. Valitse ryhmä, johon asiakkaat lisätään.
+5. Napsauta **Lisää [määrä] asiakasta ryhmään**.
 
 Painikkeessa näkyvä määrä kertoo, kuinka monta asiakasta ryhmään lisätään. 
 
-Käytettävissä olevat ryhmittelytyypit ja ryhmät määritetään [järjestelmän asetuksissa](../asetukset/ryhmien-muokkaus.md).
+Ryhmien hallinta avautuu myös Asiakkaat-listan **Ryhmät**-painikkeella.
 
 Sulje toiminto tekemättä muutoksia napsauttamalla **Sulje**.
 
@@ -174,40 +173,7 @@ Sulje toiminto tekemättä muutoksia napsauttamalla **Sulje**.
 
 ### Ryhmien muokkaaminen
 
-Avaa ryhmien hallinta napsauttamalla keräilylistalla **Muokkaa ryhmiä**.
-
-Tässä toiminnossa hallitaan järjestelmässä käytettäviä ryhmätyyppejä ja ryhmiä. Toiminto ei lisää keräilylistan asiakkaita ryhmiin. Lisää asiakkaat olemassa olevaan ryhmään **Lisää ryhmään** -toiminnolla.
-
-![Ryhmien muokkaus keräilylistalta](/img/versio2/kerailylista11.png)
-
-#### Uuden ryhmän lisääminen
-
-1. Kirjoita **Tyyppi**-kenttään ryhmittelyn tyyppi, esimerkiksi **Yritysala**.
-2. Kirjoita **Arvo**-kenttään uuden ryhmän nimi, esimerkiksi **TEOLLISUUS**.
-3. Napsauta **+ Lisää**.
-
-Ryhmä luodaan aluksi ilman asiakkaita. Lisää asiakkaat ryhmään erikseen keräilylistan **Lisää ryhmään** -toiminnolla.
-
-![Uuden ryhmätyypin ja ryhmän lisääminen](/img/versio2/ryhma.png)
-
-#### Ryhmätyyppien ja ryhmien hallinta
-
-Ryhmittelyt näytetään ryhmätyypeittäin, esimerkiksi **Laskut**, **Rooli** ja **Ryhmä**. Ryhmän nimen vieressä näkyvä numero on ryhmän tunniste ID.
-
-Ryhmätyypin otsikkorivillä olevilla painikkeilla voit:
-
-- lisätä uuden ryhmän kyseisen tyypin alle **pluspainikkeella**
-- muokata ryhmätyyppiä **kynäkuvakkeella**
-- poistaa ryhmätyypin **roskakorikuvakkeella**.
-
-Yksittäisen arvon rivillä olevilla painikkeilla voit:
-
-- muokata arvoa **kynäkuvakkeella**
-- poistaa arvoa **roskakorikuvakkeella**.
-
-Sulje Ryhmien muokkaus -ikkuna **Sulje**-painikkeella tai oikean yläkulman rastista.
-
-![Ryhmätyyppien ja ryhmien hallintatoiminnot](/img/versio2/kerailylista10.png)
+Ryhmällä on nimi. Aiemmat ryhmätyypit on yhdistetty, eikä tyyppiä ja arvoa valita enää erikseen. Avaa hallinta [Asiakkaat-listan](../Asiakkaat/asiakkaat.md) **Ryhmät**-painikkeella. Ryhmien hallinta ei lisää asiakkaita ryhmään: käytä siihen **Lisää ryhmään** -toimintoa.
 
 ### Sähköpostin lähettäminen keräilylistalta
 

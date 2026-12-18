@@ -49,6 +49,8 @@ Poista valittu asiakas napsauttamalla **Poista**.
 
 Jos asiakkaalla on myyntikielto, ikkunassa näkyy punainen viesti, eikä varauksia voi luoda.
 
+Jos palstamillimetreittäin hinnoitellulla tuotteella on asiakkaan yksikköhintasopimus (**€/pmm**), tuotteen hinta tulee siitä. Sopimushinta näkyy asiakkaan alla.
+
 ### Alennus
 
 - **Asiakasalennus**: näkyy, kun valitulla asiakkaalla on tuotteeseen ja kanavaan sopivia alennussääntöjä. Tarkimmin sopiva sääntö valitaan valmiiksi, ja sen prosentti viedään **Alennus %** -kenttään. Ennen tuotteen valintaa listalla ovat vain kaikkia tuotteita koskevat säännöt. Asiakkaan, tuotteen tai kanavan vaihto laskee listan uudelleen.
@@ -166,6 +168,8 @@ Oletus on **Liitä samaan jaettuun aineistoon**, kun alkuperäinen varaus kuuluu
 
 Jos alkuperäinen varaus ei ole jaetussa aineistossa ja valitset **Liitä samaan jaettuun aineistoon**, alkuperäisestä ja kopioista tehdään uusi jaettu aineisto. Valinta toimii myös toiseen kanavaan kopioitaessa, kun sama mainos julkaistaan useassa lehdessä.
 
+Samaan materiaaliin liitetty varaus saa aineistot ja valmiin PDF:n asiakkaasta riippumatta. **Liitä samaan jaettuun aineistoon**, materiaalinumerohaku, **Kopioi materiaali aiemmasta** ja listan **Yhdistä** toimivat myös toisen asiakkaan materiaalilla.
+
 **[Microsoft 365 -aineistotuotantoa](../asetukset/muut-asetukset/microsoft-365.md) käyttävillä asiakkailla:**
 
 - **Liitä samaan jaettuun aineistoon**: kopiot käyttävät alkuperäisen varauksen materiaalia ja sen InDesign-tiedostoa. Kun taittaja vie materiaalista uuden PDF:n, se tulee kaikille materiaalin tuleville varauksille.
@@ -181,3 +185,5 @@ Jos alkuperäinen varaus ei ole jaetussa aineistossa ja valitset **Liitä samaan
 - Kopio saa oman laskutuspyyntönsä kuten uusi varaus.
 
 Jos julkaisun ilmoituspaikka on täynnä, ikkunassa on varoitus, ja kopioitaessa kysytään vahvistus.
+
+Kopioinnin kaksoisklikkaus ei luo toista kopiota. **Kopiointi valmis** -ikkuna suljetaan sen painikkeista.

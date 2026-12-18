@@ -37,6 +37,8 @@ Voit määrittää myös oman kuukausivälin:
 
 Valitut alku- ja loppukuukaudet sisältyvät tarkastelujaksoon.
 
+Voit valita myös vapaan päivävälin. Valitse kaavion tarkkuudeksi **päivä**, **viikko**, **kuukausi** tai **vuosi** tarkastelujakson mukaan.
+
 ![Laskuyhteenvedon tarkastelujakson valinta](/img/versio2/lasku-kkvali.png)
 
 ### Tietojen vieminen Exceliin
@@ -69,4 +71,3 @@ Valitse painikkeilla, mitä kaavio näyttää:
 ![Lähetettyjen laskujen euromäärät toimitustavoittain](/img/versio2/lasku-euro.png)
 
 ![Lähetettyjen laskujen euromäärät ja kappalemäärät toimitustavoittain](/img/versio2/lasku-molemmat.png)
-

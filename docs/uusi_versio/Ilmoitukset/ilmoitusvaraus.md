@@ -28,7 +28,6 @@ Otsikon vieressä ovat painikkeet:
 - [**Ilmoitukset**](./ilmoitukset-lista.md) (tai [**Asiakaskortti**](../Asiakkaat/asiakaskortti/index.md), jos tulit asiakaskortilta) palaa sivulle, jolta tulit.
 - **Asiakkaan tiedot** avaa [asiakaskortin](../Asiakkaat/asiakaskortti/index.md) uuteen ikkunaan.
 - **Vaihda asiakas** siirtää varauksen toiselle asiakkaalle. Ks. [Asiakkaan vaihtaminen](#asiakkaan-vaihtaminen).
-- **Asetukset** (vain pääkäyttäjä) avaa [Asetukset → Ilmoitukset](../asetukset/ilmoitukset.md) -sivun, jossa valitaan lomakkeella näkyvät kentät.
 
 :::note
 Pääkäyttäjä voi piilottaa lomakkeelta kenttiä, joita asiakas ei käytä. Siksi kaikki tällä sivulla kuvatut kentät eivät välttämättä näy lomakkeellasi. Osa kentistä näkyy vain, kun ominaisuus on käytössä.
@@ -56,6 +55,12 @@ Jos myynnille on annettu pakettihinta, osiossa kerrotaan, että yksittäisen var
 ### Myyjä
 
 Uuden varauksen myyjä on [asiakaskortin](../Asiakkaat/asiakaskortti/yhteystiedot.md#lisätiedot) myyjä. Jos asetus *Käyttäjä oletusmyyjänä* on päällä, myyjä on kirjautunut käyttäjä, kun hänen roolinsa on myyjä. Voit vaihtaa myyjän varauskohtaisesti. Myyjän vaihto vaihtaa myös myynnin myyjän.
+
+Valikossa ovat vain myyjät, joita voit [myyjärajausten](../asetukset/ilmoitukset.md#myyjärajaukset) mukaan valita. Jos sinulla on myyjärajaus, myyjä on pakollinen ja voit valita vain sallitun myyjän.
+
+#### Mediatoimisto
+
+Jos **Mediatoimisto**-kenttä on otettu käyttöön, Myyjän vieressä on mediatoimisto, jonka kautta varaus tuli. Napsauta **Hae mediatoimistoa** ja valitse asiakas. **Poista** poistaa valinnan. Mediatoimisto on vain tieto, eikä se vaikuta laskutukseen. Varauksen siirto toiselle asiakkaalle ja kopiointi toiselle asiakkaalle tyhjentävät sen. Listalla on Mediatoimisto-sarake ja [lisähakuehto](./ilmoitukset-lista.md#lisähakuehdot).
 
 ### Materiaali
 
@@ -107,13 +112,15 @@ Jos ilmoituspaikoille on asetettu enimmäismäärät, julkaisun kohdalla näkyy 
 
 Jos tuotteella on saatavuus julkaisua kohden ja julkaisu on täynnä, lomakkeella on varoitus. Tallennettaessa kysytään **Varaa silti** / Peruuta. Raja ei estä varaamista, vaan sinä päätät.
 
-### Netti, radio ja ilmoitustaulu {#jaksovaraus}
+### Netti, radio, ilmoitustaulu ja muut jaksokanavat {#jaksovaraus}
 
-Netti-, radio- ja ilmoitustaulukanavan varaus on jaksovaraus. Julkaisun, koon, ilmoitusosaston ja värillisyyden tilalla ovat:
+Netti-, radio-, ilmoitustaulu-, uutiskirje-, display-, natiivi- ja somekanavan varaus on jaksovaraus. Julkaisun, koon, ilmoitusosaston ja värillisyyden tilalla ovat:
 
 - **Alkupäivä** ja **Loppupäivä** kellonaikoineen. Molemmat ovat pakollisia, eikä loppupäivä voi olla ennen alkupäivää. Uusi jaksovaraus alkaa tänään ja päättyy 30 päivän päästä, kunnes muutat päiviä.
-- netissä **Näyttömäärä**
+- netissä ja displayssa **Näyttömäärä**
 - radiossa **Spottien määrä** ja **Spotin kesto (s)**.
+
+Uutiskirjeellä, natiivilla ja somella on vain jakso ilman muita kenttiä.
 
 Jaksovarauksella ei ole pmm-hintaa, vaan hinta annetaan Normaalihintana.
 
@@ -150,6 +157,8 @@ Valitse tarvittaessa **Värillinen** tai **Mustavalkoinen**.
 | **Normaalihinta** | Veroton hinta ennen alennusta. Jos muutat sitä käsin, pmm-hinta lasketaan takaisin. |
 | **Asiakasalennus** | Asiakkaan sopimusalennukset. Ks. [Asiakasalennus](#asiakasalennus). |
 | **Alennusprosentti** | Varauksen alennus prosentteina. |
+| **Sopimushinta** | Asiakkaan kanssa sovittu veroton hinta. Näkyy vain, jos se on otettu käyttöön. Ks. [Sopimushinta ja Alennusprosentti 2](#sopimushinta-ja-alennusprosentti-2). |
+| **Alennusprosentti 2** | Toinen alennus, joka lasketaan ensimmäisen alennuksen jälkeen. Näkyy vain, jos se on otettu käyttöön. |
 | **Alennus EUR** | Varauksen alennus euroina. Näkyy vain, jos se on otettu käyttöön. Ks. [Alennus EUR](#alennus-eur). |
 
 Rivi-ilmoituksen hinta lasketaan rivimäärästä. Sopimushintaisen tuotteen (SH) hinta on tuotteen hinta sellaisenaan.
@@ -163,6 +172,20 @@ Rivi-ilmoituksen hinta lasketaan rivimäärästä. Sopimushintaisen tuotteen (SH
 - Jos muutat Alennusprosenttia käsin, valinnaksi tulee *Käsin annettu N %*.
 
 Jos asiakkaalla on yksikköhintasopimus, pmm-hinnaksi tulee sopimushinta, ja kentän alla lukee *Sopimushinta, normaali X*. Jos muutat pmm-hintaa, varaus tallennetaan käsin hinnoiteltuna.
+
+#### Sopimushinta ja Alennusprosentti 2
+
+:::info
+**Sopimushinta** ja **Alennusprosentti 2** näkyvät vain, jos pääkäyttäjä on ottanut ne käyttöön [Asetukset → Ilmoitukset → Käytössä olevat kentät](../asetukset/ilmoitukset.md#oletuksena-pois-olevat-kentät) -välilehdellä.
+:::
+
+- Kun **Sopimushinta** on annettu, alennukset lasketaan siitä eikä Normaalihinnasta. Lopullinen veroton hinta = sopimushinta × (1 − Alennusprosentti) × (1 − Alennusprosentti 2) + valmistuslisä. Arvo 0 tarkoittaa, että sopimushintaa ei ole.
+- Kun Sopimushinta on käytössä, kaikkien tuotteiden Normaalihinta on tuotteen hinta sellaisenaan, eikä se muodostu pmm-hinnasta, palstoista ja korkeudesta. Pmm hinta -kenttä on silloin piilossa. Rivi-ilmoitukset hinnoitellaan edelleen riveistä.
+- Tuotteen vaihto nollaa sopimushinnan ja Alennusprosentti 2:n. **Kopioi uudella hinnalla** nollaa sopimushinnan.
+- Maksajajako nollaa molemmat, koska maksajan osuus on jo sovittu hinta.
+- Alennusprosentti 2 ja Alennus EUR sulkevat toisensa pois: toisen antaminen nollaa toisen.
+- **Laskutuspyynnön** yksikköhinta on sopimushinta, kun se on annettu. Laskutuspyynnöllä on vain yksi alennusprosentti, joten siihen tulee molempien alennusten yhteisvaikutus.
+- *Syötä loppuhinta* -laskenta purkaa myös Alennusprosentti 2:n. Kun sopimushinta on annettu, tulos tallentuu sopimushintaan ja Normaalihinta säilyy.
 
 #### Alennuksen kohde
 
@@ -249,6 +272,32 @@ Jos myynnille on annettu pakettihinta, laskutustapaa ja laskutuspäivää ei voi
 
 Laskutus-osion lopussa harmaa rivi kertoo esimerkiksi **Lasku luodaan 15.12.2026** tai **Lasku luotu numerolla …**. Kun muutat laskutustietoja, rivi näyttää tallennuksen jälkeen voimaan tulevan päivän. Jos varauksella on aiempaa laskutushistoriaa, lomakkeella näkyy **Laskutusloki**, jota voi vain lukea.
 
+#### Laskutuspyynnöt ja laskut
+
+Tallennetun varauksen **Hinta- ja laskutustiedot** -osion lopussa on taulukko **Laskutuspyynnöt ja laskut**. Siinä näet yhdessä paikassa varauksen laskuttamattomat laskutuspyynnöt ja varauksesta tehdyt laskut. Taulukon kanssa lomakkeen *Lasku luodaan …* -tekstiä ei näytetä, ellei teksti ole kiinteä (paketti, maksajajako) tai ellet ole muuttanut laskutustietoja tallentamatta.
+
+| Sarake | Sisältö |
+|---|---|
+| **Laji** | Laskutuspyyntö, lasku tai hyvityslasku. |
+| **Päivä** | Pyynnöllä päivä, jona lasku aikaisintaan luodaan (mennyt päivä = seuraavassa laskutusajossa). Laskulla laskun päivä. |
+| **Lasku** | Laskun numero. Napsauta numeroa, niin lasku avautuu. |
+| **Tuote**, **Maksaja** | Laskutettava tuote ja laskun maksaja. |
+| **Summa (verollinen)** | Pyynnön tai laskun summa. |
+| **Maksamatta** | Vain avoimilla laskuilla. |
+| **Eräpäivä** | Laskun eräpäivä. |
+| **Tila** | Hyvityslasku, hyvitetty laskulla N, maksettu (päivä), perinnässä, erääntynyt, osittain maksettu tai avoin. |
+
+Laskutettu pyyntö näytetään vain laskuna, joten summat eivät tuplaannu. Taulukon alarivillä ovat laskutettu, laskuttamatta ja maksamatta yhteensä. Mukana ovat myös myyntipaketin ja yhteisilmoituksen maksajavarausten pyynnöt. Poistettuja laskuja ei näytetä. Pyyntöjä muokataan edelleen varauksen tallennuksella.
+
+Laskuttamattoman pyynnön rivillä on painikkeet:
+
+- **Esikatsele PDF** lataa laskun PDF:n sellaisena kuin se luotaisiin. PDF:ssä on vinossa *ESIKATSELU*-vesileima, laskunumerona on 0 eikä viitettä ole, koska ne annetaan vasta luonnissa. Mitään ei tallenneta.
+- **Tee laskuksi** luo pyynnöstä laskun tämän päivän päivämäärällä. Sovellus kysyy ensin vahvistuksen, jossa näkyvät maksaja, summa ja eräpäivä. Lasku ei ole peruttavissa tästä, vaan virheellinen lasku hyvitetään [laskun](../Laskut/lasku.md) näkymästä.
+
+Pakettihinnan pyynnöllä näitä painikkeita ei ole. Jos pyyntöä ei voi vielä laskuttaa täällä, esikatselu kertoo syyn.
+
+Myynnin sivun **Laskutuspyynnöt**-painike avaa saman taulukon myynnin kaikista varauksista, ja mukana on **Varaus**-sarake. Taulukon voi piilottaa lomakkeelta ottamalla pois käytöstä Käytössä olevat kentät -välilehden kentän *Laskutuspyynnöt ja laskut (lomakkeella)*.
+
 #### Laskun maksaja
 
 Laskun maksaa yleensä varauksen tilaaja (*Tilaaja maksaa*). Jos [asiakaskortilla](../Asiakkaat/asiakaskortti/index.md) on valittu laskutusosoite toisesta asiakkaasta, se näkyy tässä (*Laskutusosoite asiakkaalta: …*).
@@ -334,6 +383,8 @@ Valmiin ilmoituksen PDF-tiedoston kohdalla on sama merkki.
 
 Kun lisäät varaukselle PDF-aineiston ja varaukselle on merkitty *Aineisto on valmis ilmoitukseksi*, PDF tallennetaan valmiina ilmoituksena ja varaus hyväksytään. Muut kuin PDF-tiedostot jäävät aineistoksi.
 
+Kun Planner-kytkentä ei ole käytössä, varaus tallentuu ilman varoitusta puuttuvasta osastosta ja koosta.
+
 ### Valmistettava materiaali
 
 **Valmistettava materiaali** -kohta näkyy, kun [Microsoft 365 -aineistotuotanto](../asetukset/muut-asetukset/microsoft-365.md) on käytössä. Taittaja tekee ilmoituksen InDesignissa materiaalinumeron mukaiseen tiedostoon ja tallentaa valmiin PDF:n samaan SharePoint-kansioon. PDF tuodaan automaattisesti materiaalin tänään ja myöhemmin ilmestyville varauksille valmiiksi ilmoitukseksi.
@@ -362,6 +413,8 @@ Valitse jokin seuraavista:
 - **Kopioi materiaali aiemmasta**: kirjoita aiemman materiaalin numero (kenttä ehdottaa asiakkaan materiaaleja) ja napsauta painiketta. Aiemman materiaalin InDesign-tiedosto kopioidaan tämän materiaalin tiedostoksi. Varausta ei liitetä aiempaan materiaaliin, joten muutokset eivät muuta aiempaa ilmoitusta. Vain asiakkaan oman materiaalin voi kopioida, ja sen InDesign-tiedoston pitää olla SharePointissa.
 
 Taittaja voi myös tehdä ilmoituksen InDesignissa ja tallentaa sen kohdassa näkyvään polkuun. Olemassa olevaa InDesign-tiedostoa ei koskaan korvata TaikaTilauksesta.
+
+InDesign-tiedoston voi poistaa varaukselta. Samaan materiaaliin liitetyt varaukset saavat aineistot ja valmiin PDF:n myös silloin, kun varaukset kuuluvat eri asiakkaille.
 
 #### Valmis ilmoitus SharePointista
 
@@ -503,4 +556,4 @@ Muuta tilaa käsin napsauttamalla **Muuta tilaa** tai tilan vieressä olevaa kyn
 
 Eri maksaja säilyy. Jos eri maksajaa ei ole, uusi asiakas maksaa. Hinnat ja alennus säilyvät, mutta aineiston toimittaja, varausvahvistuksen saaja ja hyväksyjä tyhjennetään, koska ne ovat vanhan asiakkaan henkilöitä.
 
-Asiakasta ei voi vaihtaa tyhjälle varaukselle, myyntipaketin tai yhteisen myynnin varaukselle, maksajavaraukselle, jo laskutetulle varaukselle eikä asiakkaalle, jolla on myyntikielto.
+Asiakasta ei voi vaihtaa tyhjälle varaukselle, myyntipaketin tai yhteisen myynnin varaukselle, maksajavaraukselle, jo laskutetulle varaukselle eikä asiakkaalle, jolla on myyntikielto

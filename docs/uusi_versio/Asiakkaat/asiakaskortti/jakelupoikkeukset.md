@@ -30,7 +30,7 @@ Väliaikaista osoitetta voidaan käyttää esimerkiksi kesäosoitteena. Se ohitt
 1. Anna osoitteen voimassaoloaika kenttiin **Voimassa alkaen** ja **Voimassa asti**.
 2. Täytä väliaikaisen osoitteen vastaanottaja- ja osoitetiedot.
 3. Valitse **Toistaiseksi voimassa**, jos väliaikaisella osoitteella ei ole tiedossa olevaa loppupäivää. Valinta asettaa Voimassa asti -päiväksi 31.12.2078, jolloin osoite on voimassa toistaiseksi. Jos alkupäivää ei ole annettu, Voimassa alkaen -päiväksi tulee kuluva päivä. Valinnan poistaminen asettaa Voimassa asti -päiväksi kuluvan päivän, jolloin osoite päättyy tänään.
-4. Valitse **Koskee kaikkea postitusta**, jos väliaikaisen osoitteen tulee koskea kaikkea asiakkaan postitusta, mukaan lukien laskuja.
+4. Valitse **Koskee kaikkea postitusta**, jos väliaikaisen osoitteen tulee koskea kaikkea asiakkaan postitusta, mukaan lukien laskuja. Tätä käytetään laskutusajossa, maksajan vaihdossa, laskun kopioinnissa, tilauslomakkeen laskuissa sekä katkaisun loppulaskussa.
 5. Napsauta **Tallenna**.
 
 ![Asiakkaan väliaikaisen osoitteen tiedot](/img/versio2/jakelupoikkeukset3.png)

@@ -38,6 +38,7 @@ Napsauta **Tyhjennä**, kun haluat palauttaa kaikki rajaukset oletusarvoihin.
 | **Ajopäivä** | Päivä, jonka mukaan laskutettavat pyynnöt valitaan. Oletuksena tämä päivä. Haussa mukana ovat pyynnöt, joiden Saa luoda -päivä on ajopäivä tai sitä aiemmin. |
 | **Lehti** | Rajaa pyynnöt yhteen lehteen eli tuoteryhmään. Valinta Kaikki ei rajaa. |
 | **Tuote** | Rajaa pyynnöt yhteen tuotteeseen. Valitse ensin lehti. |
+| **Laskun toimitustapa** | Hakuehdolla rajaat laskutettavat laskutuspyynnöt toimitustavan perusteella, esim. KIRJE, SÄHKÖPOSTI |
 | **Maksajan asiakasnumero** | Rajaa pyynnöt maksajan asiakasnumeron mukaan. Voit antaa yksittäisen numeron tai välin, esimerkiksi 1000-1100. |
 | **Sisäiset lisätiedot sisältää** | Hakee pyynnöt, joiden sisäisissä lisätiedoissa esiintyy kirjoittamasi teksti. |
 | **Summa (verollinen)** | Hakee pyynnöt, joiden verollinen summa on annettu summa. |
@@ -155,3 +156,18 @@ Vain yksi laskujen luonti voi olla käynnissä kerrallaan. Jos toinen käyttäj�
 - **Laskutuslisä:** lisätään laskulle laskutusmääritysten mukaan. Ei lisätä, jos maksajalle on estetty laskutuslisä tai lasku on jo maksettu.
 - **Ennakkosaldo:** jos maksajalla on ennakkomaksutilillä saldoa ja ominaisuus on käytössä, saldo käytetään laskun tuoteriveihin. Laskulle tulee rivi Saldon käyttö.
 - **Pienet laskut:** 0 €:n lasku ja/tai asiakkaan kanssa sovitun minimisumman alittavat laskut merkitään maksetuksi eikä sitä lähetetä.
+
+## Ilmoitusten laskutus
+
+Jos ilmoitukset ovat käytössä, sivun yläreunassa on valinta **Tilaukset | Ilmoitukset**. Mediasivustolla oletuksena on Ilmoitukset. **Ilmoitukset**-valinta hakee ja esikatselee ilmoitusvarausten laskutuspyynnöt samalla tavalla kuin tilausten pyynnöt.
+
+:::note
+Ilmoitusten laskuja ei vielä luoda tällä sivulla. Luo ne vanhan TaikaTilauksen laskutusajolla tai yksitellen [varauslomakkeen](../Ilmoitukset/ilmoitusvaraus.md#laskutuspyynnöt-ja-laskut) **Tee laskuksi** -painikkeella.
+:::
+
+Haku tuo laskuttamattomat pyynnöt, joilla on varaus tai myynti ja joiden Saa luoda -päivä on viimeistään ajopäivä. Rajauksina ovat Ajopäivän lisäksi **Kanava**, **Julkaisu**, **Myyjä**, **Varausnumero** ja maksajan asiakasnumero. Varausnumero ohittaa kanavan, julkaisun ja myyjän.
+
+- **Koontilasku:** jos maksajan kortilla on valittu koontilasku, saman maksajan ja saman lehden pyynnöt tulevat yhdelle laskulle. Muille maksajille tulee lasku pyyntöä kohti. **Kaikki laskut yksittäisinä** ohittaa koonnin.
+- **Alennukset:** prosenttialennus näkyy ilmoitusrivillä. Euroalennus on oma rivinsä *Alennus* ilmoitusrivin alla. Luettelon summassa alennukset on jo vähennetty, joten se on sama kuin laskulla.
+- **Paketit:** myynnin pakettihinta on laskulla yksi rivi.
+- **Huomiot** kertoo, mitä haku jättää pois: varaukset, joiden myyntituotteella ei ole lehteä, ja 0 €:n pyynnöt. Puuttuva myyntituote tai maksaja näkyy virheellisenä rivinä.

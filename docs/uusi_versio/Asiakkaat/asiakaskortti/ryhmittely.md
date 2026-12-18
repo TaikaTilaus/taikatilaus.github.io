@@ -1,44 +1,21 @@
 ---
 sidebar_position: 7
 title: Ryhmittely
+kayttoliittyma: uusi
 ---
 
 # Ryhmittely
 
-**Ryhmittely**-välilehdellä voit liittää asiakkaan ryhmiin ja määrittää hänelle esimerkiksi roolin. Välilehden nimen vieressä oleva numero kertoo asiakkaan ryhmittelyjen määrän.
+**Ryhmittely**-välilehdellä on osiot **Ryhmät** ja **Avainsanat**. Ryhmittelyjä voi lisätä tallennetulle asiakkaalle.
 
-Ryhmittelyt lisätään vasta tallennetulle asiakkaalle. Uuden asiakkaan kortilla näkyy teksti *Tallenna asiakas ensin, jotta voit lisätä ryhmittelyjä*.
+## Ryhmät
 
-Asiakkaalle lisätyt ryhmittelyt näkyvät **Asiakasryhmittely**-osion yläosassa merkkeinä muodossa Tyyppi: Arvo, esimerkiksi Ryhmä: Yritysasiakas. Jos ryhmittelyjä ei ole, näkyy teksti Ei ryhmittelyjä.
+Ryhmällä on nimi. Aiemmat ryhmätyypit on yhdistetty, eikä tyyppiä ja arvoa valita enää erikseen. Liitä asiakas haluamaasi ryhmään Ryhmät-osiossa. Sama asiakas voi kuulua ryhmään vain kerran.
 
-## Ryhmittelyn lisääminen ja poistaminen
+Ryhmien hallinta avautuu [Asiakkaat-listan](../asiakkaat.md) **Ryhmät**-painikkeella. Useita asiakkaita voi lisätä ryhmään listan **Toiminnot → Lisää ryhmään** -toiminnolla tai [keräilylistalta](../../Etusivu/kerailylista.md).
 
-**Ryhmittelyn lisääminen**
+## Avainsanat
 
-1. Valitse **Tyyppi**-valikosta ryhmittelyn tyyppi, esimerkiksi **Ryhmä**.
-2. Valitse **Arvo**-valikosta haluamasi arvo.
-3. Napsauta **+ Lisää**.
-4. Lisää tarvittaessa muita ryhmittelyjä.
-5. Napsauta **Tallenna**.
+Avainsana on lyhyt vapaa tunniste, esimerkiksi **Messut 2026**. Kirjoita avainsana kenttään. Voit erottaa useita avainsanoja pilkulla.
 
-Käytettävissä olevat ryhmät määritetään järjestelmän asetuksissa.
-
-**Ryhmittelyn poistaminen**
-
-Napsauta poistettavan ryhmittelyn merkissä olevaa rastia.
-
-Asiakas voi kuulua samaan ryhmään vain kerran. Jos lisäät saman ryhmittelyn uudelleen, mitään ei tapahdu.
-
-## Ryhmien ja arvojen hallinta
-
-Tyypit ja arvot, joita valikoissa tarjotaan, hallitaan kohdassa [**Asetukset → Asiakasryhmät**](/docs/uusi_versio/asetukset/ryhmien-muokkaus). Sinne voi lisätä ryhmän valmiiksi ilman asiakkaita sekä nimetä uudelleen tai poistaa tyyppejä ja arvoja.
-
-Huomaa, että tyypin tai arvon poistaminen [**Asiakasryhmät**](/docs/uusi_versio/asetukset/ryhmien-muokkaus)-sivulla poistaa sen kaikilta asiakkailta.
-
-Voit liittää useita asiakkaita ryhmään kerralla myös [Keräilylistan](../../Etusivu/kerailylista.md) **Lisää ryhmään** -toiminnolla.
-
-## Vapaa ryhmittely
-
-**Vapaa ryhmittely** -kenttään voit kirjoittaa vapaamuotoisen ryhmittelytiedon.
-
-![Asiakkaan ryhmittelyjen lisääminen ja poistaminen](/img/versio2/ryhmittely.png)
+Sama avainsana ei esiinny asiakkaalla kahdesti. Isot ja pienet kirjaimet eivät tee avainsanoista eri sanoja. Avainsanojen hallinta avautuu Asiakkaat-listan **Avainsanat**-painikkeella.

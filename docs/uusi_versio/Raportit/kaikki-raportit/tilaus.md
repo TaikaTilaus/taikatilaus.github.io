@@ -176,6 +176,20 @@ Hakuehtojen ja sarakkeiden ⓘ-ikoni kertoo, mitä kenttä tarkoittaa. **Raporti
 | Kirjanpidon peruste | Peruste, jolla jaksotusvienti tehdään. |
 | Siirtovelkatili | Pakollinen, kun kirjanpidon peruste on valittu. Tilin pitää olla tilikartassa (Asetukset → Tilit). |
 
+### Julkaisukalenterin kattavuus
+
+Kun jakotapana on *ilmestymisten mukaan*, raportti tarkistaa, että [julkaisukalenteri](../../asetukset/julkaisut.md) kattaa tilausjaksot. Jos kalenterista puuttuu julkaisuja tilausjakson lopusta, jaksotus tulouttaa liikaa ja luvut muuttuvat jälkikäteen, kun puuttuvat julkaisut lisätään.
+
+Kalenteri kattaa jakson, jos jakso päättyy viimeistään tavallisen ilmestymisvälin päästä kanavan viimeisestä julkaisusta. Muuten raportin yläpuolelle tulee punainen varoitus, jossa ovat:
+
+- kanava
+- kalenterin viimeinen julkaisu
+- myöhemmin päättyvien tilausten määrä ja viimeisin loppupäivä.
+
+Varoitus tulee myös kanavasta, joka on nimetty Tuoteryhmien julkaisukanavat -asetuksessa mutta jolla ei ole julkaisuja. Silloin tilaukset jaetaan hiljaa päivien mukaan. Tuoteryhmää, joka ei ole asetuksessa eikä sillä ole samannimistä kanavaa, ei tarkisteta, koska se jaetaan tarkoituksella päivien mukaan.
+
+Varoitus näkyy myös tulosteessa, PDF- ja HTML-viennissä ja sähköpostin viestissä, ja se tallentuu arkistoon tallennetun raportin mukana. **Tarkista julkaisukalenterin kattavuus** ja lisää puuttuvat julkaisut ennen kuin jatkat käsittelyä.
+
 ### Kuukauden sulkeminen
 
 Suljetun kuukauden luvut tallennetaan, eivätkä ne enää muutu, vaikka tilauksia, laskuja tai maksuja muutettaisiin jälkikäteen.
@@ -186,6 +200,8 @@ Suljetun kuukauden luvut tallennetaan, eivätkä ne enää muutu, vaikka tilauks
 - Kuukaudet suljetaan järjestyksessä ja vasta kuukauden päätyttyä.
 - Jälkikäteiset muutokset näkyvät ensimmäisessä avoimessa kuukaudessa.
 - Kuukauden sulkee pääkäyttäjä. Viimeisimmän suljetun kuukauden voi avata vain ylläpitäjä, ja syy on annettava.
+
+Kun jakotapana on ilmestymisten mukaan, paneeli tarkistaa kummankin perusteen seuraavan suljettavan kuukauden julkaisukalenterin kattavuuden samalla säännöllä kuin raportti. Tarkistuksen ajan sulkemispainikkeet ovat pois käytöstä. Jos kalenteri ei kata jaksoja, näkyy punainen varoitus ja painikkeet muuttuvat punaisiksi: **Sulje silti** ja **Sulje molemmat perusteet silti**. Sulkemista ei estetä, mutta suljetun kuukauden lukuja ei voi enää muuttaa, joten lisää puuttuvat julkaisut ensin. Suoritusperusteisessa jaksotuksessa tarkistuksessa ovat vain maksetut tilaukset.
 
 ## Tilaustuotteet
 

@@ -90,4 +90,4 @@ Tallenna muutokset napsauttamalla **Tallenna**. Voit poistua tallentamatta muuto
 
 ### Kirjautumisoikeuden poistaminen
 
-Käyttäjän pääsy poistetaan vanhassa TaikaTilauksessa poistamalla käyttäjä tai asettamalla `TunnusVoimassaSaakka`. Katso myös [kirjautumisen saatavuus](../yleista.md#kirjautuminen).
+Käyttäjän pääsy poistetaan vanhassa TaikaTilauksessa poistamalla käyttäjä tai asettamalla `TunnusVoimassaSaakka`. Katso myös [kirjautumisohje](../yleista.md#kirjautuminen-ja-salasanan-palautus).

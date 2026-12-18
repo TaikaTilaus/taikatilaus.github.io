@@ -42,7 +42,7 @@ Hakurivillä ovat useimmin käytetyt hakuehdot:
 Aikaväli rajaa varauksia kanavan mukaan:
 
 - **Lehtikanavan** varaus on mukana, jos sen julkaisu ilmestyy aikavälillä. Jos varauksella ei ole julkaisua, käytetään varauksen alkupäivää.
-- **Netti-, radio- ja ilmoitustaulukanavan** varaus on jaksovaraus, jolla on alku- ja loppupäivä. Se on mukana, jos jakso osuu edes osittain aikavälille. Näin myös ennen aikaväliä alkanut ja yhä käynnissä oleva netti-ilmoitus löytyy.
+- **Netti-, radio-, ilmoitustaulu-, uutiskirje-, display-, natiivi- ja somekanavan** varaus on jaksovaraus, jolla on alku- ja loppupäivä. Se on mukana, jos jakso osuu edes osittain aikavälille. Näin myös ennen aikaväliä alkanut ja yhä käynnissä oleva netti-ilmoitus löytyy.
 - **Vaihtoilmoituksen** varaus on mukana, jos sen julkaisupäivä on aikavälillä.
 
 Varaus, jolla on alkupäivä mutta ei loppupäivää, on mukana haussa.
@@ -65,7 +65,7 @@ Vapaa haku löytää myös **ilmoitusmääräimen** tekstistä. Hakusana koroste
 
 **Julkaisu**-valikossa ovat aikavälin julkaisut, ja kunkin kanavan seuraava julkaisu on ylimpänä. Julkaisu-valikossa ensimmäisenä oleva seuraava julkaisu vaihtuu julkaisun ilmestymispäivänä kello 00:00.
 
-Netti-, radio-, ilmoitustaulu- ja vaihtoilmoituskanavien julkaisuja ei listata, koska niiden varaukset tehdään päivämäärillä. Hae niiden varauksia valitsemalla **Kanava**.
+Netti-, radio-, ilmoitustaulu-, uutiskirje-, display-, natiivi-, some- ja vaihtoilmoituskanavien julkaisuja ei listata, koska niiden varaukset tehdään päivämäärillä. Hae niiden varauksia valitsemalla **Kanava**.
 
 Yhteislehtiä käyttävillä asiakkailla listalle tulevat valitun lehden varausten lisäksi varaukset, jotka julkaistaan valitussa lehdessä myös yhteislehden kautta. Niiden Julkaisu-sarakkeessa on merkintä *Yhteislehti – varattu: …*.
 
@@ -73,13 +73,15 @@ Yhteislehtiä käyttävillä asiakkailla listalle tulevat valitun lehden varaust
 
 Käytössä olevat hakuehdot näkyvät hakurivin alla siruina, esimerkiksi *Kanava: Esimerkkilehti*. Poista yksittäinen hakuehto napsauttamalla sirun rastia, niin lista haetaan heti uudelleen. Jos samasta hakuehdosta on valittu yli kolme arvoa, ne näytetään yhtenä siruna, esimerkiksi *Julkaisu: 8 valittu*.
 
-**Tyhjennä hakuehdot** tyhjentää kaikki hakuehdot, myös valitun asiakkaan, ja hakee uudelleen.
+Hakurivin **Tyhjennä** tyhjentää kaikki hakuehdot, myös valitun asiakkaan, ja hakee uudelleen.
 
-Hakuehdot säilyvät, kun siirryt toiselle sivulle ja palaat listalle. Vapaa haku, lajittelu ja sarakevalinnat tallentuvat sinulle seuraavaa kertaa varten.
+Hakuehdot säilyvät, kun siirryt toiselle sivulle ja palaat listalle. Ne palautuvat myös, kun lataat sivun uudelleen, avaat sen uudessa välilehdessä tai kirjaudut uudelleen: varausnumero, kanava, julkaisu, vapaa haku, lisähakuehdot, valittu asiakas ja valinta **Näytä vain asiakkaan varaukset**. Aikaväli tallentuu vain, jos se poikkeaa oletuksesta, joten oletusaikaväli siirtyy edelleen päivän mukana. Myyntinumero ei tallennu. Lajittelu ja sarakevalinnat tallentuvat sinulle seuraavaa kertaa varten.
 
 ## Lisähakuehdot
 
-Avaa lisähakuehdot napsauttamalla hakurivin **Lisähakuehdot**-painiketta. Painike on korostettu, kun lisähakuehdot ovat auki tai jokin niistä on käytössä. Sulje laatikko napsauttamalla **Suppea haku**, niin listalle jää enemmän tilaa. Valinnat näkyvät silloin siruina hakurivin alla.
+Avaa lisähakuehdot napsauttamalla hakurivin **Lisähakuehdot**-painiketta. Painike on korostettu, kun lisähakuehdot ovat auki tai jokin niistä on käytössä. Sama painike sulkee laatikon. Laatikko on aina kiinni, kun sivu avautuu, ja käytössä olevat lisähakuehdot näkyvät hakurivin alla siruina. Poista ehto sirun rastilla.
+
+Lisähakuehto näkyy vain, jos sitä vastaava kenttä on otettu käyttöön [Asetukset → Ilmoitukset → Käytössä olevat kentät](../asetukset/ilmoitukset.md) -välilehdellä. Jos kenttä on pois käytöstä, ehto ei rajaa hakua, vaikka se olisi tallennetussa haussa.
 
 | Lisähakuehto | Kuvaus |
 |---|---|
@@ -91,7 +93,8 @@ Avaa lisähakuehdot napsauttamalla hakurivin **Lisähakuehdot**-painiketta. Pain
 | **Myynti** | Myynnin numero. Haetaan kaikista varauksista muista hakuehdoista riippumatta. |
 | **Määräin** | Hakee ilmoitusmääräimen tekstistä. Kaikkien kirjoitettujen sanojen on löydyttävä, mutta järjestyksellä ei ole väliä. Haun aikana Määräin-sarake näyttää koko tekstin. |
 | **Ilman aikaa** | Näyttää vain varaukset, joilla ei ole alkupäivää. Aikaväli ei silloin rajaa hakua. |
-| **Vain poliittiset** | Näyttää vain poliittisiksi mainoksiksi merkityt varaukset. |
+| **Mediatoimisto** | Yksi tai useampi mediatoimisto aikavälin varauksista. Näkyy vain, jos Mediatoimisto-kenttä on otettu käyttöön. |
+| **Vain poliittiset** | Näyttää vain poliittisiksi mainoksiksi merkityt varaukset. Näkyy vain, jos *Poliittinen mainos (avoimuusilmoitus)* -kenttä on käytössä. |
 | **Näytä maksajavaraukset** | Tuo listalle yhteisilmoitusten maksajavaraukset. Ne ovat oletuksena piilossa, mutta asiakkaalla ja numerolla haettaessa ne näkyvät aina. Valinta näkyy vain, jos maksajajako on käytössä. |
 
 Valikot hakevat heti, kun suljet ne, ja valintaruudut heti, kun napsautat niitä. Ryhmä-, Tuote- ja Ilmoitusosasto-valikoissa ovat aikavälin varausten vaihtoehdot. Vaihtoehdot päivittyvät joka haulla, ja valinta, jota ei enää tarjota, poistuu.
@@ -122,7 +125,7 @@ Kun lisähakuehdot ovat kiinni, valittu asiakas näkyy hakurivin alla omana siru
 
 ### Tallennetut haut
 
-Lisähakuehtojen alareunassa on **Tallennetut haut** -osio. Sillä voit tallentaa usein käyttämäsi hakuehdot nimellä ja ottaa ne myöhemmin nopeasti uudelleen käyttöön.
+**Omat haut** -valikko hakurivillä (Lisähakuehdot-painikkeen vieressä) tallentaa usein käyttämäsi hakuehdot nimellä, jotta voit ottaa ne myöhemmin nopeasti uudelleen käyttöön. Painike on korostettu, kun tallennettu haku on käytössä.
 
 Haku tallentaa seuraavat ehdot:
 
@@ -136,29 +139,26 @@ Haku tallentaa seuraavat ehdot:
 **Haun tallentaminen**
 
 1. Aseta hakuehdot haluamiksesi.
-2. Kirjoita **Tallenna nykyiset ehdot nimellä** -kenttään haun nimi.
-3. Jos haluat, että haku palauttaa myös listan sarakkeet, valitse **Sarakkeet mukaan**. Silloin tallentuvat sarakkeet, jotka ovat valittuina juuri nyt, ja niiden järjestys.
-4. Napsauta **Tallenna**.
+2. Valitse **Omat haut → Tallenna nykyinen haku…**.
+3. Kirjoita **Haun nimi** -kenttään haun nimi.
+4. Jos haluat, että haku palauttaa myös listan sarakkeet, valitse **Sarakkeet mukaan**. Silloin tallentuvat sarakkeet, jotka ovat valittuina juuri nyt, ja niiden järjestys.
+5. Napsauta **Tallenna**.
 
 Jos tallennat haun samalla nimellä uudelleen, uusi haku korvaa vanhan.
 
 **Haun käyttäminen**
 
-Valitse haku **Omat haut** -valikosta. Sovellus asettaa tallennetut hakuehdot ja hakee heti. Sama valikko on myös hakurivillä, joten haun voi valita ilman, että avaat lisähakuehdot.
+Valitse haku **Omat haut** -valikosta. Sovellus asettaa tallennetut hakuehdot ja hakee heti.
 
 **Haun poistaminen**
 
 1. Valitse haku **Omat haut** -valikosta.
-2. Napsauta **Poista haku**.
-3. Vahvista poisto. Poisto poistaa tallennetun haun kokonaan, eikä vain tyhjennä hakukenttiä. Valitse tyhjennä hakuehdot, jos et halua poistaa hakuehtoa kokonaan.
+2. Valitse **Omat haut → Poista valittu haku…**.
+3. Vahvista poisto. Poisto poistaa tallennetun haun kokonaan, eikä vain tyhjennä hakukenttiä.
 
 :::note
 Tallennetut haut ovat henkilökohtaisia. Toiset käyttäjät eivät näe omia hakuja. Hakuun tallentuvat päivämäärät sellaisinaan, joten esimerkiksi aikaväli ei siirry itsestään uudelle viikolle.
 :::
-
-### Hae ja Tyhjennä hakuehdot
-
-Lisähakuehtojen lopussa on **Hae**- ja **Tyhjennä hakuehdot** -painikkeet. Voit siis hakea tai tyhjentää ehdot, kun olet täyttänyt lisähakuehdot, eikä sinun tarvitse selata takaisin hakuriville. **Tyhjennä hakuehdot** tyhjentää kaikki ehdot, myös valitun asiakkaan, ja hakee uudelleen.
 
 ## Ilmoitusvarausten luettelo
 
@@ -177,7 +177,7 @@ Varausnro- ja Tila-sarake pysyvät paikallaan, kun vierität luetteloa sivusuunn
 Luettelon yläpuolella on yhteenveto kaikista hakuun osuvista varauksista, ei vain näkyvästä sivusta:
 
 - varausten määrä
-- **Hintatiedot**-valinnalla veroton ja verollinen summa sekä pakettien summa
+- veroton ja verollinen summa sekä pakettien summa, kun Summa-, Summa veroll.- tai Paketin summa -sarake on näkyvissä
 - PMM-hinta ja PMM-määrä (palstamillimetrit) yhteensä.
 
 ### Sarakkeet
@@ -200,12 +200,12 @@ Oletuksena näkyvät sarakkeet ovat Varausnro, Tila, Myynti, Aikaleima, Julkaisu
 | **Laskutuksen lisätiedot** | Lisätiedot laskuttajalle. |
 | **Pmm-hinta** | Sarake näyttää toteutuneen verottoman summan jaettuna palstojen ja korkeuden tulolla. Alennukset sisältyvät hintaan. Sarake on tyhjä, jos kokoa ei ole, sekä paketti- ja jaksovarauksilla.|
 
+
+**Julkaistaan myös** -sarake näkyy oletuksena, kun yhteislehdet ovat käytössä. Muita varauslomakkeen kenttiä voi lisätä **Sarakkeet**-valikosta. Kenttää ei tarjota sarakkeeksi, jos se on pois käytöstä tai piilotettu varauslomakkeelta.
+
 Pitkät tekstit näytetään yhdellä rivillä katkaistuina. Koko teksti näkyy, kun viet hiiren tekstin päälle.
 
-**Hintatiedot**- ja **Tiedostot**-valinnat luettelon oikeassa yläkulmassa näyttävät tai piilottavat kerralla sarakeryhmän:
-
-- **Hintatiedot:** Summa, Summa veroll., Paketin summa, Laskutuspäivä ja Laskun toimitustapa.
-- **Tiedostot:** Aineistot ja ilmoitustekstit sekä Tuotettu ilmoitus.
+**Tiedostot**-valinta **Sarakkeet**-valikon alussa näyttää tai piilottaa kerralla tiedostosarakkeet (Aineistot ja ilmoitustekstit sekä Tuotettu ilmoitus). Hintasarakkeet (Summa, Summa veroll., Paketin summa, Laskutuspäivä ja Laskun toimitustapa) valitaan yksitellen kuten muutkin sarakkeet.
 
 ### Näytettävien sarakkeiden valitseminen
 
@@ -218,7 +218,7 @@ Valittavissa ovat esimerkiksi:
 - **Varaus:** Ulkoinen ID, Lisäysaika, Siirretty Planneriin
 - **Julkaisu:** Numero, Aineistopäivä, Teema, Sivumäärä
 - **Myyntituote:** Sijainti (ilmoitusosasto), Koko, Kanava, Tuotenro, Tuotekoodi, Tuotteen hinta
-- **Asiakas ja laskutus:** Summa, Summa veroll., Paketin summa, Laskutuspäivä, Laskun toimitustapa, Ilmoitusmääräin
+- **Asiakas ja laskutus:** Summa, Summa veroll., Paketin summa, Laskutuspäivä, Laskun toimitustapa, Ilmoitusmääräin, Mediatoimisto (kun kenttä on käytössä)
 - **Aineistot:** Aineistot ja ilmoitustekstit, Tuotettu ilmoitus, Esikatselu, Aineiston toimittaja, Materiaali.
 
 Varausnro ja Tila ovat aina ensimmäisinä. Sarakevalinta ja järjestys tallentuvat sinulle. **Palauta oletukset** palauttaa oletussarakkeet ja oletusjärjestyksen.
@@ -236,6 +236,12 @@ Sarakkeet-valikon **Lisäasetukset** avaa ikkunan, jossa valitset omaan näkymä
 - **Lisähakuehdot käytössä:** mitkä lisähakuehdot näkyvät sinulle.
 
 Valinnat koskevat vain sinun näkymääsi ja tallentuvat heti. Oletuksen kaikille käyttäjille määrittää [Asetukset → Listat](../asetukset/listat.md).
+
+### Luettelon vieminen
+
+**Vie**-painike on luettelon oikeassa yläkulmassa **Sarakkeet**-painikkeen vasemmalla puolella. Se näkyy, kun haulla on varauksia. Vie valitsemasi (ruksatut) varaukset tai, jos et ole valinnut mitään, kaikki haun varaukset. Vienti ei rajaudu näkyvään sivuun, mutta siinä on enintään 20 000 varausta. Jos haussa on enemmän, vienti kertoo sen.
+
+Vienti sisältää luettelon näkyvät sarakkeet luettelon järjestyksessä ja lajittelulla. Voit tulostaa tai kopioida tiedot tai tallentaa ne PDF-, Excel-, CSV-, JSON-, HTML- tai Parquet-tiedostona. Esikatselu-saraketta ei viedä.
 
 ### Aineistot listalla
 
@@ -284,6 +290,18 @@ Jaetussa aineistossa usealla varauksella on yksi yhteinen aineisto. Kun aineisto
 
 - **Yhdistä jaetuksi aineistoksi:** jos yksi valituista varauksista on jo jaetussa aineistossa, muut liitetään siihen. Kahta jaettua aineistoa, joissa on muitakin varauksia, ei yhdistetä. Irrota varaukset silloin ensin. Vain saman asiakkaan varauksia voi yhdistää.
 - **Irrota jaetusta aineistosta:** jo lisätyt tiedostot jäävät varaukselle, mutta myöhemmin lisätty aineisto ei enää tule sille.
+
+## Myyjäkohtaiset rajaukset
+
+Pääkäyttäjä voi rajata käyttäjän näkemään vain tiettyjen myyjien varaukset ([Asetukset → Ilmoitukset → Myyjärajaukset](../asetukset/ilmoitukset.md#myyjärajaukset)). Rajatun käyttäjän Ilmoitukset-listalla:
+
+- muiden myyjien varaukset (myös varaukset ilman myyjää) näkyvät harmaina ilman hintoja, tiedostoja ja laskutustietoja
+- harmaata varausta ei voi avata eikä valita, ja hinnan paikalla on lukkokuvake ja vihje *Hinta ei näy: toisen myyjän varaus*
+- yhteenvedon summissa ovat vain varaukset, joiden hinnat käyttäjä näkee, ja yhteenvetorivi kertoo siitä. Varausten lukumäärä lasketaan koko haulle.
+- **Raportit**-painiketta ei näy
+- **Vie** jättää toisten myyjien hinnat tyhjiksi.
+
+Rajattu käyttäjä ei voi avata toisen myyjän varausta tai myyntiä suoraan osoitteestakaan. Asiakaskortin Ilmoitusvaraukset / myynnit -osiossa toisen myyjän varaus näkyy harmaana ja lukittuna.
 
 ## Raportit
 

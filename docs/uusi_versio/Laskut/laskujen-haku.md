@@ -51,12 +51,15 @@ Voit rajata laskuluetteloa laskun tilan, päivämäärän, toimitustavan ja tyyp
 | **Päiväkenttä** | Valitse, mitä päivämäärää aikavälirajaus koskee: Laskun päivä, Eräpäivä, Maksettu päivä tai Lähetetty päivä. |
 | **Alkaen** | Anna aikavälin alkupäivä. |
 | **Päättyen** | Anna aikavälin päättymispäivä. |
+| **Lehti** | Kanava tai kanavat, joihin lasku liittyy |
 | **Toimitustapa** | Valitse yksi tai useampi laskun toimitustapa, esimerkiksi Kirje. |
 | **Tyyppi** | Valitse yksi tai useampi laskun tyyppi, esimerkiksi Ilmoitus. |
 | **Laskun muoto** | Valitse yksi tai useampi muoto: Lasku, Hyvityslasku, Maksumuistutus 1, Maksumuistutus 2, Loppulasku tai Luonnos. |
 | **Asiakas (maksaja)** | Napsauta Valitse asiakas ja valitse asiakas. Luettelossa näkyvät vain kyseisen maksajan laskut. Poista rajaus napsauttamalla Poista valinta. |
 
 Hakutulokset päivittyvät automaattisesti aina, kun valitset tai muutat rajausta. Hae-painiketta ei tarvitse napsauttaa.
+
+**Päiväväli** on oletuksena 12 kuukautta. Kun haet lasku-, asiakas- tai viitenumerolla, **Alkaen**- ja **Päättyen**-päivärajausta ei käytetä. Tästä on vihje lisähakuehdoissa. 
 
 Voit käyttää useita rajauksia samanaikaisesti. Tällöin hakutuloksiin tulevat laskut, jotka täyttävät kaikki valitut ehdot.
 
@@ -102,6 +105,14 @@ Luettelon yläpuolella olevalla rivillä voit hakea laskuja, jotka on tarkoitus 
 Luonti- ja perintätoiminnot eivät ole käytössä kaikilla asiakkailla.
 
 Lemonsoftiin vietyjä laskuja ei oteta maksumuistutuksiin eikä perintään, koska niiden reskontra on Lemonsoftissa.
+
+Maksumuistutus- ja perintäpainikkeet ovat painettavissa, kun toiminnot on otettu käyttöön. Jos maksumuistutusasetus ei salli niitä, painikkeet ovat piilossa.
+
+## Laskuhaun yhteenveto
+
+Yhteenveto on yhdessä laatikossa, jossa ovat osiot **Muodon mukaan** ja **Tilan mukaan**. Sarakkeet ovat **Kpl**, **ALV 0 %**, **Sis. ALV** ja **Maksamatta**. Yhteenveto näyttää myös erääntyneiden laskujen maksamattoman summan, **Hyvitetty**-tilan ja linkit hyvityslaskuihin. Yhteenvedon voi viedä tiedostoksi.
+
+**Piilota yhteenveto** / **Näytä yhteenveto** säilyttää valinnan istunnon ajan. **Hyvitykset aiemmille laskuille** kertoo hyvityslaskuista, joiden alkuperäinen lasku ei kuulu hakutulokseen.
 
 ## Laskuluettelo
 
@@ -189,7 +200,7 @@ Palauta alkuperäiset sarakevalinnat napsauttamalla **Palauta oletukset**.
 
 ## Tietojen vienti ja keräilylistalle lisääminen
 
-Avaa vientivalikko napsauttamalla laskuluettelon oikeassa yläkulmassa olevaa **Export**-painiketta.
+Avaa vientivalikko napsauttamalla laskuluettelon oikeassa yläkulmassa olevaa **Vie**-painiketta.
 
 Valikossa näytetään käsiteltävien rivien määrä, esimerkiksi **100 riviä**. 
 

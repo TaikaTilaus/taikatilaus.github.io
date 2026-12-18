@@ -68,6 +68,8 @@ Voit muokata olemassa olevan vakionipun tietoja suoraan taulukossa.
 1. Muokkaa haluamiasi kenttiä. Esim. kpl määrä 10 -> 20.
 2. Valitse **Tallenna**.
 
+Tallenna-painikkeen vieressä näkyy huomautus, kun postitusasetusten muutoksia ei ole tallennettu. Tallenna muutokset **Tallenna**-painikkeella.
+
 ## Vakionipun kopioiminen
 
 Rivin oikeassa reunassa olevalla **kopiointipainikkeella** voit tehdä olemassa olevasta vakionipusta kopion.
@@ -81,5 +83,3 @@ Kopioitua riviä voi tämän jälkeen muokata tarpeen mukaan.
 Poista vakionippu rivin oikeassa reunassa olevalla **roskakoripainikkeella**.
 
 ![Uuden jakelualueen nimi, lehtivalinta ja lisätieto](/img/versio2/vakioniput5.png)
-
-

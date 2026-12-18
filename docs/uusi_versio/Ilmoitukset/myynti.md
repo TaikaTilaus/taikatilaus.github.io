@@ -21,6 +21,7 @@ Sivulla näet:
 - **Myyjän**, jota voit muuttaa. Myyjän vaihto vaihtaa myyjän kaikille myynnin varauksille.
 - **Lisätiedot** ja **laskun tuoterivin tekstin**
 - **myynnin varaukset** listana. Avaa varaus napsauttamalla riviä.
+- **Laskutuspyynnöt**-painikkeella myynnin kaikkien varausten laskutuspyynnöt ja laskut taulukkona. Taulukko on sama kuin [varauslomakkeella](./ilmoitusvaraus.md#laskutuspyynnöt-ja-laskut), ja siinä on lisäksi **Varaus**-sarake. Laskuttamattoman pyynnön voi laskuttaa **Tee laskuksi** -painikkeella.
 
 ## Varausvahvistuksen lähettäminen koko myynnille
 
@@ -49,7 +50,7 @@ Viestissä voi käyttää seuraavia tageja. Sovellus korvaa ne oikeilla tiedoill
 | `[VEROLLINEN_HINTA_YHTEENSA]` | Varausten verollinen hinta yhteensä. |
 | `[LEHTI]` | Lehti. |
 
-**Varauksen tiedot** -kentässä voit käyttää samoja tageja kuin yhden varauksen varausvahvistuksessa, lukuun ottamatta tageja `[ETUNIMI]` ja `[LEHTI]`. Jos varaus on jaksovaraus (netti, radio tai ilmoitustaulu), julkaisu-, osasto- ja toistorivit jäävät viestistä pois, kuten yhden varauksen viestissäkin.
+**Varauksen tiedot** -kentässä voit käyttää samoja tageja kuin yhden varauksen varausvahvistuksessa, lukuun ottamatta tageja `[ETUNIMI]` ja `[LEHTI]`. Jos varaus on jaksovaraus (netti, radio, ilmoitustaulu, uutiskirje, display, natiivi tai some), julkaisu-, osasto- ja toistorivit jäävät viestistä pois, kuten yhden varauksen viestissäkin.
 
 :::note
 
@@ -68,5 +69,5 @@ Viestissä voi käyttää seuraavia tageja. Sovellus korvaa ne oikeilla tiedoill
 - Asiakasta ei voi vaihtaa, jos myynnin ilmoitus on jaettu usealle maksajalle tai se on jo laskutettu, tai jos uudella asiakkaalla on myyntikielto.
 
 :::note
-Myyntipakettien luonti (**Lisää paketti**), laskutuspyyntöjen käsittely myyntisivulla ja myynnin poisto ovat vielä rakenteilla.
+Myyntipakettien luonti (**Lisää paketti**), laskutuspyyntöjen muokkaus ja poisto myyntisivulla sekä myynnin poisto ovat vielä rakenteilla.
 :::

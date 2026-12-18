@@ -157,6 +157,8 @@ Kun napsautat **Jatka kestotilaukset**, ohjelma pyytää vielä vahvistuksen.
 - Napsauta **OK**, jos haluat suorittaa jatkamisen. Valituille tilauksille luodaan uudet tilausjaksot ja laskutuspyynnöt.
 - Napsauta **Cancel tai Peruuta**, jos haluat palata takaisin suorittamatta jatkamista.
 
+Kestojatkon aikana näkyy latausmerkki. Painikkeen kaksoisklikkaus ei käynnistä samaa ajoa kahdesti.
+
 ![Kestotilausten jatkamisen vahvistusikkuna](/img/versio2/kestojatko8.png)
 
 ### Jatkamisen valmistuminen

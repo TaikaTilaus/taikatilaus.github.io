@@ -17,9 +17,7 @@ Tämä ohje koskee uutta TaikaTilausta (kehitysversio). Nykyisen TaikaTilauksen 
 
 Suoritus on pankkiin tai kassaan tullut maksu. Yleensä suoritukset tulevat pankkiaineistosta ([**Laskut → Pankki**](./pankki.md)) ja kohdistuvat laskuihin viitenumeron perusteella automaattisesti. Tällä sivulla voit tarkistaa, mitkä suoritukset ovat kohdistuneet ja käsitellä ne, jotka eivät ole.
 
-:::warning HUOMIO:
-Uudessa versiossa voit hakea ja katsella suorituksia ja tehdä raportteja. Suorituksen liittäminen laskuun, lisäys käsin, muokkaus, poisto, hyvitys ja tiliöintien poisto tehdään vielä vanhassa versiossa.
-:::
+Suoritusten käsittelytoiminnot ovat käytettävissä, kun ylläpitäjä on ottanut ne käyttöön. Harmaan painikkeen vieressä näkyy syy, miksi toimintoa ei voi käyttää.
 
 ## Suoritusten hakeminen
 
@@ -53,7 +51,7 @@ Voit lisäksi valita:
 
 | Valinta | Merkitys |
 |---|---|
-| **Hae vain käsittelyä vaativat** | Hakee suoritukset, joiden Info ei ala OK:lla ja joiden Käsitelty info on tyhjä. Näin löydät suoritukset, joita ei ole kohdistettu. |
+| **Hae vain käsittelyä vaativat** | Hakee suoritukset, joiden Info ei ala OK:lla ja joiden Käsitelty info on tyhjä. Näin löydät suoritukset, joita ei ole kohdistettu. Kun ylläpitäjä ottaa käyttöön asetuksen **Paytrail-suoritukset pois käsiteltävistä**, Paytrail-tilitykset ja verkkomaksut jäävät pois hausta **Hae vain käsittelyä vaativat**. Tavallisessa haussa ne näkyvät edelleen.|
 | **Näytä enintään 500** | Näyttää enintään 500 suoritusta. Oletuksena valittuna. Jos poistat valinnan, haku näyttää enintään 20 000 suoritusta, ja haku voi kestää kauemmin. |
 
 ## Hakutulokset
@@ -93,7 +91,7 @@ Kun napsautat suoritusta, sen tiedot näkyvät omassa osiossaan. Osiossa on:
 - viitenumero, 
 - maksajan nimi, 
 - pankkitili, 
-- Info ja 
+- Poikkeamamerkki + Info ja 
 - Käsitelty info.
 
 **Lasku.** Jos suoritus on kohdistettu laskuun, näet laskun numeron linkkinä ja laskun tiedot ja maksajan. Jos suoritusta ei ole kohdistettu, tekstinä on **Ei kohdistettu laskuun**. Jos lasku puuttuu, näkyy punainen teksti: **Laskua … ei löydy, se on todennäköisesti poistettu.**
@@ -104,17 +102,18 @@ Kun napsautat suoritusta, sen tiedot näkyvät omassa osiossaan. Osiossa on:
 
 Napsauta **Takaisin listaan**, kun haluat palata hakulistaan.
 
-<!-- ## Tuo suoritus sisään
 
-Jos suorituksella ei ole tiliöintejä, osiossa on painike **Tuo suoritus sisään**. Se kohdistaa suorituksen laskuun, tekee tiliöinnit ja kuittaa laskun maksetuksi.
+### Poikkeamamerkit
 
-1. Avaa suoritus, jolla ei ole tiliöintejä.
-2. Napsauta **Tuo suoritus** sisään.
-3. Vahvista. Vahvistusikkuna kertoo, että suoritus kohdistetaan laskuun viitenumerolla ja että jos summa täsmää, tehdään tiliöinnit ja lasku kuitataan maksetuksi.
+Info-sarakkeen edessä on värillinen merkki, kun suorituksella ei ole tiliöintejä:
 
-Käsittelyn jälkeen sivu näyttää tuloksen: kohdistuiko suoritus, mihin laskuun ja mitkä tiliöinnit tehtiin. Suoritusta ei voi tuoda sisään uudelleen, jos sillä on jo tiliöintejä.
-
-Pankkiaineiston tuonti kohdistaa suoritukset samalla tavalla automaattisesti. -->
+| Merkki | Merkitys |
+|---|---|
+| **Alisuoritus** | Suorituksen rahamäärä on pienempi kuin laskun maksamaton summa. |
+| **Ylisuoritus** | Suorituksen rahamäärä on suurempi kuin laskun maksamaton summa. |
+| **Tuplasuoritus** | Maksu on tullut jo maksetulle laskulle, eli laskulla ei ole enää maksamatonta summaa. |
+| **Väärä viitenumero** | Viitenumerolla ei löydy laskua tai lasku on poistettu. |
+| **Maksu hyvitetylle laskulle** | Lasku on hyvitetty. |
 
 ## Tiedot Exceliin
 
@@ -133,3 +132,37 @@ Verkkomaksun yhteydessä Paytrailin tilausnumero on laskun tunnus (**LaskuID**).
 1. Napsauta **Hae Paytrail-viitteellä**
 2. Kirjoita Paytrailin tilausnumero ja napsauta **Hae lasku.** 
 3. Sivu näyttää laskun, sen tiedot, maksupäivän ja maksajan. Napsauta laskun numeroa, niin lasku avautuu uuteen välilehteen. Jos laskua ei löydy, sivu kertoo siitä.
+
+## Suorituksen käsittely
+
+Avaa suoritus rivin **kynäkuvakkeella**. Nuolipainike avaa sen uuteen välilehteen.
+
+Suorituksen käsittelypainikkeet ovat käytössä vain, jos ylläpitäjä on ottanut suoritusten käsittelyn käyttöön. Painikkeet ovat avatun suorituksen tiliöintien alla tässä järjestyksessä. Mitä painikkeita näet, riippuu suorituksen tilasta:
+
+| Painike | Milloin näkyy |
+|---|---|
+| **Takaisin listaan** (uudessa välilehdessä **Sulje välilehti**) | Aina. |
+| **Tuo suoritus sisään** | Suorituksella ei ole vielä tiliöintejä. Etsii laskun viitenumerolla, tekee tiliöinnit ja kuittaa laskun maksetuksi, jos summa täsmää. |
+| **Liitä suoritus laskulle N** | Suorituksella ei ole tiliöintejä, se ei ole hyvitys eikä sen rahamäärä ole 0, ja suoritukselle löytyi lasku viitenumerolla. N on laskun numero. Ei näy, jos suorituksella on *Tuplasuoritus*- tai *Maksu hyvitetylle laskulle* -merkki. |
+| **Maksajan avoimet laskut** | Samoilla ehdoilla kuin edellinen. Näkyy myös *Tuplasuoritus*- ja *Maksu hyvitetylle laskulle* -merkkisillä suorituksilla, joilla lasku ei voi ottaa rahaa vastaan. Ks. [Maksajan avoimet laskut](#maksajan-avoimet-laskut). |
+| **Kopioi lasku ja käynnistä tilaus uudelleen** | Suorituksella on *Maksu hyvitetylle laskulle* -merkki, ja hyvitetty lasku kuuluu katkaistuun tilaukseen. Kopioi hyvitetyn laskun, liittää suorituksen kopioon ja poistaa tilauksen katkaisupäivän. |
+| **Etsi asiakas** | Suorituksella ei ole tiliöintejä eikä laskua (esimerkiksi väärä viitenumero). Hakee viitenumeron ja maksajan nimen perusteella asiakkaita, joiden suoritus voi olla. |
+| **Laskun numero** -kenttä ja **Liitä suoritus laskulle** | Samalla ehdolla kuin Etsi asiakas. Kirjoita laskun numero kenttään ja liitä suoritus laskulle. Kentän vieressä on myös **Maksajan avoimet laskut** kyseisen laskun maksajalle. |
+| **Lähetä sähköposti** | Maksunpalautus on otettu käyttöön. Lähettää maksajalle viestin, esimerkiksi kysyy tilinumeroa palautusta varten. |
+| **Liikasuoritus ennakkomaksuksi** | Saldo (ennakkomaksu) on otettu käyttöön. Kirjaa suorituksen ylimenevän osan asiakkaan saldoksi, jota laskutus käyttää. |
+| **Liikasuorituksen palautus** | Maksunpalautus on otettu käyttöön. Kirjaa suorituksen ylimenevän osan asiakkaalle takaisin maksettavaksi. |
+| **Hyvitä suoritus** (oikealla) | Aina, mutta harmaana, jos suoritukseen liittyy tiliöintejä (poista ne ensin), suoritus on jo hyvitetty tai suoritus on itse hyvitys. |
+
+Liikasuorituksen painikkeet ovat harmaina, jos suorituksessa ei ole kohdistamatonta osaa eli koko rahamäärä on jo tiliöity. Ne ovat käytössä, kun suoritus on suurempi kuin sen suoritustiliöinnit (S).
+
+Jos painike on harmaana, syy näkyy painikkeiden alla harmaalla tekstillä (*i*-kuvake) ja kun viet hiiren painikkeen päälle.
+
+**Lisää suoritus** kirjaa maksun käsin. Laskulta voit myös [lisätä uuden suorituksen tai liittää olemassa olevan](./lasku.md#suorituksen-lisääminen-ja-liittäminen).
+
+### Maksajan avoimet laskut
+
+**Maksajan avoimet laskut** näyttää laskun maksajan muut avoimet laskut. Mukana ovat laskut, joilla on maksamatonta summaa. Poistetut, hyvitys- ja hyvitetyt laskut jäävät pois, ja vanhin eräpäivä on ensin. Painiketta käytetään, kun viitteen lasku on jo maksettu tai hyvitetty tai kun suorituksen haluaa jakaa usealle laskulle.
+
+- **Liitä** avaa valitun laskun Liitä suoritus -ikkunan, jossa suoritus on valmiiksi haettu. Jos suoritus ylittää laskun maksamattoman summan ja saldo on käytössä, ylimenevä osa on oletuksena menossa saldoksi, jos saldo ominaisuus on käytössä.
+- **Suorituksen jako usealle laskulle:** anna kullekin avoimelle laskulle summa. Ikkuna täyttää summat valmiiksi vanhimmasta eräpäivästä alkaen. Summa on enintään laskun maksamaton summa, ja summat yhteensä enintään suoritus. Jos summa jää alle laskun maksamattoman summan, lasku jää osasuoritetuksi. Käyttämättä jäävä osa jää kohdistamatta, ja sen voi kirjata saldoksi tai palautettavaksi liikasuorituksen painikkeilla, jos ne ominaisuudet ovat käytössä.
+- Koko suorituksen voi siirtää saldoksi tai kirjata palautettavaksi myös silloin, kun avoimia laskuja on.
