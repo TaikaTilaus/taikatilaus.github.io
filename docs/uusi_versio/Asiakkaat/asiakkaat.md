@@ -19,7 +19,7 @@ Tämä ohje koskee uutta TaikaTilausta (kehitysversio). Nykyisen TaikaTilauksen 
 
 ## Asiakkaiden hakeminen
 
-Kirjoita sivun yläreunan hakukenttään esimerkiksi asiakasnumero, nimi, yritys, osoite, sähköpostiosoite, puhelinnumero tai lisätieto. Osoitehaku hakee myös väliaikaisesta osoitteesta.
+Kirjoita sivun yläreunan hakukenttään esimerkiksi asiakasnumero, nimi, yritys, osoite, sähköpostiosoite, puhelinnumero tai lisätieto. Osoitehaku hakee myös väliaikaisesta osoitteesta. Kun asiakkaiden käyttäjätunnukset on otettu käyttöön, haku osuu myös asiakkaan pää- ja alitunnukseen.
 
 Asiakasluettelo päivittyy jo kirjoittaessasi, joten Hae-painiketta ei tarvitse napsauttaa. Hae-painike ja Enter-näppäin tallentavat hakusanan lisäksi hakuhistoriaan.
 
@@ -33,6 +33,9 @@ Hakukentän vieressä ovat painikkeet:
 | **Hae** | Suorittaa haun ja tallentaa hakusanan hakuhistoriaan. |
 | **Tyhjennä** | Tyhjentää hakukentän ja päivittää luettelon. Painike ei tyhjennä lisähakuehtoja. |
 | **Lisähakuehdot** | Avaa tarkemmat hakuehdot. Painike on tummempi, kun jokin lisähakuehto on käytössä. |
+| **Omat haut** | Avaa valikon, josta valitset tallennetun haun, tallennat nykyisen haun tai poistat valitun haun. Ks. [Tallennetut haut](#tallennetut-haut). Painike sijaitsee Lisähakuehdot-painikkeen vieressä. |
+| **Ryhmät** | Avaa asiakasryhmien hallinnan. Ryhmällä on vain nimi. Ks. [Rajaaminen asiakastyypin ja ryhmän mukaan](#rajaaminen-asiakastyypin-ja-ryhmän-mukaan). |
+| **Avainsanat** | Avaa avainsanojen hallinnan. Painike näkyy, kun avainsanat on otettu käyttöön. Avainsana on lyhyt vapaa tunniste, esimerkiksi "Messut 2026". |
 
 Sovellus muistaa hakusanasi, luettelon lajittelun ja näytettävät sarakkeet, joten ne ovat ennallaan, kun palaat sivulle.
 
@@ -64,16 +67,16 @@ Paneelin alareunassa on **Hae**- ja **Tyhjennä lisäehdot** -painikkeet. **Tyhj
 
 1. Valitse haluamasi rajaukset:
    - **Asiakastyyppi:** valitse haettava asiakastyyppi: Henkilö, Yritys, Yhteisö tai ilmoitusten hallinnassa käyttävillä Kuolinpesä. Valinta (ei rajausta) sisältää kaikki asiakastyypit. Valinta (ei tyyppiä) hakee asiakkaat, joille ei ole valittu asiakastyyppiä.
-   - **Ryhmän tyyppi:** valitse, minkä tyyppisen asiakasryhmän perusteella haluat rajata hakua.
-   - **Arvo:** valitse haluamasi ryhmän arvo. Valinta (kaikki arvot) sisältää kaikki valitun ryhmätyypin arvot. Arvo aktivoituu, kun olet valinnut ryhmän tyypin.
+   - **Ryhmä:** valitse ryhmä, johon asiakkaat kuuluvat.
+   - **Avainsana:** rajaa asiakkaan avainsanan perusteella.
    - **Ilmoitusasiakas:** kytkimellä haet asiakkaat, joilla on myyjä tai vähintään yksi ilmoitusvaraus.
 2. Napsauta **Hae**. Ilmoitusasiakas-kytkin hakee heti, eikä Hae-painiketta tarvita.
 
 Voit käyttää rajauksia yhdessä tai erikseen. **Tyhjennä lisäehdot** -painikkeella voit tyhjentää lisäehdot.
 
-Esimerkiksi valinnoilla **Yritys — Ryhmä — AUTOLIIKKEET** haetaan asiakkaat, joiden asiakastyyppi on Yritys ja jotka kuuluvat AUTOLIIKKEET-ryhmään.
+Esimerkiksi valinnoilla **Yritys — AUTOLIIKKEET** haetaan asiakkaat, joiden asiakastyyppi on Yritys ja jotka kuuluvat AUTOLIIKKEET-ryhmään.
 
-Käytettävissä olevat ryhmät määritetään kohdassa [**Asetukset → Asiakasryhmät**](/docs/uusi_versio/asetukset/ryhmien-muokkaus).
+Käytettävissä olevia ryhmiä hallitaan hakurivin **Ryhmät**-painikkeella ja avainsanoja **Avainsanat**-painikkeella. Molemmilla sivuilla on hakukenttä, lisäyspainike (**+ Uusi ryhmä**, **+ Uusi avainsana**), uudelleennimeäminen, asiakasmäärä ja poisto vahvistuksella. Avainsanan nimi on enintään 50 merkkiä, eikä siinä saa olla pilkkua. **Näytä as.listassa** hakee ryhmän tai avainsanan asiakkaat Asiakkaat-listaan, ja **Näytä vieressä** näyttää heidät paneelissa. Avainsanan poisto poistaa sen kaikilta asiakkailta.
 
 ![Asiakkaiden rajaus asiakastyypin ja ryhmän mukaan](/img/versio2/lisahaku.png)
 
@@ -105,6 +108,8 @@ Saman tilauksen on täytettävä kaikki valinnat. Poistettuja tilauksia ei huomi
 | **Passiivinen tilaaja** | Asiakkaat, joilla on ollut tilaus, mutta joilla ei ole nyt yhtään tilausta tilassa Voimassa, Nukutettu tai Tulossa voimaan. |
 
 Kytkimet sulkevat toisensa pois: kun otat toisen käyttöön, toinen poistuu käytöstä.
+
+**Useita tilauksia.** Hakee tilaajat, joiden voimassa olevissa tai alkavissa tilauksissa on yhteensä vähintään kaksi kappaletta: joko useita aktiivisia tilauksia tai yksi tilaus usealla kappaleella.
 
 ### Rajaaminen markkinointitietojen mukaan
 
@@ -173,11 +178,12 @@ Voit tallentaa usein käyttämäsi hakuehdot, jolloin niitä ei tarvitse määri
 #### Haun tallentaminen
 
 1. Määritä haluamasi **hakuehdot**.
-2. Kirjoita haulle kuvaava nimi **Tallenna nykyiset ehdot nimellä** -kenttään, esimerkiksi **Autoliikkeet**.
-3. Valitse halutessasi **Sarakkeet mukaan**, jos haluat tallentaa myös sillä hetkellä valitut sarakkeet. Valitse sarakkeet ensin **Sarakkeet**-valikosta.
-4. Napsauta **Tallenna**. Onnistuneesta tallennuksesta näkyy ilmoitus **Haku nimi tallennettu**. Jos et ole antanut nimeä, näkyy teksti **Anna haulle nimi**.
+2. Avaa **Omat haut** -valikko ja valitse **Tallenna nykyinen haku…**. **Tallenna nykyinen haku** -ikkuna avautuu.
+3. Kirjoita haulle kuvaava nimi **Haun nimi** -kenttään, esimerkiksi **Autoliikkeet**.
+4. Valitse halutessasi **Sarakkeet mukaan**, jos haluat tallentaa myös sillä hetkellä valitut sarakkeet. Valitse sarakkeet ensin **Sarakkeet**-valikosta.
+5. Napsauta **Tallenna**. **Peruuta** sulkee ikkunan tallentamatta. Jos et ole antanut nimeä, ikkuna kehottaa antamaan haulle nimen.
 
-Tallennukseen sisältyvät kaikki lisähakuehdot sekä halutessasi käytetyt sarakkeet.
+Tallennukseen sisältyvät hakukentän teksti, asiakastyyppi, ryhmä- ja avainsanarajaukset, kenttäehdot, tilaaja- ja ilmoitusasiakaskytkimet, lisäys- tai muokkauspäivän rajaus sekä tilaus- ja markkinointiehdot. Halutessasi mukaan tulevat myös käytetyt sarakkeet.
 
 **Huom:** samalla nimellä tallentaminen korvaa aiemmin tallennetun haun.
 
@@ -190,8 +196,8 @@ Tallennettu haku korvaa vapaan hakukentän tekstin tallennetulla tekstillä, jot
 #### Tallennetun haun poistaminen
 
 1. Valitse poistettava haku **Omat haut** -valikosta.
-2. Napsauta **Poista haku.**
-3. Vahvista poisto napsauttamalla **Poista haku.** Vahvistusikkuna kertoo, että haku poistetaan pysyvästi omista tallennetuista hauistasi. Se ei tyhjennä hakukenttiä.
+2. Avaa **Omat haut** -valikko uudelleen ja valitse **Poista valittu haku…**.
+3. Vahvista poisto ikkunassa **Poistetaanko tallennettu haku?** napsauttamalla **Poista haku**. Haku poistetaan omista tallennetuista hauistasi. Se ei tyhjennä hakukenttiä.
 
 ![Asiakkaiden tallennetun haun valitseminen](/img/versio2/haut-tallennettu.png)
 
@@ -276,6 +282,19 @@ Sovellus muistaa valitsemasi lajittelun ja sivun sarakkeet, joten ne ovat ennall
 
 ![Asiakasluettelon sivutus ja järjestäminen](/img/versio2/asiakasluettelo.png)
 
+### Luettelon työkalurivi ja Toiminnot
+
+Luettelon yläpuolella olevalla työkaluriviltä löytyvät vasemmalta oikealle **Näytä kerrallaan** -valikko, **+ Lisää asiakas** ([uuden asiakkaan lisääminen](#uuden-asiakkaan-lisääminen)), **Toiminnot** sekä rivin oikeasta reunasta **Vie** ja **Sarakkeet**. Ilman hakutuloksia näkyy vain Sarakkeet.
+
+**Toiminnot** avaa luettelon yläpuolelle toimintoalueen ja näyttää rivien valintaruudut. Alue pysyy auki, kunnes suljet sen uudelleen **Toiminnot**-painikkeella.
+
+1. Valitse asiakkaat rivien valintaruuduista. **Valitse kaikki** valitsee kaikki hakutuloksen asiakkaat.
+2. Valitse toiminto:
+   - **Lisää keräilylistaan** lisää valitut asiakkaat [keräilylistalle](/docs/uusi_versio/Etusivu/kerailylista).
+   - **Lisää ryhmään** lisää valitut asiakkaat ryhmään. Valitse ryhmä valikosta.
+   - **Lisää avainsana** lisää valituille asiakkaille avainsanan. Valitse olemassa oleva avainsana tai kirjoita uusi. Avainsanan voi poistaa asiakkaalta asiakaskortin Ryhmittely-välilehdellä tai Avainsanat-sivulla.
+3. Alue kertoo, montako asiakasta toiminto koski. Jos asiakkaita ei ole valittu, toimintopainikkeita ei näytetä.
+
 ### Näytettävien sarakkeiden valitseminen
 
 Voit valita, mitkä sarakkeet asiakasluettelossa näytetään.
@@ -289,7 +308,9 @@ Oletuksena näkyvät perustiedot (Asiakasnro, Nimi, Tilaukset, Yritys, Katuosoit
 - **Lisätiedot**: [asiakaskortilla](/docs/uusi_versio/Asiakkaat/asiakaskortti) olevat asiakkaan lisätiedot
 - **Viim. kirjautum. Digi**: viimeinen kirjautuminen näköislehteen
 - **Viim. kirjautum. OP:** viimeinen kirjautuminen OmaPalveluun
-- **Viim. kirjautum. WWW:** viimeinen kirjautuminen nettisivuille
+- **Viim. kirjautum. WWW:** viimeinen kirjautuminen nettisivuille. Viimeisimmän kirjautumisen sarakkeet huomioivat myös käyttäjätunnuksilla tehdyt kirjautumiset.
+- **Ryhmät** ja **Avainsanat**: asiakkaan ryhmät ja avainsanat
+- **Käyttäjätunnus**: asiakkaan pää- ja alitunnukset (alitunnuksen perässä on merkintä *(ali)*). Sarake on valittavissa, kun asiakkaiden käyttäjätunnukset on otettu käyttöön, ja se tulee mukaan vientiin.
 - **Lisätty ja Lisääjä**: päivämäärä, jolloin asiakas on lisätty, ja kuka asiakkaan on lisännyt
 - **Muutettu ja Muuttaja:** päivämäärä, jolloin asiakkaan tietoja on muutettu, ja kuka tietoja muutti
 
@@ -323,7 +344,7 @@ Avaa lisäasetukset valitsemalla **Sarakkeet → Lisäasetukset**. Valinnat kosk
 | **Erota osat omiin sarakkeisiin** | Katuosoite jaetaan sarakkeisiin lähiosoite, katunumero, porras ja huoneisto. Postitoimipaikka jaetaan sarakkeisiin postinumero ja postitoimipaikka. |
 | **Näytä yhdessä sarakkeessa** | Osoite näytetään yhdessä sarakkeessa. |
 
-Valinta koskee myös Exportia.
+Valinta koskee myös Vientiä.
 
 **Lisähakuehdot käytössä.** Kytkimillä voit valita, mitkä lisähakuehdot näkyvät **Lisähakuehdot**-paneelissa. Kytkimet on ryhmitelty paneelin osioiden mukaan. Voit avata saman valinnan myös **Lisähakuehdot**-paneelin oikean yläkulman asetukset-kuvakkeesta.
 
@@ -333,7 +354,7 @@ Kaikkien käyttäjien yhteinen oletusasetus määritetään kohdassa [**Asetukse
 
 ## Tietojen vienti ja keräilylistalle lisääminen
 
-Avaa vientivalikko napsauttamalla asiakasluettelon oikeassa yläkulmassa olevaa **Export**-painiketta. Painike näkyy, kun luettelossa on asiakkaita.
+Avaa vientivalikko napsauttamalla asiakasluettelon oikeassa yläkulmassa olevaa **Vie**-painiketta. Painike näkyy, kun luettelossa on asiakkaita.
 
 Valikossa näytetään vietävien rivien määrä, esimerkiksi **100** riviä. Vienti ja [keräilylistalle](/docs/uusi_versio/Etusivu/kerailylista) lisääminen koskevat kaikkia hakuehtoihin osuvia asiakkaita, eivät vain nykyisellä sivulla näkyviä. Rivit viedään luettelon järjestyksessä, ja mukaan tulevat luettelossa näkyvät sarakkeet. Tilaukset-saraketta ei viedä.
 

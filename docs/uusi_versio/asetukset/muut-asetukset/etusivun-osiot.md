@@ -54,14 +54,14 @@ Postitusyhteenveto näyttää lehtien postitusmäärät ilmestymispäivän mukaa
 
 Rivimäärä ja hakuhistoria ovat käytössä vain, kun osio on valittuna.
 
-## Uusimmat lokitiedot
-
-Valinta **Näytä ”Uusimmat lokitiedot” -osio etusivulla** näyttää tai piilottaa osion.
-
-**Näytä enintään … kpl** määrää, kuinka monta lokitietoa näytetään (1–100, oletus 10).
-
 ## Uusimmat huomiot
 
 Valinta **Näytä ”Uusimmat huomiot” -osio etusivulla** näyttää tai piilottaa osion.
 
 **Näytä enintään … kpl (käsittelemätöntä huomiota)** määrää, kuinka monta käsittelemätöntä huomiota etusivulla näytetään (1–100, oletus 5).
+
+## Uusimmat lokitiedot
+
+Valinta **Näytä ”Uusimmat lokitiedot” -osio etusivulla** näyttää tai piilottaa osion.
+
+**Näytä enintään … kpl** määrää, kuinka monta lokitietoa näytetään (1–100, oletus 10).

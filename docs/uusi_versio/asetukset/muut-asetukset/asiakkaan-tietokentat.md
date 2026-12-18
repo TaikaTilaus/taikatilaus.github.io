@@ -81,4 +81,3 @@ Joillakin kentillä on valmiiksi oletusarvo: Maa (ISO-koodi) **FI**, Asiakastyyp
 - **Markkinointitiedot:** Kaikki markkinointi kielletty, Kiellon päiväys, Kiellon lähde, Kiellon lisätiedot sekä jokaiselle kanavalle (Sähköposti, Kirje, Puhelin, Tekstiviesti) tila, päiväys, lähde ja lisätiedot.
 
 Jos asetat markkinointikiellolle tai kanavan tilalle oletusarvon, mutta et anna lähteelle oletusta, lähteeksi tulee uudelle asiakkaalle "Oletusasetus".
-

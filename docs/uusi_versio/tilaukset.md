@@ -54,6 +54,7 @@ Voit rajata tilauksia seuraavilla lisähakuehdoilla:
 | **Katkaisun syy** | Rajaa katkaistut tilaukset katkaisun syyn mukaan. Voit valita useita. |
 | **Myyjä** | Valitse yksi tai useampi myyjä. Vaihtoehdoissa ovat asetusten myyjät ja tilauksille jo tallennetut arvot. |
 | **Tilauslahja** | Valitse **Vain tilaukset, joilla on tilauslahja**. |
+| **Tilaajalla useita tilauksia** | Hakee tilaajat, joiden voimassa olevissa tai alkavissa tilauksissa on yhteensä vähintään kaksi kappaletta: useita aktiivisia tilauksia tai yksi tilaus usealla kappaleella. |
 | **Postinumero** | Rajaa tilaajan osoitteen postinumeron mukaan. |
 | **Maa** | Rajaa tilaajan osoitteen maan mukaan: Suomi, Ulkomaat (muu kuin Suomi) tai yksittäinen maa. |
 | **Tilaaja ja maksaja** | Sama tilaaja ja maksaja tai Eri tilaaja ja maksaja. |
@@ -219,7 +220,7 @@ Luettelon yläreunassa näet nykyisellä sivulla näytettävien tilausten määr
 
 ### Tietojen vienti ja keräilylistalle lisääminen
 
-Avaa vientivalikko napsauttamalla tilausluettelon oikeassa yläkulmassa olevaa **Export**-painiketta.
+Avaa vientivalikko napsauttamalla tilausluettelon oikeassa yläkulmassa olevaa **Vie**-painiketta.
 
 Valikossa näytetään käsiteltävien rivien määrä, esimerkiksi **100 riviä**. 
 
@@ -271,13 +272,13 @@ Aloita uuden tilauksen lisääminen napsauttamalla tilausluettelon yläreunassa 
 3. Määritä tilauksen maksaja:
    - Kun **Sama kuin tilaaja** on valittuna, tilaaja toimii myös tilauksen maksajana.
    - Jos maksaja on eri henkilö tai yritys, poista **Sama kuin tilaaja** -valinta ja hae tilaukselle erillinen maksaja.
-4. Valitse tilattava **Lehti**. Tämän jälkeen lomakkeelle avautuvat **Kampanja**- ja **Tuote**-valikot.
+4. Valitse tilattava **Lehti**. Tämän jälkeen lomakkeelle avautuvat **Kampanja**- ja **Tuote**-valikot. 
 5. Valitse tarvittaessa **Kampanja**. Valinta **Kaikki** näyttää kaikkien kampanjoiden tuotteet.
-6. Valitse tilattava **Tuote**.
+6. Valitse tilattava **Tuote**. 
 
 Kampanja-valinta rajaa **Tuote**-valikossa näytettäviä tuotteita. Käytettävissä olevat kampanjat ja tuotteet määräytyvät valitun lehden mukaan. Kampanjat ja tuotteet luodaan [järjestelmän asetuksissa](./asetukset/tuotteet.md#tilaustuotteet).
 
-Kun tuote on valittu, lomakkeelle avautuvat tilauksen muut tiedot ja hinnoittelu.
+Kun tuote on valittu, lomakkeelle avautuvat tilauksen muut tiedot ja hinnoittelu. Tallennetun tilauksen tuote näkyy lukittuna valikkona hintoineen. Jos tuote vaihtuu, tee uusi tilaus.
 
 ![Tilaajan, maksajan, lehden ja tuotteen valitseminen](/img/versio2/uusi-tilaus3.png)
 
@@ -304,6 +305,7 @@ Tallentamisen jälkeen tilaukselle muodostuneet laskutuspyynnöt näytetään lo
 | --- | --- |
 | **Alkaa** | Tilauksen alkamispäivä. |
 | **Päättyy** | Tilauksen päättymispäivä. |
+| **Ensimmäinen ja viimeinen numero** | Numeroina myytävällä tuotteella valitse **ensimmäinen numero** ja **viimeinen numero** julkaisukalenterista. Loppupäivä määräytyy valituista numeroista, eikä sitä lasketa kuukausina. |
 | **Tilauspäivä** | Päivä, jolloin tilaus on tehty. |
 | **Määrä** | Tilattava määrä. |
 | **Tilaustapa** | Valitse, mitä kautta tilaus on saatu, esim. puhelin, sähköposti. |
@@ -335,6 +337,7 @@ Tallentamisen jälkeen tilaukselle muodostuneet laskutuspyynnöt näytetään lo
 | --- | --- |
 | **Yksikköhinta (veroton)** | Tuotteen veroton yksikköhinta. |
 | **Alennus %** | Tilaukselle annettava alennus prosentteina. |
+| **Jatkuva alennus %** | Tilauskohtainen alennus joka siirtyy kestojatkossa seuraavalla tilausjaksolle. Näkyy tilauslomakkeella, kun ylläpitäjä on ottanut kentän käyttöön yleisasetuksista.|
 | **ALV %** | Tilaukseen sovellettava arvonlisäveroprosentti. |
 | **Laskuerät** | Tilauksen laskutuserien määrä. |
 
@@ -389,20 +392,25 @@ Tilaus on voimassa vielä katkaisupäivän ajan. Sen jälkeen tilauksen tilaksi 
 
 ### Maksetun tilauksen katkaisu
 
-Maksettu tilaus perutaan yleensä tilauskauden loppuun. Merkitse tällöin **Katkaisupäivä**-kenttään sama päivämäärä kuin **Loppupäivä**-kentässä. Näin tilaus jatkuu maksetun kauden loppuun asti.
+Jos tilaus jatkuu maksetun kauden loppuun, merkitse **Katkaisupäivä**-kenttään sama päivä kuin **Loppupäivä**-kentässä.
 
-:::warning Huomio
+Kesken maksetun kauden katkaisemiseen käytä **Katkaise maksettu tilaus** -painiketta. Maksettu, käyttämätön osuus siirretään asiakkaan saldoksi tai palautuslaskulle. Painike näkyy, kun TaikaTilaus ylläpitäjä on laittanut Saldo-asetukset päälle.
 
-Uudessa TaikaTilauksessa ei vielä ole **Saldo**- tai **Maksun palautus** -toimintoja.
+### Maksamattoman tilauksen katkaisu ja laskujen käsittely
 
-Siirry vanhaan TaikaTilaus-versioon, jos:
+**Katkaise maksamaton tilaus** katkaisee tilauksen ja hyvittää valitut maksamattomat laskut. Jos haluat laskuttaa jo toimitetut lehdet, valitse **Luo lasku toimitetuista tuotteista**.
 
-- tilaus perutaan ennen maksetun kauden päättymistä ja asiakkaalle täytyy palauttaa maksua
-- maksua täytyy siirtää saldoon
-- asiakkaalta täytyy laskuttaa jo toimitetut lehdet loppulaskulla.
+Katkaisun käsittelyikkunassa:
 
-Tee näissä tilanteissa tilauksen katkaisu ja siihen liittyvät laskutus- tai palautustoimenpiteet vanhassa TaikaTilaus-versiossa.
-:::
+1. Valitse **Katkaisupäivä** ja **Katkaisun syy**. Kirjoita tarvittaessa **Lisätiedot**.
+2. Valitse hyvitettävät laskut. Oletuksena kaikki ovat valittuina.
+3. Tarkista päivien mukaan laskettu summa ja vahvista.
+
+Loppulaskun tekstin voi valita tallennetuista tekstipohjista. Loppulasku tehdään maksajan asiakaskortin nykyisillä tiedoilla. Laskuttamattomat laskutuspyynnöt poistetaan.
+
+### Tilauksen jatkaminen
+
+Kesto- ja määräaikaisen tilauksen voi jatkaa tilauslomakkeelta painikkeella **Jatka tilausta**. Uusi jakso ei voi alkaa menneisyydessä. Tilauksen tila päivittyy heti.
 
 ### Tilauksen poistaminen
 
@@ -481,8 +489,3 @@ Lisää tilaukselle uusi laskutuspyyntö napsauttamalla **Lisää**. Täytä las
 Voit sulkea näkymän tallentamatta laskutuspyyntöä napsauttamalla **Peruuta**.
 
 ![Uuden laskutuspyynnön tiedot](/img/versio2/laskutuspyynto3.png)
-
-
-
-
-

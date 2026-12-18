@@ -32,7 +32,14 @@ Valitse ensin **Lehti** tai **Yhteiset asetukset (kaikki lehdet)**.
 - Yhteiset asetukset koskevat lehtiä, joille ei ole tehty omaa asetusta.
 - Lehden valinnan aikana muutokset tallentuvat vain sille lehdelle, myös logo, taustakuvat ja ehtojen PDF:t.
 - **Käytä yhteisiä asetuksia** poistaa lehden omat asetukset.
+- Sivun otsikkolaatikko kertoo, mitä muokkaat. Sininen laatikko tarkoittaa yhteisiä asetuksia (kaikki lehdet) ja keltainen yhden lehden omia asetuksia. **Tallenna**-painike ja tallennusviesti kertovat samoin, minne tallennus meni: *Tallenna yhteisiin asetuksiin* tai *Tallenna vain lehdelle …*.
 - Tallenna tai peruuta muutokset ennen lehden vaihtoa.
+
+### Lehden omat asetukset ohittavat yhteiset
+
+Jos lehdellä on oma arvo asetukselle, yhteisiin asetuksiin tallennettu muutos ei näy lehden lomakkeella. Siksi yhteisten asetusten näkymässä luetellaan lehdet, joilla on omia asetuksia, painikkeina (esimerkiksi *Esimerkkilehti (TNA): 3 omaa asetusta*). Painike avaa taulukon, jossa on jokaisen lehden oman asetuksen nimi, lehden arvo ja yhteinen arvo. Värit näkyvät näytteinä, ja tuote- ja maksutapalistoista näytetään vain toisessa olevat arvot. Rivillä, jonka arvo on sama kuin yhteinen, lukee, ettei sillä ole nyt vaikutusta, mutta yhteisen asetuksen muutos ei koske lehteä.
+
+Taulukon **Muokkaa lehden asetuksia** vaihtaa muokkaamaan kyseistä lehteä. Lehden näkymässä sama taulukko näkyy aina, ja rivin **Käytä yhteistä** poistaa vain kyseisen rivin lehden omista asetuksista, jolloin arvo tulee yhteisistä asetuksista. Logo, taustakuvat ja ehtojen PDF:t eivät ole taulukossa.
 
 ## Lomakkeen osoitteet
 

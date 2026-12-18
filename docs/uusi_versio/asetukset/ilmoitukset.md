@@ -14,11 +14,11 @@ Tämä ohje koskee uutta TaikaTilausta (kehitysversio). Nykyisen TaikaTilauksen 
 
 **Ilmoitukset**-asetussivulla määritetään [Ilmoitukset-listan](../Ilmoitukset/ilmoitukset-lista.md) ja [ilmoitusvarauslomakkeen](../Ilmoitukset/ilmoitusvaraus.md) kentät ja toiminnot sekä ilmoituspaikkojen rajat ja avoimuusilmoitusten asetukset.
 
-Avaa sivu valitsemalla **Asetukset → Ilmoitukset**. Pääkäyttäjä pääsee sivulle myös [ilmoitusvarauslomakkeen](../Ilmoitukset/ilmoitusvaraus.md) **Asetukset**-painikkeella.
+Avaa sivu valitsemalla **Asetukset → Ilmoitukset**.
 
 Asetukset koskevat kaikkia käyttäjiä. Vain pääkäyttäjä voi muuttaa niitä. Muut käyttäjät näkevät asetukset, mutta eivät voi muuttaa niitä.
 
-Sivulla on kuusi välilehteä. Neljän ensimmäisen välilehden asetukset tallennetaan sivun alareunan **Tallenna**-painikkeella yhdellä kertaa. Ilmoituspaikat- ja Avoimuusilmoitukset-välilehdillä on omat tallennuspainikkeensa.
+Sivulla on seitsemän välilehteä: **Käytössä olevat kentät**, **Ilmoitusvarauslomake**, **Ilmoitukset-lista**, **Asiakkaat**, **Myyjärajaukset**, **Ilmoituspaikat** ja **Avoimuusilmoitukset (TTPA)**. Viiden ensimmäisen välilehden asetukset tallennetaan sivun alareunan **Tallenna**-painikkeella yhdellä kertaa. Ilmoituspaikat- ja Avoimuusilmoitukset-välilehdillä on omat tallennuspainikkeensa.
 
 ## Käytössä olevat kentät
 
@@ -30,13 +30,36 @@ Sivulla on kuusi välilehteä. Neljän ensimmäisen välilehden asetukset tallen
 
 **Kaikki käyttöön** ottaa kaikki kentät käyttöön. Siirretty Planneriin -kenttä on oletuksena pois käytöstä.
 
+Kentän käyttöönotto vaikuttaa myös Ilmoitukset-listan hakuehtoihin: esimerkiksi *Vain poliittiset* -hakuehto näkyy vain, kun *Poliittinen mainos (avoimuusilmoitus)* on käytössä. *Varauksen tila* -kentän poistaminen käytöstä piilottaa listan Tila-sarakkeen, Varauksen tila -hakuehdon ja lomakkeen tilamerkin. Varausten tila päivittyy silti taustalla.
+
+### Oletuksena pois olevat kentät
+
+Nämä kentät on otettava erikseen käyttöön:
+
+- **Mediatoimisto**: varauksen mediatoimisto. Lomakkeella Myyjän vieressä on *Hae mediatoimistoa* ja *Poista*, listalla on Mediatoimisto-sarake ja lisähakuehto. Tieto ei vaikuta laskutukseen.
+- **Sopimushinta**: ks. [Sopimushinta ja Alennusprosentti 2](../Ilmoitukset/ilmoitusvaraus.md#sopimushinta-ja-alennusprosentti-2).
+- **Alennusprosentti 2**: toinen alennus, joka lasketaan ensimmäisen alennuksen jälkeen.
+
+### Toiminnot
+
+**Toiminnot**-ryhmässä valitaan, mitkä toiminnot ovat käytössä. Kaikki ovat oletuksena käytössä, ja pois otettu toiminto piiloutuu käyttäjiltä.
+
+| Toiminto | Mitä pois ottaminen piilottaa |
+|---|---|
+| **Kopioi valmis ilmoitus** | Valituille-valikon toiminto. |
+| **Kopioi ilmoitusvaraus** | Valituille-valikon toiminto ja varauslomakkeen Kopioi-painike. |
+| **Määrä per julkaisu** | Lisää uusi varaus -ikkunan määräkenttä. Ikkuna luo silloin aina yhden varauksen julkaisua kohden (jaksokanavalla yhden). |
+| **Jaettu aineisto** | Kaikki jaetun aineiston toiminnot: Yhdistä jaetuksi aineistoksi, Irrota jaetusta aineistosta, listan sarake sekä valinta uusissa varauksissa ja kopioinnissa. |
+
+Lisäksi **Laskutuspyynnöt ja laskut (lomakkeella)** -kentän voi ottaa pois käytöstä, jos ilmoituksia ei laskuteta TaikaTilauksessa. Silloin varauslomake ei näytä laskutuspyyntöjä ja laskuja. Valinta ei vaikuta laskutukseen eikä listaan.
+
 ## Ilmoitusvarauslomake
 
 ### Lomakkeella näkyvät kentät
 
-Valitse lomakkeella näkyvät kentät. Luettelossa ovat vain käytössä olevat kentät. Piilotettavissa ovat esimerkiksi myyjä, koko, ilmoitusosasto, värillisyys, lisätiedot, aineiston toimittaja, hyväksyntä, tiedostot, pmm-hinta, alennusprosentti, laskutustapa ja laskun maksaja.
+Valitse lomakkeella näkyvät kentät. Luettelossa ovat vain käytössä olevat kentät, ryhmiteltyinä lomakkeen osioiden mukaan: **Julkaisu ja tuote**, **Hinta- ja laskutustiedot**, **Lisätiedot** ja **Aineistotiedot**. Piilotettavissa ovat esimerkiksi myyjä, palstat ja korkeus, ilmoitusosasto, värillisyys, pmm hinta, alennusprosentti, laskutustapa, laskun maksaja, julkiset ja sisäiset lisätiedot, aineiston toimittaja, ilmoituksen hyväksyjä ja tiedostot.
 
-Kanava, tuote, julkaisu, Normaalihinta ja lopulliset hinnat ovat aina näkyvissä. Jos osion kaikki kentät piilotetaan, osio piiloutuu. Piilotetun kentän tallennettu arvo säilyy, ja uudella varauksella käytetään oletusarvoa.
+Kanava, tuote, julkaisu, Normaalihinta ja lopulliset hinnat ovat aina näkyvissä. Jos osion kaikki kentät piilotetaan, osio piiloutuu. Piilotetun kentän tallennettu arvo säilyy, ja uudella varauksella käytetään oletusarvoa. Lomakkeelta piilotettua kenttää ei myöskään tarjota Ilmoitukset-listan sarakevalinnoissa.
 
 **Näytä kaikki** palauttaa kaikki kentät näkyviin.
 
@@ -79,7 +102,7 @@ Ota asetus pois vain, jos ilmoituksia ei laskuteta TaikaTilauksessa. Silloin ole
 
 ### Käytettävissä olevat sarakkeet
 
-Valitse sarakkeet, jotka ovat [Ilmoitukset-listan](../Ilmoitukset/ilmoitukset-lista.md) Sarakkeet-valikossa. Jokainen käyttäjä valitsee niistä itse, mitkä näkyvät. Sarakkeet ovat ryhmissä Varaus, Julkaisu, Myyntituote, Asiakas ja laskutus sekä Aineistot. Luettelossa ovat vain käytössä olevien kenttien sarakkeet.
+Valitse sarakkeet, jotka ovat [Ilmoitukset-listan](../Ilmoitukset/ilmoitukset-lista.md) Sarakkeet-valikossa. Jokainen käyttäjä valitsee niistä itse, mitkä näkyvät. Sarakkeet ovat ryhmissä Varaus, Julkaisu, Myyntituote, Asiakas ja laskutus sekä Aineistot. Luettelossa ovat vain käytössä olevien kenttien sarakkeet, eikä niitä, joiden kenttä on piilotettu varauslomakkeelta.
 
 ### Hakuehdot
 
@@ -95,7 +118,28 @@ Valitse sarakkeet, jotka ovat [Ilmoitukset-listan](../Ilmoitukset/ilmoitukset-li
 
 ## Asiakkaat
 
-**Uuden asiakkaan oletusmyyjä**: tämä käyttäjä valitaan [asiakaskortin](../Asiakkaat/asiakaskortti/index.md) Myyjä-kenttään, kun asiakas lisätään. Käyttäjä voi vaihtaa myyjän. Vaihtoehtoina ovat käyttäjät, joiden rooli on myyjä.
+**Uuden asiakkaan oletusmyyjä**: tämä käyttäjä valitaan [asiakaskortin](../Asiakkaat/asiakaskortti/index.md) Myyjä-kenttään, kun asiakas lisätään. Käyttäjä voi vaihtaa myyjän. Vaihtoehtoina ovat käyttäjät, joiden rooli on myyjä. Valinta *(ei oletusta)* jättää kentän tyhjäksi.
+
+## Myyjärajaukset
+
+Myyjärajauksilla rajataan, minkä myyjien ilmoitusvaraukset käyttäjä näkee ja ketä hän voi valita myyjäksi. Rajaukset ovat käytössä myös vanhassa TaikaTilauksessa. Pääkäyttäjä muokkaa rajauksia vain tällä välilehdellä. Ilman rajauksia kaikki näkevät kaiken.
+
+Rajaukset ovat taulukossa. Jokainen rivi koskee käyttäjiä, joiden rajaukset ovat samat:
+
+| Sarake | Kuvaus |
+|---|---|
+| **Käyttäjät** | Käyttäjät, joita rivi koskee. Käyttäjä voi kuulua vain yhteen riviin. Viimeinen rivi **Muut käyttäjät** koskee käyttäjiä, joilla ei ole omaa riviä. |
+| **Näkee ilmoitusvaraukset** | *Kuten muut käyttäjät* (tai *Kaikkien myyjien*) tai *Vain näiden myyjien*. |
+| **Voi valita myyjäksi** | *Kuten muut käyttäjät* (tai *Kaikki myyjät*) tai *Vain nämä myyjät*. Rajaa Myyjä-valikon varauslomakkeella, myynnissä ja tyhjissä varauksissa. Varauksen oma myyjä näkyy aina. |
+
+Lisää rajaus painikkeella **Lisää rajaus**:
+
+1. Valitse rasteilla käyttäjät, joita rajaus koskee. Jos käyttäjä on jo toisessa rajauksessa, hänet siirretään tähän.
+2. Valitse **Näkee ilmoitusvaraukset** ja **Voi valita myyjäksi** -kohdissa *Vain …* ja merkitse rasteilla sallitut myyjät. Myyjiksi tarjotaan käyttäjät, joiden rooli on myyjä.
+3. Napsauta **Valmis**. Rivin voi muokata kynäkuvakkeella ja poistaa roskakorikuvakkeella (Muut käyttäjät -riviä ei voi poistaa).
+4. Tallenna muutokset sivun alareunan **Tallenna**-painikkeella.
+
+Mitä rajaus tarkoittaa käyttäjälle, kerrotaan kohdassa [Myyjäkohtaiset rajaukset](../Ilmoitukset/ilmoitukset-lista.md#myyjäkohtaiset-rajaukset).
 
 ## Ilmoituspaikat
 
@@ -111,7 +155,11 @@ Jokaisella rivillä on:
 | **Enintään pmm** | Varausten palstamillimetrit yhteensä. Tyhjä = ei rajaa. |
 | **Osuu** | Montako tuotetta ja osastoa paikkaan osuu. *Ei osumia* tarkoittaa, että nimi on todennäköisesti kirjoitettu väärin. |
 
-Raja saa täyttyä tasan. Kaikki julkaisun poistamattomat varaukset lasketaan, myös tyhjät varaukset. Muokattavaa varausta ei lasketa mukaan.
+Raja saa täyttyä tasan: jos takasivulle mahtuu 2 160 pmm, 2 160 pmm on sallittu mutta 2 161 ei. Palstamillimetrit ovat palstat kerrottuna korkeudella. Varaus ilman kokoa lasketaan kappaleisiin, ja sen pmm on 0. Kaikki julkaisun poistamattomat varaukset lasketaan, myös tyhjät varaukset. Muokattavaa varausta ei lasketa mukaan.
+
+Yhteisilmoitus vie tilaa kummankin lehden paikasta: varaus, jolla on valittuna **Julkaistaan myös** -pari, lasketaan oman julkaisunsa lisäksi myös parin julkaisuun, kun julkaisut ilmestyvät samana päivänä ja yhteislehdet ovat käytössä.
+
+Voit lisätä rivin painikkeella **Lisää rivi** ja poistaa sen roskakorikuvakkeella. Paikka-kentän ehdotuslistassa ovat tuotteiden ryhmät ja ilmoitusosastot. Tallenna muutokset painikkeella **Tallenna ilmoituspaikat**. Rivit, joilla ei ole paikkaa, jätetään pois, ja saman lehden ja paikan toinen rivi ohitetaan.
 
 **Mitä varaaja näkee:** [varauslomakkeen](../Ilmoitukset/ilmoitusvaraus.md), Lisää uusi varaus -ikkunan ja Kopioi-ikkunan julkaisulistassa näkyy paikan tilanne, esimerkiksi "Takasivu: varattu 1 800 / 2 160 pmm". Täysi julkaisu näkyy punaisena. Jos ilmoitus ei mahdu, näkyy varoitus, ja tallennettaessa kysytään *Varaa silti* / Peruuta. Raja ei siis estä varaamista, vaan varaaja päättää.
 
@@ -119,7 +167,22 @@ Raja koskee vain lehtikanavia, ei nettiä tai radiota. Vanha TaikaTilaus ei tark
 
 ## Avoimuusilmoitukset (TTPA)
 
-Välilehdellä määritetään poliittisten mainosten avoimuusilmoitusten asetukset. Asetukset ovat yhteiset vanhan TaikaTilauksen kanssa. Välilehdellä on myös linkki julkiseen avoimuusilmoitusten luetteloon.
+Välilehdellä määritetään poliittisten mainosten avoimuusilmoitusten asetukset. Asetukset ovat yhteiset vanhan TaikaTilauksen kanssa, joten ne koskevat kumpaakin sovellusta. Välilehdellä on myös linkki julkiseen avoimuusilmoitusten luetteloon.
+
+| Asetus | Merkitys |
+|---|---|
+| **Ilmoitusmekanismin sähköposti** (pakollinen) | Osoite, johon vaatimustenvastaisista mainoksista ilmoitetaan. Osoite saa kopion julkaistuista ilmoituksista. Pakollinen ennen julkaisua. |
+| **Julkaisijan nimi** | Näkyy ilmoituksella. Tyhjä = yrityksen nimi. |
+| **Ilmoitusmekanismin sähköposti lehdittäin** | Yksi lehti riviä kohden muodossa `PortalID: osoite`, esim. `1: ilmoitus@lehti.fi`. Lehden osoite korvaa yleisen osoitteen lehden ilmoituksilla ja on myös lehden avoimuusilmoitusviestien lähettäjä. Lehti päätellään varauksen myyntituotteen mukaan. Yleinen osoite on pakollinen, ja sitä käytetään muille lehdille. |
+| **Ilmoitusmekanismin teksti** | Tyhjä = oletusteksti. |
+| **Laskentamenetelmä (kohta 8)** | Tyhjä = oletusteksti. |
+| **Vaalilista** | Yksi vaali riville muodossa `avain\|nimi\|taso\|vvvv-kk-pp`, esim. `EDUSKUNTA2027\|Eduskuntavaalit\|kansallinen\|2027-04-18`. |
+| **Virallisten vaalitietojen osoite (kohta 10)** | Tyhjä = `https://vaalit.fi`. |
+| **Brändiväri** | Muodossa `#rrggbb`. Tyhjä = `#1a1a1a`. |
+| **Logo** | Verkko-osoite, sivuston polku tai tiedostonimi. Tyhjä = yrityksen logo. |
+| **Lisä-CSS julkisille sivuille** | Vapaa CSS. Style- ja script-tagit poistetaan. |
+| **Julkaisu vaatii hyväksynnän** | Asiakkaan vahvistus odottaa julkaisijan hyväksyntää. Muuten ilmoitus julkaistaan heti. |
+| **Julkinen luettelo** | Avoimuusilmoitusten julkinen luettelo on käytössä (oletuksena päällä). |
 
 Tallenna muutokset napsauttamalla **Tallenna TTPA-asetukset**.
 

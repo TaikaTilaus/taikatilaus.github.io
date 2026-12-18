@@ -30,6 +30,8 @@ Valitse sivun yläreunasta tarkasteltava tuotetyyppi:
 
 Avaa tuotteen tiedot napsauttamalla riviä tai rivin vasemmassa reunassa olevaa kynäkuvaketta (Muokkaa lomakkeella). Lomake avautuu listan tilalle. 
 
+Tilaustuotteen rivillä on myös linkki tuotteen voimassa oleviin ja tuleviin tilauksiin.
+
 Tallenna muutokset napsauttamalla **Tallenna** tai poistu tallentamatta napsauttamalla **Peruuta**. Lomakkeen alareunassa näkyy, milloin ja kuka tuotteen on lisännyt ja muuttanut.
 
 ![Tuotteen avaaminen muokattavaksi kynäkuvakkeella](/img/versio2/tuotteet4.png)
@@ -470,3 +472,4 @@ Valitse **Lähetä aineistolinkki**, jos ilmoitusvarauksesta halutaan lähettä�
 ### Myyntituotteen poistaminen
 
 Napsauta tuotteen lomakkeella **Poista** ja vahvista. Tuote merkitään piilotetuksi, joten se ei poistu kokonaan. Piilotetun tuotteen näet listassa valinnalla Näytä piilotetut. Lomakkeen alareunassa näkyy, milloin ja kuka tuotteen on lisännyt ja muuttanut.
+

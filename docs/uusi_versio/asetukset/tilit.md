@@ -109,3 +109,7 @@ Jos tilillä on tiliöintejä, tarkista **Tiliöintejä**- ja **Tuotteita**-sara
 ## Muutosloki
 
 Tilien lisäykset, muutokset ja poistot tallentuvat lokiin. Lokiin kirjataan, kuka muutoksen teki ja mitä tietoja muutettiin.
+
+## Kassatilit tuoteryhmittäin
+
+Ylläpitäjä määrittää tuoteryhmäkohtaiset kassatilit kohdassa **Asetukset → Tilit → Kassa- ja oikaisutilit → Kassatilit tuoteryhmittäin**. Asiakaskortin kassamaksussa tili määräytyy tuoteryhmän mukaan, kun määritykset on tehty.

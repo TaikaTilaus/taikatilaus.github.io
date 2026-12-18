@@ -1,57 +1,64 @@
 ---
 sidebar_position: 6
-sidebar_label: Asiakasryhmät
-description: Asiakasryhmät — Uuden ryhmän lisääminen, Ryhmätyyppien ja ryhmien hallinta.
+title: Asiakasryhmät
+kayttoliittyma: uusi
 ---
 
 # Asiakasryhmät
 
-**Asiakasryhmät**-sivulla voit luoda ja hallita asiakkaiden ryhmittelyssä käytettäviä ryhmätyyppejä ja niiden arvoja.
+**Ryhmät**-sivulla luot ja hallitset asiakasryhmiä. Ryhmällä on vain nimi, esimerkiksi *Teollisuus*. Aiemmat ryhmätyypit on yhdistetty, eikä ryhmää enää määritetä tyyppi–arvo-parina.
 
-Avaa sivu valitsemalla **Asetukset → Asiakasryhmät**.
-
-![Ryhmien muokkaus -sivun yleisnäkymä](/img/versio2/ryhmat.png)
+Avaa sivu [Asiakkaat-listan](../Asiakkaat/asiakkaat.md) **Ryhmät**-painikkeella. Samaan ryhmien hallintaan pääsee myös [keräilylistan](../Etusivu/kerailylista.md) **Muokkaa ryhmiä** -painikkeella.
 
 ## Uuden ryhmän lisääminen
 
-1. Kirjoita **Tyyppi**-kenttään ryhmittelyn tyyppi, esimerkiksi Yritysala. Voit myös valita jonkin olemassa olevista tyypeistä ehdotuksista. Oletuksena kentässä on Ryhmä.
-2. Kirjoita **Arvo**-kenttään ryhmän nimi, esimerkiksi TEOLLISUUS.
-3. Napsauta **Lisää**.
+1. Napsauta **+ Uusi ryhmä**.
+2. Kirjoita ryhmän nimi **Nimi**-kenttään.
+3. Napsauta **Tallenna**. **Peruuta** sulkee kentän tallentamatta.
 
-Jos tyyppi tai arvo puuttuu, sivu pyytää antamaan molemmat. Jos ryhmä on jo olemassa, sivu kertoo siitä, eikä luo toista.
+Ryhmä luodaan ilman asiakkaita. Asiakkaita lisätään ryhmään [Asiakkaat-listan](../Asiakkaat/asiakkaat.md) **Toiminnot → Lisää ryhmään** -toiminnolla tai [asiakaskortin Ryhmittely-välilehdellä](../Asiakkaat/asiakaskortti/ryhmittely.md).
 
-Ryhmä luodaan aluksi ilman asiakkaita. Lisää asiakkaat ryhmään erikseen [keräilylistan](/docs/uusi_versio/Etusivu/kerailylista#asiakkaiden-lisääminen-ryhmään) **Lisää ryhmään** -toiminnolla.
+## Ryhmien hallinta
 
-![Uuden ryhmätyypin ja ryhmän lisääminen](/img/versio2/ryhma.png)
+Ryhmät näkyvät listassa. Voit hakea ryhmää nimellä **Hae**-painikkeella ja tyhjentää haun **Tyhjennä**-painikkeella. Hakukentän alla oleva luku kertoo, montako ryhmää näytetään kaikista ryhmistä. Voit lajitella listan napsauttamalla sarakeotsikkoa **Nimi** tai **Asiakkaita**. **Asiakkaita**-sarake kertoo, montako asiakasta ryhmässä on.
 
-## Ryhmätyyppien ja ryhmien hallinta
+Rivin painikkeilla voit:
 
-Ryhmittelyt näytetään ryhmätyypeittäin. Tyypit ja niiden arvot ovat aakkosjärjestyksessä. Jokaisen arvon vieressä oleva harmaa numero kertoo, kuinka monta asiakasta ryhmässä on.
+- **nimetä ryhmän uudelleen** kynäkuvakkeella. Kirjoita uusi nimi ja napsauta **Tallenna**. Uusi nimi tulee kaikille ryhmässä oleville asiakkaille.
+- **hakea ryhmän asiakkaat Asiakkaat-listaan** painikkeella **Näytä as.listassa**. Lista rajataan ryhmään, ja hakukentän alla näkyy ryhmän merkki.
+- **nähdä ryhmän asiakkaat listan vieressä** painikkeella **Näytä vieressä**. Samaa painiketta napsauttamalla paneeli sulkeutuu.
+- **poistaa ryhmän** punaisella roskakori- tai rastikuvakkeella. Sovellus kysyy vahvistuksen ja kertoo, montako asiakasta ryhmästä poistuu. Poisto poistaa ryhmän kaikilta asiakkailta.
 
-### Ryhmätyypin otsikkorivi
-
-Ryhmätyypin otsikkorivin painikkeilla voit:
-
-- **lisätä uuden arvon** kyseiseen tyyppiin pluspainikkeella. Kirjoita arvo ja napsauta Lisää. Jos arvo on jo tyypissä, sivu kertoo siitä.
-- **nimetä tyypin uudelleen** kynäkuvakkeella. Kirjoita uusi nimi ja napsauta Tallenna. Uusi nimi tulee kaikkiin kyseisen tyypin ryhmiin ja niiden asiakkaille.
-- **poistaa koko tyypin** roskakorikuvakkeella. Sovellus kysyy vahvistuksen. Poisto poistaa tyypin kaikki arvot ja asiakkaiden liitokset niihin.
-
-### Yksittäinen arvo
-
-Arvon rivin painikkeilla voit:
-
-- **nimetä arvon uudelleen** kynäkuvakkeella. Uusi nimi tulee kaikille arvossa oleville asiakkaille.
-- **poistaa arvon** roskakorikuvakkeella. Sovellus kysyy vahvistuksen. Poisto poistaa ryhmän kaikilta asiakkailta.
-
-Toimenpiteen jälkeen sivun yläreunassa näkyy ilmoitus, esimerkiksi *"Arvo nimetty uudelleen (12 riviä)"*. Luku kertoo, kuinka monta asiakasrivin tietoa muuttui.
+Toimenpiteen jälkeen sivun yläreunassa näkyy ilmoitus, esimerkiksi *Ryhmä "Teollisuus" poistettu (12 asiakkaalta)*.
 
 :::info HUOM!
-
-Nimeäminen uudelleen ja poistaminen koskevat kaikkia asiakkaita. Poistoa ei voi perua. Tarkista asiakasmäärä (numero arvon vieressä) ennen poistamista.
+Nimeäminen uudelleen ja poistaminen koskevat kaikkia ryhmässä olevia asiakkaita. Poistoa ei voi perua. Tarkista asiakasmäärä ennen poistamista.
 :::
 
-![Ryhmätyyppien ja ryhmien muokkaus- ja poistotoiminnot](/img/versio2/ryhmat2.png)
+### Ryhmän asiakkaat -paneeli
 
-### Missä ryhmiä käytetään
+**Näytä vieressä** avaa listan oikealle puolelle paneelin, jossa ovat ryhmän asiakkaat: asiakasnumero, nimi, osoite, sähköposti ja puhelin. Paneeli näyttää enintään ensimmäiset asiakkaat, ja loput näet **Asiakaslistaan**-painikkeella. Rivin painikkeilla voit:
 
-Ryhmät näkyvät [asiakkaan kortilla](../Asiakkaat/asiakaskortti/ryhmittely.md) ja [**Asiakkaat**](../Asiakkaat/asiakkaat.md)-sivun hakuehtoina. Voit myös rajata **Raportit → [Asiakasyhteenveto](../Raportit/asiakasyhteenvedot.md)** -sivun luvut ryhmän tyypin ja arvon mukaan. [Keräilylistalla](../Etusivu/kerailylista.md) voit lisätä valitut asiakkaat ryhmään.
+- avata asiakkaan uuteen välilehteen
+- lisätä asiakkaan keräilylistalle
+- poistaa asiakkaan ryhmästä (sovellus kysyy vahvistuksen). Asiakas säilyy järjestelmässä.
+
+Paneelin sulkee oikean yläkulman rasti.
+
+## Avainsanat
+
+**Avainsanat**-painike Asiakkaat-listan hakurivillä avaa avainsanojen hallinnan, kun avainsanat on otettu käyttöön. Avainsana on lyhyt vapaa tunniste, esimerkiksi *Messut 2026*. Sivu toimii samalla tavalla kuin Ryhmät-sivu: **+ Uusi avainsana**, nimeäminen, **Näytä as.listassa**, **Näytä vieressä** ja poisto.
+
+- Avainsanan nimi on enintään 50 merkkiä, eikä siinä saa olla pilkkua. Isot ja pienet kirjaimet eivät erota avainsanoja.
+- Avainsanan poisto poistaa sen kaikilta asiakkailta.
+- Avainsana lisätään asiakkaille Asiakkaat-listan **Toiminnot → Lisää avainsana** -toiminnolla. Uuden avainsanan voi luoda myös kirjoittamalla sen toiminnon kenttään.
+- Paneelissa rasti poistaa avainsanan yksittäiseltä asiakkaalta. Avainsana säilyy.
+
+## Missä ryhmiä ja avainsanoja käytetään
+
+- [Asiakaskortin Ryhmittely-välilehdellä](../Asiakkaat/asiakaskortti/ryhmittely.md) näet ja muokkaat asiakkaan ryhmiä ja avainsanoja.
+- [Asiakkaat](../Asiakkaat/asiakkaat.md)-listassa ryhmällä ja avainsanalla voi rajata hakua, ja ne voi näyttää sarakkeina.
+- Raportit → [Asiakasyhteenveto](../Raportit/asiakasyhteenvedot.md) -sivun luvut voi rajata ryhmän mukaan.
+- Keräilylistan asiakkaat voi lisätä ryhmään [keräilylistan **Lisää ryhmään** -toiminnolla](../Etusivu/kerailylista.md#asiakkaiden-lisääminen-ryhmään).
+
+Ryhmien muutokset kirjautuvat asiakkaan muutoslokiin.

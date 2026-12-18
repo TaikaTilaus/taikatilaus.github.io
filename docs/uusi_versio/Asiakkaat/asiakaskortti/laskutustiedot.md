@@ -95,3 +95,11 @@ Osio näkyy vain, kun järjestelmässä on käytössä ilmoitusten hallinta.
 |---|---|
 | **Ei laskutuslisää** | Asiakkaan laskuille ei lisätä laskutuslisiä, esimerkiksi kirjelaskutuslisää. |
 | **Maksumuistutuskielto** | Asiakkaalle ei lähetetä maksumuistutuksia laskuista. |
+
+## Saldo
+
+**Saldo**-osio näkyy välilehden alaosassa, kun ylläpitäjä on ottanut saldon käytön käyttöön. Se näyttää **Saldoa käytössä**- ja **Palautettavaa**-summat euroina.
+
+Tiliöinneistä näet kirjauspäivän, muutoksen, lisätiedot, lehden, laskun ja suorituksen. Plusmerkkinen muutos lisää saldoa ja miinusmerkkinen muutos kertoo saldon käyttämisestä laskun maksuun. Lasku ja suoritus ovat linkkejä.
+
+Välilehden otsikossa saldo näkyy sinisenä ja palautettava summa punaisena, kun niitä on. Tiedot näkyvät myös asiakaskortin katselunäkymässä ja ilmoitushallinnan asiakaskortilla. Osio on tietojen tarkastelua varten.

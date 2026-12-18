@@ -13,7 +13,7 @@ Avaa haluamasi asetussivu suoraan ylävalikon **Asetukset**-valikosta:
 - [**Julkaisut**](./julkaisut.md) – julkaisut ja niiden ilmestymispäivät.
 - [**Tilit**](./tilit.md).
 - [**Lisätietokentät**](./lisatietokentat.md) – [asiakaskortilla](/docs/uusi_versio/Asiakkaat/asiakaskortti) käytettävät lisätietokentät.
-- [**Asiakasryhmät**](./ryhmien-muokkaus.md) – ryhmätyyppien ja ryhmien muokkaus.
+- [**Asiakasryhmät**](./ryhmien-muokkaus.md) – asiakasryhmien ja avainsanojen hallinta.
 - [**Listat**](./listat.md) – asiakas- ja tilauslistojen asetukset.
 - [**Ilmoitukset**](./ilmoitukset.md) – [ilmoitusvarauslomakkeen](../Ilmoitukset/ilmoitusvaraus.md) ja [Ilmoitukset-listan](../Ilmoitukset/ilmoitukset-lista.md) kentät, ilmoituspaikkojen rajat ja avoimuusilmoitukset.
 - [**Tilauslomake**](./tilauslomake.md).

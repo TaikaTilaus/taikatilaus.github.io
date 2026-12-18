@@ -30,8 +30,6 @@ Nimen vieressä olevasta **keräilylistakuvakkeesta** voit lisätä asiakkaan [k
 
 Asiakkaan tiedot on jaettu välilehdille:
 
-Asiakkaan tiedot on jaettu välilehdille:
-
 - [**Yhteenveto**](/docs/uusi_versio/Asiakkaat/asiakaskortti/yhteenveto)
 - [**Yhteystiedot**](/docs/uusi_versio/Asiakkaat/asiakaskortti/yhteystiedot)
 - [**Laskutustiedot**](/docs/uusi_versio/Asiakkaat/asiakaskortti/laskutustiedot)
@@ -41,6 +39,8 @@ Asiakkaan tiedot on jaettu välilehdille:
 - [**Jakelupoikkeukset**](/docs/uusi_versio/Asiakkaat/asiakaskortti/jakelupoikkeukset)
 - [**Lisäkentät**](/docs/uusi_versio/Asiakkaat/asiakaskortti/lisakentat)
 - [**Käyttäjätunnukset**](/docs/uusi_versio/Asiakkaat/asiakaskortti/kayttajatunnukset)
+- [**Yhteydenotot**](./yhteydenotot.md)
+- [**Viestit**](./viestit.md)
 - [**Muutosloki**](/docs/uusi_versio/Asiakkaat/asiakaskortti/muutosloki)
 
 Kaikki välilehdet eivät ole kaikilla käytössä:
@@ -87,3 +87,5 @@ Jos yrität poistua kortilta tallentamatta muutoksia, järjestelmä varoittaa.
 Jos suljet välilehden selaimen omalla sulkemispainikkeella, järjestelmä ei varoita tallentamattomista muutoksista.
 
 ![Varoitus asiakaskortin tallentamattomista muutoksista](/img/versio2/sulje-asiakas2.png)
+
+Yhteydenotot-, Yhteenveto-, Viestit- ja Muutosloki-välilehdillä ei ole asiakaskortin Tallenna-painikkeita. Yhteydenotto tallennetaan erikseen **Kirjaa**-painikkeella.
