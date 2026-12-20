@@ -452,6 +452,14 @@ Aineiston toimittajan, varausvahvistuksen saajan ja hyväksyjän vaihtoehdot ova
 
 Valitse **Poliittinen mainos**, jos ilmoitus on TTPA-asetuksen mukainen poliittinen mainos. Anna **Yksilöivä tunnus**, **Kampanja liittyy** (mihin vaaliin tai lainsäädäntöprosessiin ilmoitus liittyy) ja **Avoimuusilmoitus URL**. Tallennetulla varauksella on avoimuusilmoituksen paneeli, jossa avoimuusilmoitus pyydetään, täytetään, hyväksytään ja julkaistaan. Julkaisu lukitsee URL-kentän.
 
+#### Lyhyt osoite mainokseen
+
+Paneelin rivillä **Osoite mainokseen** on avoimuusilmoituksen lyhyt osoite, esimerkiksi `app.taikatilaus.fi/a/k7m4q`. Osoite näkyy jo ennen julkaisua, joten sen voi lisätä taittoon heti. Ennen julkaisua rivillä lukee *(näyttää ilmoituksen, kun se on julkaistu)*, ja osoite antaa sivun *Linkkiä ei löydy*. Julkaisun jälkeen osoite avaa avoimuusilmoituksen, ja rivillä näkyy, montako kertaa osoite on avattu.
+
+Lyhyt osoite on myös QR-koodissa, mainokseen painettavassa merkinnässä, julkaisuviestissä, julkisen sivun **Kopioi linkki** -painikkeessa ja varauksen **Avoimuusilmoitus URL** -kentässä. Merkintään osoite kirjoitetaan ilman alkua `https://`. Koodin kirjaimet ovat pieniä, eikä siinä ole kirjaimia i, l, o eikä u, joten se on helppo lukea ja kirjoittaa. Aiemmin julkaistujen ilmoitusten pitkät osoitteet ja QR-koodit toimivat edelleen.
+
+Avausmäärään ei lasketa hakukoneita, linkkien esikatseluja eikä sähköpostiohjelmien linkkitarkistuksia. Kaikkia koneita ei voi tunnistaa, joten luku kertoo suuruusluokan, ei tarkkaa määrää.
+
 ## Toimintopainikkeet
 
 Painikkeet ovat lomakkeen ylä- ja alareunassa. Pääkäyttäjä voi valita asetuksista, että ne ovat vain ylhäällä tai vain alhaalla.

@@ -74,7 +74,9 @@ Mainos liittyy: Eduskuntavaalit 18.4.2027 (kansallinen)
 Avoimuusilmoitus: lehti.fi/a/12345   [QR-koodi]
 ```
 
-Osoite on lyhyt: lehden osoite, `/a/` ja varausnumero. Sen voi painaa mainokseen QR-koodin sijaan tai sen rinnalle. Osoitteen näet varauksen avoimuusilmoitusalueen rivillä **Osoite mainokseen** jo ennen kuin ilmoitus on julkaistu, joten sen voi lisätä taittoon heti. Osoite näyttää ilmoituksen, kun se on julkaistu. Ennen lyhyttä osoitetta julkaistujen ilmoitusten pitkät osoitteet ja QR-koodit toimivat edelleen.
+Osoite on lyhyt: lehden osoite, `/a/` ja varausnumero. Sen voi painaa mainokseen QR-koodin sijaan tai sen rinnalle. Osoitteen näet varauksen avoimuusilmoitusalueen rivillä **Osoite mainokseen** jo ennen kuin ilmoitus on julkaistu, joten sen voi lisätä taittoon heti. Osoite näyttää ilmoituksen, kun se on julkaistu. Ennen lyhyttä osoitetta julkaistujen ilmoitusten pitkät osoitteet ja QR-koodit toimivat edelleen.
+
+Uudessa TaikaTilauksessa lyhyt osoite on muotoa `app.taikatilaus.fi/a/k7m4q`: varausnumeron tilalla on satunnainen koodi. Katso [ilmoitusvarauksen ohje](/docs/uusi_versio/Ilmoitukset/ilmoitusvaraus#lyhyt-osoite-mainokseen).
 
 QR-koodin saa painokelpoisena PNG-tiedostona sekä mainostajan vahvistussivulta että hallinnasta (**QR-koodi (PNG)**). QR-koodi johtaa suoraan kyseiseen avoimuusilmoitukseen, kuten täytäntöönpanoasetus edellyttää – yleinen luettelosivun osoite ei riitä merkinnäksi.
 
