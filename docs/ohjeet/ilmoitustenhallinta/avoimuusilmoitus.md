@@ -71,8 +71,10 @@ Asetukset tehdään **Asetukset → Ilmoitusten hallinta → Poliittinen mainont
 POLIITTINEN MAINOS
 Rahoittaja: Puolueyhdistys ry
 Mainos liittyy: Eduskuntavaalit 18.4.2027 (kansallinen)
-Avoimuusilmoitus: https://lehti.fi/Avoimuusilmoitus.aspx?g=…   [QR-koodi]
+Avoimuusilmoitus: lehti.fi/a/12345   [QR-koodi]
 ```
+
+Osoite on lyhyt: lehden osoite, `/a/` ja varausnumero. Sen voi painaa mainokseen QR-koodin sijaan tai sen rinnalle. Osoitteen näet varauksen avoimuusilmoitusalueen rivillä **Osoite mainokseen** jo ennen kuin ilmoitus on julkaistu, joten sen voi lisätä taittoon heti. Osoite näyttää ilmoituksen, kun se on julkaistu. Ennen lyhyttä osoitetta julkaistujen ilmoitusten pitkät osoitteet ja QR-koodit toimivat edelleen.
 
 QR-koodin saa painokelpoisena PNG-tiedostona sekä mainostajan vahvistussivulta että hallinnasta (**QR-koodi (PNG)**). QR-koodi johtaa suoraan kyseiseen avoimuusilmoitukseen, kuten täytäntöönpanoasetus edellyttää – yleinen luettelosivun osoite ei riitä merkinnäksi.
 
