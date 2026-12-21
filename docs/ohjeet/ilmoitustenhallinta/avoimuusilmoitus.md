@@ -82,6 +82,17 @@ QR-koodin saa painokelpoisena PNG-tiedostona sekä mainostajan vahvistussivulta 
 
 ![Ylläpito - Poliittinen mainontan (TTPA)](/img/ohjeet/poliittinen-mainonta9.png)
 
+### Sama mainos usealla varauksella
+
+Jos sama poliittinen mainos julkaistaan useaan kertaan (esimerkiksi viiden numeron sarjana), kaikki sen varaukset saavat yhden yhteisen avoimuusilmoituksen. Yhteiseen ilmoitukseen kuuluvat saman myynnin poliittiset varaukset, joilla on sama **Yksilöivä tunnus** (tyhjä tunnus käy myös: silloin myynnin tunnuksettomat poliittiset varaukset ovat yksi sarja). Näin toimitaan EU:n komission ohjeen mukaisesti: samasta mainoksesta annetaan yksi avoimuusilmoitus, vaikka se julkaistaan useita kertoja.
+
+- Mainostaja täyttää lomakkeen vain kerran. Pyynnön voi lähettää ja **Täytä itse** -toiminnon avata miltä tahansa sarjan varaukselta.
+- Ilmoituksella on kaikki julkaisupäivät (kohdassa 4 luettelo *Julkaisukerrat*), ajanjakso ensimmäisestä viimeiseen julkaisuun ja koko sarjan hinta.
+- Koko sarjalla on sama osoite ja QR-koodi: sarjan ensimmäisen varauksen numero, esimerkiksi `lehti.fi/a/12345`. Osoite avautuu myös muiden sarjan varausten numeroilla.
+- Varauksen avoimuusilmoitusalueella näkyy rivi **Yhteinen ilmoitus N varaukselle** ja sarjan varausnumerot.
+- Jos sarjaan lisätään julkaisukerta julkaisun jälkeen, alueella näkyy ero (esimerkiksi *julkaisukerrat 4 → 5*). Julkaise korjattu versio; osoite ja QR-koodi pysyvät samoina.
+- Varaus, jolla on jo oma avoimuusilmoitus, pitää sen. Aiemmin tehtyjä ilmoituksia ei yhdistetä.
+
 ## Hallinnan toiminnot
 
 Avoimuusilmoitus-alue varauksella näyttää tilan ja toiminnot:
@@ -156,7 +167,7 @@ Eurooppalainen rekisteri koskee vain verkkomainontaa, eikä se ole vielä käyt�
 
 ### Voiko saman kampanjan useita ilmoituksia niputtaa? 
 
-Jokainen ilmoitusvaraus saa oman avoimuusilmoituksen ja QR-koodin. Ilmoituksella näytetään kuitenkin myös saman myynnin poliittisten varausten yhteissumma (kohta 6), ja mainostaja voi antaa koko kampanjan summan muiden medioiden osalta.
+Saman mainoksen julkaisukerrat saavat yhden yhteisen ilmoituksen, kun varaukset ovat samassa myynnissä ja niillä on sama yksilöivä tunnus (ks. [Sama mainos usealla varauksella](#sama-mainos-usealla-varauksella)). Eri mainokset (eri tunnus) saavat omat ilmoituksensa ja QR-koodinsa. Ilmoituksella näytetään kuitenkin myös saman myynnin poliittisten varausten yhteissumma (kohta 6), ja mainostaja voi antaa koko kampanjan summan muiden medioiden osalta.
 
 ### Mitä tapahtuu, jos hintaa muutetaan julkaisun jälkeen?
 

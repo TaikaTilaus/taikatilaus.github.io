@@ -100,6 +100,7 @@ Uuden TaikaTilauksen kirjautumissivulta voi nyt tilata sähköpostiin linkin, jo
 - Tilaukselle voi antaa **jatkuvan alennusprosentin**. Kentän saa näkyviin yleisasetuksista.
 - Ilmoitusvarauksen voi kopioida myös toiselle asiakkaalle.
 - **Avoimuusilmoituksen lyhyt osoite:** poliittisen mainoksen avoimuusilmoituksella on lyhyt osoite, esimerkiksi `app.taikatilaus.fi/a/k7m4q`. Se näkyy varauksen rivillä **Osoite mainokseen** jo ennen julkaisua, ja se on myös QR-koodissa ja mainokseen painettavassa merkinnässä. Julkaistun ilmoituksen kohdalla näkyy, montako kertaa osoite on avattu. Katso [ohje](/docs/uusi_versio/Ilmoitukset/ilmoitusvaraus#lyhyt-osoite-mainokseen).
+- **Yksi avoimuusilmoitus sarjalle:** saman myynnin poliittiset varaukset, joilla on sama yksilöivä tunnus, saavat yhteisen avoimuusilmoituksen. Siinä ovat kaikki julkaisupäivät ja koko sarjan hinta, mainostaja täyttää lomakkeen kerran, ja sarjalla on sama osoite ja QR-koodi. Katso [ohje](/docs/uusi_versio/Ilmoitukset/ilmoitusvaraus#sama-mainos-usealla-varauksella).
 
 ## Uusi TaikaTilaus: tilaustulojen jaksotus
 
@@ -109,6 +110,7 @@ Raportti **Tilaustulojen jaksotus** kertoo kuukausittain, paljonko tilausmyynnis
 
 - **Orbyt:** laskun Lähetys-riviltä voi avata PDF-tiedoston, joka lähetettiin Orbytiin.
 - **Avoimuusilmoituksen lyhyt osoite:** poliittisen mainoksen merkintään ja QR-koodiin tulee lyhyt osoite, joka on muotoa lehden osoite, `/a/` ja varausnumero. Osoite näkyy varauksella jo ennen julkaisua. Katso [ohje](/docs/ohjeet/ilmoitustenhallinta/avoimuusilmoitus).
+- **Yksi avoimuusilmoitus sarjalle:** kun sama poliittinen mainos julkaistaan useaan kertaan, saman myynnin varaukset, joilla on sama yksilöivä tunnus, saavat yhteisen avoimuusilmoituksen, osoitteen ja QR-koodin. Katso [ohje](/docs/ohjeet/ilmoitustenhallinta/avoimuusilmoitus#sama-mainos-usealla-varauksella).
 - **Myyntituotteet:** myyntituotteen voi kopioida uuden tuotteen pohjaksi.
 - **Jaksotus- ja siirtovelkaraportti** varoittaa, jos julkaisukalenteri ei kata tilausjaksoja. Puuttuvat julkaisut voi luoda raportilta edellisen vuoden mukaan.
 - **OmaIlmoitus:** ostetun ilmoituksen voi asettaa hyväksyttäväksi automaattisesti ostohetkellä. Perhe- ja surukiitosilmoitusten kuvia voi lisätä ja poistaa asetuksissa.

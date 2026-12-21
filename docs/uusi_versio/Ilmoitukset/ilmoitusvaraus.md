@@ -460,6 +460,12 @@ Lyhyt osoite on myös QR-koodissa, mainokseen painettavassa merkinnässä, julka
 
 Avausmäärään ei lasketa hakukoneita, linkkien esikatseluja eikä sähköpostiohjelmien linkkitarkistuksia. Kaikkia koneita ei voi tunnistaa, joten luku kertoo suuruusluokan, ei tarkkaa määrää.
 
+#### Sama mainos usealla varauksella
+
+Saman myynnin poliittiset varaukset, joilla on sama **Yksilöivä tunnus**, saavat yhden yhteisen avoimuusilmoituksen (EU:n komission ohjeen mukaan samasta mainoksesta annetaan yksi ilmoitus, vaikka se julkaistaan useita kertoja). Tyhjä tunnus käy myös: silloin myynnin tunnuksettomat poliittiset varaukset ovat yksi sarja. Mainostaja täyttää lomakkeen kerran, ja ilmoituksella ovat kaikki julkaisupäivät ja koko sarjan hinta. Koko sarjalla on sama lyhyt osoite ja QR-koodi.
+
+Paneelissa näkyy rivi **Yhteinen ilmoitus N varaukselle** ja sarjan varausnumerot. Jos sarjaan lisätään julkaisukerta julkaisun jälkeen, paneeli näyttää eron (esimerkiksi *julkaisukerrat 4 → 5*), ja korjattu versio julkaistaan samaan osoitteeseen. Varaus, jolla on jo oma avoimuusilmoitus, pitää sen.
+
 ## Toimintopainikkeet
 
 Painikkeet ovat lomakkeen ylä- ja alareunassa. Pääkäyttäjä voi valita asetuksista, että ne ovat vain ylhäällä tai vain alhaalla.
